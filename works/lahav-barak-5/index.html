@@ -8,7 +8,7 @@
 <link rel="preload" href="../../פונטים/FbEzmel-Regular.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="../../פונטים/FbEzmel-Light.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="../../components/site-boot.css">
-<link rel="stylesheet" href="../../components/artwork-lightbox.css?v=4">
+<link rel="stylesheet" href="../../components/artwork-lightbox.css?v=5">
 <meta name="description" content="גבול דק-ידיים — להב ברק. יצירת אומנות בגלריות Zielinski &amp; Rozen.">
 <style>
 /* ===== LOCAL FONTS ===== */
@@ -49,7 +49,7 @@ body{text-transform:uppercase}
 
 /* Media (left) */
 .aw-media{flex:1 1 0;min-width:0;display:flex;align-items:flex-start;justify-content:center;min-height:570px}
-.aw-media [data-artwork-src]{display:flex;width:100%;align-items:flex-start;justify-content:center;line-height:0}
+.aw-media [data-artwork-src]{display:flex;width:auto;max-width:100%;align-items:flex-start;justify-content:center;line-height:0}
 .aw-media picture{display:flex;width:100%;align-items:flex-start;justify-content:center;line-height:0}
 .aw-media img{max-width:100%;max-height:640px;width:auto;height:auto;object-fit:contain;cursor:zoom-in}
 
@@ -65,11 +65,16 @@ body{text-transform:uppercase}
 .aw-btn--contact{font-family:var(--cop);font-weight:300;font-size:16px;text-transform:uppercase;letter-spacing:.02em;color:#000}
 .aw-btn--share{padding:8px 16px}
 .aw-btn--share svg{width:16px;height:16px;fill:var(--ink);display:block;transform:scaleX(-1)}
+.aw-btn--save{padding:8px 16px}
+.aw-btn--save svg{width:16px;height:16px;fill:none;stroke:var(--ink);stroke-width:1.25;stroke-linejoin:round;display:block}
+.aw-btn--save:hover svg{fill:none;stroke:var(--white)}
+.aw-btn--save.is-saved svg{fill:var(--ink)}
+.aw-btn--save.is-saved:hover svg{fill:var(--white)}
 
 /* Title block */
 .aw-titleblock{display:flex;flex-direction:column;align-items:stretch;gap:8px;width:312px;max-width:100%}
 .aw-headings{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-.aw-title{font-family:var(--heb);font-weight:400;font-size:28px;line-height:1.15;color:var(--ink);direction:rtl}
+.aw-title{font-family:var(--heb);font-weight:400;font-size:28px;line-height:1.15;color:var(--ink);direction:rtl;padding-top:.2em;margin-top:-.2em}
 .aw-artist{font-family:var(--heb);font-weight:400;font-size:16px;line-height:1.2;color:var(--ink);direction:rtl;transition:opacity .2s}
 .aw-artist:hover{opacity:.6}
 .aw-details{font-family:var(--heb);font-weight:300;font-size:16px;line-height:1.25;color:var(--grey-mid);direction:rtl;white-space:pre-line;text-transform:none}
@@ -99,6 +104,7 @@ a.aw-ex-title:hover{opacity:.6}
   .aw{padding:24px 16px}
   .aw-grid{flex-direction:column;gap:24px}
   .aw-media{flex:0 0 auto;min-height:0;width:100%}
+  .aw-media [data-artwork-src]{width:100%}
   .aw-media img{max-height:none;width:100%}
   .aw-info{flex:none;width:100%;gap:24px;justify-content:flex-start}
   .aw-actions{order:2;align-self:stretch;flex-direction:row-reverse;justify-content:flex-start}
@@ -275,6 +281,7 @@ a.aw-ex-title:hover{opacity:.6}
     '<div class="aw-actions">'+
       '<a class="aw-btn aw-btn--contact" href="'+contactHref+'">contact us</a>'+
       '<button class="aw-btn aw-btn--share" type="button" data-share-btn aria-label="שתף">'+shareIcon+'</button>'+
+      '<button class="aw-btn aw-btn--save" type="button" data-bookmark-toggle aria-label="שמור" aria-pressed="false" data-item-id="work-'+esc(w.id)+'" data-item-title="'+esc((titleText(w)?titleText(w)+' · ':'')+artistName(w))+'"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h8v12l-4-3-4 3V2z"/></svg></button>'+
     '</div>'+
     '<div class="aw-titleblock">'+
       '<div class="aw-headings">'+titleHtml+artistHtml+'</div>'+
@@ -289,7 +296,7 @@ a.aw-ex-title:hover{opacity:.6}
 <site-footer></site-footer>
 
 <!-- Site chrome: shared header + footer (single source of truth) -->
-<script src="../../components/site-chrome.js?v=6" defer></script>
+<script src="../../components/site-chrome.js?v=7" defer></script>
 <script src="../../components/analytics.js" defer></script>
 <script src="../../components/picture-upgrade.js" defer></script>
 <script src="../../components/artwork-lightbox.js?v=6" defer></script>

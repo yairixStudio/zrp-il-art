@@ -57,9 +57,8 @@ body{text-transform:uppercase}
 .hero h1 .b{font-weight:700;font-size:64px}
 .hero h1 .l{font-weight:300;font-size:70px}
 
-/* ===== CONTENT — poster + bottles grid (Figma 2395:904 / 2395:1092) ===== */
+/* ===== CONTENT — bottles grid (poster deleted 2026-11-26: not in the current Figma pages) ===== */
 .content{max-width:var(--max);margin:0 auto;padding:64px var(--pad-x) 96px;display:flex;flex-direction:column;gap:64px}
-.poster img{width:100%;height:auto;background:#FAFAFA}
 .bottles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px;row-gap:56px}
 .bottle{display:flex;flex-direction:column;align-items:center;gap:16px;min-width:0}
 .bottle .img{position:relative;display:block;width:100%;aspect-ratio:405/490;overflow:hidden;background:#FAFAFA}
@@ -111,14 +110,14 @@ body{text-transform:uppercase}
 <meta property="og:title" content="X Our Artists — Zielinski &amp; Rozen">
 <meta property="og:description" content="ZIELINSKI ROZEN X OUR ARTISTS — בקבוקי זילינסקי רוזן בעבודת אמני הגלריות.">
 <meta property="og:url" content="https://art.zrp.co.il/x-our-artists/">
-<meta property="og:image" content="https://art.zrp.co.il/og/x-our-artists-poster.jpg">
-<meta property="og:image:width" content="960">
-<meta property="og:image:height" content="1200">
+<meta property="og:image" content="https://art.zrp.co.il/og/homepage-hero-landscape.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="995">
 <meta property="og:image:alt" content="Zielinski Rozen x our artists">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="X Our Artists — Zielinski &amp; Rozen">
 <meta name="twitter:description" content="ZIELINSKI ROZEN X OUR ARTISTS — בקבוקי זילינסקי רוזן בעבודת אמני הגלריות.">
-<meta name="twitter:image" content="https://art.zrp.co.il/og/x-our-artists-poster.jpg">
+<meta name="twitter:image" content="https://art.zrp.co.il/og/homepage-hero-landscape.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://art.zrp.co.il/x-our-artists/#webpage","url":"https://art.zrp.co.il/x-our-artists/","name":"X Our Artists — Zielinski & Rozen","isPartOf":{"@id":"https://art.zrp.co.il/#website"},"about":{"@id":"https://art.zrp.co.il/#org"}}</script>
 <!-- SEO:auto:end -->
 </head>
@@ -135,15 +134,29 @@ body{text-transform:uppercase}
 </section>
 
 <main class="content" id="main">
-  <!-- Poster — Figma 2395:905 / 2395:1093 (source 1080×1350, original in _originals/x-our-artists/) -->
-  <div class="poster">
-    <img src="../images/x-our-artists/poster.webp" srcset="../images/x-our-artists/poster-480w.webp 480w, ../images/x-our-artists/poster-768w.webp 768w, ../images/x-our-artists/poster.webp 1080w" sizes="(max-width:768px) calc(100vw - 32px), (max-width:1100px) calc(100vw - 96px), 1248px" alt="Zielinski Rozen x our artists" width="1080" height="1350" fetchpriority="high" decoding="async">
-  </div>
-
-  <!-- Bottles grid (33) — Figma 2395:906 (3-up) / 2395:1094 (2-up). Same order + images as the homepage
+  <!-- Bottles grid (52) — Figma 2395:906 (3-up) / 2395:1094 (2-up); order frame 2432:5758 (2026-11-26: 52). Same order + images as the homepage
        #x-our-artists carousel. Each card links to the artist page. -->
   <section class="bottles" aria-label="x our artists">
     <!-- GENERATED:xoa-grid by tools/sync_data.py from data/homepage.json x_our_artists.items — do not edit by hand -->
+    <a class="bottle" href="../artists/max-wert/"><span class="img"><img src="../images/homepage/x-our-artists/work-41.webp" alt="max wert x ksenia wert" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">max wert x ksenia wert</span></a>
+    <a class="bottle" href="../artists/lera-yestrel/"><span class="img"><img src="../images/homepage/x-our-artists/work-42.webp" alt="lera yestrel" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">lera yestrel</span></a>
+    <a class="bottle" href="../artists/lera-yestrel/"><span class="img"><img src="../images/homepage/x-our-artists/work-56.webp" alt="lera yestrel" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">lera yestrel</span></a>
+    <a class="bottle" href="../artists/refael-salem/"><span class="img"><img src="../images/homepage/x-our-artists/work-43.webp" alt="refael salem" width="790" height="957" loading="lazy" decoding="async"></span><span class="nm">refael salem</span></a>
+    <a class="bottle" href="../artists/polina-beskrovnaya/"><span class="img"><img src="../images/homepage/x-our-artists/work-45.webp" alt="polina beskrovnaya" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">polina beskrovnaya</span></a>
+    <a class="bottle" href="../artists/neta-cohen/"><span class="img"><img src="../images/homepage/x-our-artists/work-46.webp" alt="neta cohen" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">neta cohen</span></a>
+    <a class="bottle" href="../artists/natasha-zeriker/"><span class="img"><img src="../images/homepage/x-our-artists/work-47.webp" alt="natasha zeriker" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">natasha zeriker</span></a>
+    <a class="bottle" href="../artists/edan-weiss/"><span class="img"><img src="../images/homepage/x-our-artists/work-48.webp" alt="edan weiss" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">edan weiss</span></a>
+    <a class="bottle" href="../artists/noemi-safir/"><span class="img"><img src="../images/homepage/x-our-artists/work-49.webp" alt="noemi safir" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">noemi safir</span></a>
+    <a class="bottle" href="../artists/anaelle-levi-zemach/"><span class="img"><img src="../images/homepage/x-our-artists/work-57.webp" alt="anaelle levi zemach" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">anaelle levi zemach</span></a>
+    <a class="bottle" href="../artists/elad-amsalem/"><span class="img"><img src="../images/homepage/x-our-artists/work-44.webp" alt="elad amsalem" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">elad amsalem</span></a>
+    <a class="bottle" href="../artists/anat-wegier/"><span class="img"><img src="../images/homepage/x-our-artists/work-58.webp" alt="anat wegier" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">anat wegier</span></a>
+    <a class="bottle" href="../artists/gila-babich/"><span class="img"><img src="../images/homepage/x-our-artists/work-59.webp" alt="gila babich" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">gila babich</span></a>
+    <a class="bottle" href="../artists/yuval-fella/"><span class="img"><img src="../images/homepage/x-our-artists/work-51.webp" alt="yuval fella" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">yuval fella</span></a>
+    <a class="bottle" href="../artists/holy-kadosh/"><span class="img"><img src="../images/homepage/x-our-artists/work-50.webp" alt="tal holy kadosh" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">tal holy kadosh</span></a>
+    <a class="bottle" href="../artists/mai-gurewitz/"><span class="img"><img src="../images/homepage/x-our-artists/work-52.webp" alt="mai gurewitz" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">mai gurewitz</span></a>
+    <a class="bottle" href="../artists/aino-katzir/"><span class="img"><img src="../images/homepage/x-our-artists/work-53.webp" alt="aino katzir" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">aino katzir</span></a>
+    <a class="bottle" href="../artists/liri-keren/"><span class="img"><img src="../images/homepage/x-our-artists/work-54.webp" alt="liri keren" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">liri keren</span></a>
+    <a class="bottle" href="../artists/michal-lubell-koren/"><span class="img"><img src="../images/homepage/x-our-artists/work-55.webp" alt="michal lubell-koren" width="790" height="956" loading="lazy" decoding="async"></span><span class="nm">michal lubell-koren</span></a>
     <a class="bottle" href="../artists/zohar-ron/"><span class="img"><img src="../images/homepage/x-our-artists/work-13.webp" alt="zohar ron" width="790" height="957" loading="lazy" decoding="async"></span><span class="nm">zohar ron</span></a>
     <a class="bottle" href="../artists/nir-giorgio-levin/"><span class="img"><img src="../images/homepage/x-our-artists/work-14.webp" alt="nir giorgio levin" width="790" height="957" loading="lazy" decoding="async"></span><span class="nm">nir giorgio levin</span></a>
     <a class="bottle" href="../artists/gilad-kenan/"><span class="img"><img src="../images/homepage/x-our-artists/work-15.webp" alt="gilad kenan" width="790" height="957" loading="lazy" decoding="async"></span><span class="nm">gilad kenan</span></a>
@@ -185,7 +198,7 @@ body{text-transform:uppercase}
 <site-footer></site-footer>
 
 <!-- Site chrome: shared header + footer (single source of truth) -->
-<script src="../components/site-chrome.js?v=6" defer></script>
+<script src="../components/site-chrome.js?v=7" defer></script>
 <script src="../components/analytics.js" defer></script>
 <script src="../components/picture-upgrade.js" defer></script>
 <script src="../components/embed-iframe.js" defer></script>
