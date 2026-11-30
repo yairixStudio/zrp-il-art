@@ -539,6 +539,9 @@ a.gallery-card{color:inherit;text-decoration:none}
 .perfume-promo--obsessed .pp-ex-en{font-size:14px}
 .perfume-promo--obsessed .pp-exbar{font-size:19px}
 .perfume-promo--obsessed .pp-cta{font-weight:300} /* Figma: FbEzmel Light 18 */
+/* the product page is not up yet (2026-11-30, user): same button look, not a link, no hover */
+.pp-cta--soon{cursor:default}
+.pp-cta--soon:hover{background:transparent;color:var(--ink)}
 .pp-ex-en{font-family:var(--cop);font-weight:700;font-size:20px;line-height:1.15;letter-spacing:.04em;color:var(--ink)}
 .pp-ex-en a{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s}
 .pp-ex-en a:hover{text-decoration-color:rgba(27,27,27,.7)}
@@ -1355,7 +1358,7 @@ porta</div></a>
 </section>
 
 <!-- PERFUME PROMO — OBSESSED. (new perfume, 2026-11-30) · Figma 2868:1140 desktop / 2868:1188 mobile — replaces how-many + סבלנות (Lev: "new perfume (delete 2 old ones)").
-     Image on the right on desktop (row-reverse), first on mobile. CTA → zrp.co.il home until Korin's product page exists (then swap the href). -->
+     Image on the right on desktop (row-reverse), first on mobile. CTA = "עוד פרטים בקרוב" (not a link) until the product page is up on zrp.co.il (user 2026-11-30) — then restore the link. -->
 <section class="perfume-promo perfume-promo--obsessed" id="perfume-promo" aria-label="new perfume — obsessed.">
   <div class="perfume-promo-inner">
     <div class="pp-media">
@@ -1376,7 +1379,7 @@ porta</div></a>
         <p class="pp-exbar" aria-label="exhibition — volume 3"><span>exhibition</span><span class="dot" aria-hidden="true"></span><span>volume 3</span></p>
       </div>
       </div>
-      <a class="pp-cta heb" dir="rtl" href="https://www.zrp.co.il/" target="_blank" rel="noopener">עוד על הבושם באתר</a>
+      <span class="pp-cta pp-cta--soon heb" dir="rtl">עוד פרטים בקרוב</span><!-- TODO: כשעמוד המוצר עולה ב-zrp.co.il — להחזיר <a class="pp-cta heb" href="https://www.zrp.co.il/product/…" target="_blank" rel="noopener">עוד על הבושם באתר</a> -->
     </div>
   </div>
 </section>
