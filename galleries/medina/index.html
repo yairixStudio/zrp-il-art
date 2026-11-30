@@ -95,6 +95,8 @@ body{text-transform:uppercase}
 .gx-bar i{width:6px;height:6px;border-radius:300px;background:#fff;flex:0 0 auto}
 /* Hebrew exhibition title — FbEzmel 29/31 verbatim */
 .gx-he{font-family:var(--heb);font-weight:400;font-size:29px;line-height:31px;direction:rtl;text-align:center}
+/* Latin-only title (OBSESSED.) — Copperplate Bold, optical 29→24 (golden rule 3) */
+.gx-he--lat{font-family:var(--cop);font-weight:700;font-size:24px;line-height:31px;direction:ltr;text-transform:uppercase;letter-spacing:.04em}
 
 /* ============================================================
    THE ARTWORKS — shared .tri triptych (components/triptych-gallery),
@@ -115,6 +117,8 @@ body{text-transform:uppercase}
    RESPONSIVE — TABLET (≤1100)
    ============================================================ */
 @media (max-width:1100px){
+  /* 3+ exhibitions (OBSESSED. added 2026-11-30): 2 cards per row ≤1100 so the 26px EXHIBITION • VOLUME bar is not clipped; a lone last card stays centred at half width */
+  .gx-card{flex:0 0 calc(50% - 8px)}
   :root{--pad-x:48px}
   .g-hero__title{font-size:64px}
   .g-art .tri{--tri-center-w:380px;--tri-center-h:665px;--tri-peek-w:239px;--tri-peek-h:418px;--tri-peek-left:calc(50% - 374px);--tri-peek-right:calc(50% + 374px)}
@@ -148,6 +152,7 @@ body{text-transform:uppercase}
 
   /* exhibition cards — 177×214.55 2-up (homepage .ex-now geometry), gap 4, scrim starts transparent */
   .g-ex__grid{column-gap:4px;row-gap:8px}
+  .gx-card{flex:0 0 calc(50% - 2px)}
   .gx-card{min-width:0;aspect-ratio:177/214.55;padding:8px}
   .gx-card::after{background:linear-gradient(180deg,rgba(102,102,102,0) 0%,rgba(0,0,0,.8) 81%)}
   .gx-ov{gap:3.7571444511413574px}
@@ -155,7 +160,7 @@ body{text-transform:uppercase}
   .gx-tt{width:147px;gap:1.8785722255706787px}
   .gx-bar{gap:6.1053595542907715px;font-size:12px;line-height:14.56px}
   .gx-bar i{width:2.82px;height:2.82px}
-  .gx-he{font-size:14px;line-height:14.56px}
+  .gx-he{font-size:14px;line-height:14.56px}.gx-he--lat{font-size:12px}
 
   /* triptych — center 216×378, peeks 117×204.75 bleeding past the viewport edges (Figma 1467:900) */
   .g-art .tri{width:calc(100% + 32px);margin:0 -16px;--tri-center-w:216px;--tri-center-h:378px;--tri-peek-w:117px;--tri-peek-h:204.75px;--tri-peek-left:calc(50% - 194.5px);--tri-peek-right:calc(50% + 194.5px)}
@@ -235,6 +240,7 @@ body{text-transform:uppercase}
      the renderer sorts start_date DESC (newest first = rightmost in the RTL row, per Figma).
      תערוכה חדשה במדינה = הוסף רשומה ל-exhibitions.json וגם כאן (+ קרופ כרטיס ב-images/galleries/medina/). -->
 <script type="application/json" id="g-exhibitions-data">[
+ {"slug":"obsessed","gallery_id":"medina","status":"current","title_en":"obsessed.","title_he":"OBSESSED.","volume_en":"VOLUME 3","start_date":"2026-11-30","end_date":null,"img":"images/galleries/medina/ex-card-obsessed.webp","w":900,"h":865,"srcset":"images/galleries/medina/ex-card-obsessed-480w.webp 480w, images/galleries/medina/ex-card-obsessed.webp 900w","alt":"OBSESSED. — כתובות גרפיטי בשחור-לבן, תמונת המפתח של התערוכה"},
  {"slug":"loneliness","gallery_id":"medina","status":"archived","title_en":"Loneliness in a bubbling environment","title_he":"בדידות בתוך סביבה תוססת","volume_en":"VOLUME 1","start_date":"2026-01-19","end_date":"2026-05-20","img":"images/galleries/medina/ex-card-loneliness.webp","w":690,"h":663,"srcset":null,"alt":"דמות בחליפת מנומר על ספת צ'סטרפילד — מתוך תערוכת בדידות בתוך סביבה תוססת"},
  {"slug":"the-peeler","gallery_id":"medina","status":"current","title_en":"The Peeler","title_he":"הקולפן","volume_en":"VOLUME 2","start_date":"2026-07-29","end_date":"2026-10-05","img":"images/galleries/medina/ex-card-the-peeler.webp","w":817,"h":823,"srcset":"images/galleries/medina/ex-card-the-peeler-480w.webp 480w, images/galleries/medina/ex-card-the-peeler.webp 817w","alt":"רקמה בצורת קולפן עם טקסט עברי רקום על רקע דף מחברת — מתוך תערוכת הקולפן"}
 ]</script>
@@ -2476,7 +2482,7 @@ body{text-transform:uppercase}
         + '<span class="gx-ov">'+dates
         + '<span class="gx-tt">'
         + '<span class="gx-bar"><span>exhibition</span><i aria-hidden="true"></i><span>'+esc(x.volume_en||'')+'</span></span>'
-        + '<span class="gx-he heb">'+esc(x.title_he||'')+'</span>'
+        + (/[\u0590-\u05FF]/.test(x.title_he||'') ? '<span class="gx-he heb">'+esc(x.title_he||'')+'</span>' : '<span class="gx-he gx-he--lat">'+esc(x.title_he||x.title_en||'')+'</span>')
         + '</span>'
         + '</span>'
         + '</a>';

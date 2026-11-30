@@ -586,6 +586,233 @@
       "figma_node_desktop": "XhGH289YTRcW811wrufRJz::721:14300",
       "figma_node_mobile": "XhGH289YTRcW811wrufRJz::721:14513",
       "curator_card_image": "images/exhibitions/the-peeler/curator-card.webp"
+    },
+    {
+      "id": "obsessed",
+      "slug": "obsessed",
+      "label_en": "EXHIBITION",
+      "volume_en": "VOLUME 3",
+      "title_he": "OBSESSED.",
+      "title_en": "obsessed.",
+      "subtitle_he": null,
+      "status": "current",
+      "status_label_en": "current",
+      "gallery_id": "medina",
+      "gallery_label_he": "גלריית כיכר המדינה",
+      "curator_slug": "korin-avraham",
+      "curator_credit_lines_he": [
+        "קורין אברהם,",
+        "אוצרת התערוכה"
+      ],
+      "hero_letter_heading_en": "letter from the exhibition curator",
+      "start_date": "2026-11-30",
+      "end_date": null,
+      "hero_image": "images/exhibitions/obsessed/hero.webp",
+      "gallery_images": [
+        {
+          "src": "images/exhibitions/obsessed/hero.webp",
+          "srcset": "images/exhibitions/obsessed/hero-480w.webp 480w, images/exhibitions/obsessed/hero-768w.webp 768w, images/exhibitions/obsessed/hero.webp 900w",
+          "width": 900,
+          "height": 1600,
+          "alt": "OBSESSED. — תמונת מפתח"
+        }
+      ],
+      "thumbnails": [],
+      "description_he": [
+        {
+          "weight": "title-en",
+          "lines": [
+            "obsessed."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "יש תקופות בחיים שאנחנו זוכרים לא לפי מה שקרה בהן, אלא לפי מה שחיכינו שיקרה. לפעמים דבר אחד שהעסיק אותנו באותה תקופה השפיע על החיים שלנו יותר מכל הדברים שקרו בפועל.",
+            "הוא השפיע על הבחירות שעשינו, על האנשים שפגשנו, על איך שהתעוררנו בבוקר, וכל זאת מבלי שהיה לו קיום מחוץ לעולם הפנימי שלנו, בהכרח."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "באובססיה יש לנו יכולת יוצאת דופן להעניק משמעות. לקחת פרט קטן, להתעכב עליו, לחזור אליו שוב ושוב. השאלה אם אנחנו מגלים בו דברים שאחרים לא הבחינו בהם, או שאנחנו בעצמנו יוצרים אותם."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "מקור המילה אובססיה במילה הלטינית obsessio, שפירושה מצור. אבל לצד החוויה של אדם הנתון במצור, קיימת גם החוויה של אדם שמצא משהו שמצליח לרכז אליו את כל תשומת הלב שלו. מי שחווה תקופות של קהות חושים יודע להעריך את הרגע שבו משהו בעולם מצליח שוב לעורר בו תשוקה. פתאום יש לו בשביל מה לקום בבוקר, יש לו סבלנות, יש לו דמיון, יש לו רצון."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "ואולי משום כך קשה לנו כל כך לוותר על חלק מהאובססיות שלנו, כי בכך אנחנו מוותרים לא רק על הדבר שאנחנו רוצים, אלא גם על כל מה שהתעורר בנו בעקבותיו."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "התערוכה נקראת obsessed ולא obsession. במסגרתה ביקשתי להתבונן באדם שחווה את האובססיה, ולא באובססיה כתופעה.",
+            "עניין אותי מה קורה לתפיסת המציאות שלו, מה הוא מצליח לראות באמצעותה, ומה הוא מסוגל ליצור מתוכה."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "הזמנתי 25 אומנים ליצור עבודות חדשות מתוך האובססיות הפרטיות שלהם. כל אחד מהם מאפשר לנו לקבל הצצה לעולם שבו לדבר מסוים יש משמעות שאנחנו עדיין לא מכירים. המפגש בין העבודות יוצר בחלל ציר ספירלי שנע בין תשוקה לפחד, בין נחישות לקיבעון, בין הצורך בשליטה לבין העונג שבהתמסרות."
+          ]
+        },
+        {
+          "weight": "light",
+          "lines": [
+            "כשאנחנו עומדים מול יצירת אמנות, אנחנו מקבלים הזדמנות לראות משהו דרך עיניו של אדם אחר. בתערוכה הזאת יש לנו הזדמנות לראות דרך עיניו של אדם שהסתכל על משהו הרבה יותר זמן מאיתנו.",
+            "ואולי כשנצא ממנה, נסתכל קצת אחרת גם על הדברים שאנחנו בעצמנו לא מצליחים להפסיק לראות."
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "name_en": "mai\ngurewitz",
+          "thumb": "images/artists/grid/mai-gurewitz.webp",
+          "slug": "mai-gurewitz",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "anaelle\nlevi zemach",
+          "thumb": "images/artists/grid/anaelle-levi-zemach.webp",
+          "slug": "anaelle-levi-zemach",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "yuval\nfella",
+          "thumb": "images/artists/grid/yuval-fella.webp",
+          "slug": "yuval-fella",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "refael\nsalem",
+          "thumb": "images/artists/grid/refael-salem.webp",
+          "slug": "refael-salem",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "eyal\ndobinsky",
+          "thumb": "images/artists/grid/eyal-dobinsky.webp",
+          "slug": "eyal-dobinsky",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "elad\namsalem",
+          "thumb": "images/artists/grid/elad-amsalem.webp",
+          "slug": "elad-amsalem",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "lera\nyestrel",
+          "thumb": "images/artists/grid/lera-yestrel.webp",
+          "slug": "lera-yestrel",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "max\nwert",
+          "thumb": "images/artists/grid/max-wert-v2.webp",
+          "slug": "max-wert",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "ksenia\nwert",
+          "thumb": "images/artists/grid/ksenia-wert-v2.webp",
+          "slug": "ksenia-wert",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "edan\nweiss",
+          "thumb": "images/artists/grid/edan-weiss.webp",
+          "slug": "edan-weiss",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "edith\ncodegoni",
+          "thumb": "images/artists/grid/edith-codegoni.webp",
+          "slug": "edith-codegoni",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "neta\ncohen",
+          "thumb": "images/artists/grid/neta-cohen.webp",
+          "slug": "neta-cohen",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "polina\nbeskrovnaya",
+          "thumb": "images/artists/grid/polina-beskrovnaya.webp",
+          "slug": "polina-beskrovnaya",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "aino\nkatzir",
+          "thumb": "images/artists/grid/aino-katzir.webp",
+          "slug": "aino-katzir",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "gila\nbabich",
+          "thumb": "images/artists/grid/gila-babich.webp",
+          "slug": "gila-babich",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "liri\nkeren",
+          "thumb": "images/artists/grid/liri-keren.webp",
+          "slug": "liri-keren",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "michal\nlubell-koren",
+          "thumb": "images/artists/grid/michal-lubell-koren.webp",
+          "slug": "michal-lubell-koren",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "miss\ngeisha",
+          "thumb": "images/artists/grid/miss-geisha.webp",
+          "slug": "miss-geisha",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "adam\nleisner",
+          "thumb": "images/artists/grid/adam-leisner.webp",
+          "slug": "adam-leisner",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "natasha\nzeriker",
+          "thumb": "images/artists/grid/natasha-zeriker-v2.webp",
+          "slug": "natasha-zeriker",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "noemi\nsafir",
+          "thumb": "images/artists/grid/noemi-safir.webp",
+          "slug": "noemi-safir",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "anat\nwegier",
+          "thumb": "images/artists/grid/anat-wegier-v2.webp",
+          "slug": "anat-wegier",
+          "focus": "50% 0%"
+        },
+        {
+          "name_en": "tal holy\nkadosh",
+          "thumb": "images/artists/grid/holy-kadosh-v2.webp",
+          "slug": "holy-kadosh",
+          "focus": "50% 0%"
+        }
+      ],
+      "figma_node_desktop": "2860:49",
+      "figma_node_mobile": "2860:284"
     }
   ],
   "archive_thumbnails": {

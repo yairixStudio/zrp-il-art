@@ -76,7 +76,7 @@
       "title_en": "obsessed",
       "volume": 3,
       "status": "coming soon",
-      "route": null,
+      "route": "exhibitions/obsessed/",
       "image": "images/homepage/ex-now/obsessed.webp"
      }
     ]
