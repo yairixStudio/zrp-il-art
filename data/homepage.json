@@ -151,43 +151,29 @@
   "figma_file": "XhGH289YTRcW811wrufRJz"
  },
  "perfume_promo": {
-  "perfumes": [
-   {
-    "id": "how-many",
-    "title_en": "new perfume",
-    "name_he": null,
-    "subtitle_he": "בושם הנושא של תערוכת",
-    "exhibition_id": "how-many",
-    "exhibition_title_en": "HOW MANY PARTNERS HAVE YOU HAD?",
-    "exhibition_bar_en": null,
-    "image": "images/homepage/perfume-promo/how-many-v2.webp",
-    "exclusive_he": null,
-    "cta_he": "עוד על הבושם באתר",
-    "cta_url": "https://www.zrp.co.il/product/perfume-how-many-partners-have-you-had",
-    "figma_node_desktop": null,
-    "figma_node_mobile": "1318:599",
-    "figma_file": "XhGH289YTRcW811wrufRJz"
-   },
-   {
-    "id": "savlanut",
-    "title_en": "new perfume",
-    "name_he": "סבלנות",
-    "subtitle_he": "בושם הנושא של תערוכת הקולפן",
-    "exhibition_id": "the-peeler",
-    "exhibition_title_en": null,
-    "exhibition_bar_en": [
-     "EXHIBITION",
-     "VOLUME 2"
-    ],
-    "image": "images/homepage/perfume-promo/savlanut.webp",
-    "exclusive_he": null,
-    "cta_he": "עוד על הבושם באתר",
-    "cta_url": "https://www.zrp.co.il/product/perfume-incense-amber-leather",
-    "figma_node_desktop": null,
-    "figma_node_mobile": "1318:1169",
-    "figma_file": "XhGH289YTRcW811wrufRJz"
-   }
-  ]
+   "perfumes": [
+    {
+     "id": "obsessed",
+     "title_en": "new perfume",
+     "name_he": null,
+     "subtitle_he": "בושם הנושא של התערוכה",
+     "exhibition_id": "obsessed",
+     "exhibition_title_en": "obsessed.",
+     "exhibition_bar_en": [
+      "EXHIBITION",
+      "VOLUME 3"
+     ],
+     "image": "images/homepage/perfume-promo/obsessed.webp",
+     "image_mobile": "images/homepage/perfume-promo/obsessed-mobile.webp",
+     "exclusive_he": null,
+     "cta_he": "עוד על הבושם באתר",
+     "cta_url": "https://www.zrp.co.il/",
+     "_cta_note": "זמני: דף הבית של zrp.co.il עד שקורין תקים את עמוד המוצר (2026-11-30)",
+     "figma_node_desktop": "2868:1140",
+     "figma_node_mobile": "2868:1188",
+     "figma_file": "XhGH289YTRcW811wrufRJz"
+    }
+   ]
  },
  "social_section": {
   "title_lines": [

@@ -201,6 +201,10 @@ body{text-transform:uppercase}
 a.card.is-linked{cursor:pointer;display:flex;flex-direction:column;color:inherit;text-decoration:none}
 a.card.is-linked:hover .pic img{filter:brightness(.96)}
 a.card.is-linked .pic img{transition:filter .25s}
+
+/* gallery badge = link to the gallery page (2026-11-30) */
+.ex-hero a.badge{color:inherit;text-decoration:none;transition:opacity .2s}
+.ex-hero a.badge[href]:hover{opacity:.65}
 </style>
 <!-- SEO:auto:start -->
 <link rel="canonical" href="https://art.zrp.co.il/exhibitions/the-peeler/">
@@ -237,7 +241,7 @@ a.card.is-linked .pic img{transition:filter .25s}
     <div class="text-col">
       <div class="text-stack">
         <div class="status-row">
-          <span class="badge heb-badge" data-bind="gallery_label_he">גלריית כיכר המדינה</span>
+          <a class="badge heb-badge" href="../../galleries/medina/" data-bind="gallery_label_he">גלריית כיכר המדינה</a>
           <span class="badge status-badge" data-bind="status_label_en">current</span>
         </div>
         <p class="letter-heading" data-bind="hero_letter_heading_en" data-letter-heading="">letter from the exhibition curator</p>
