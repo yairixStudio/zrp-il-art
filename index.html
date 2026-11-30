@@ -140,8 +140,8 @@ body{text-transform:uppercase}
 @media (prefers-reduced-motion:reduce){.announce{text-align:center;padding:32px 16px}.announce-track{animation:none;width:100%;justify-content:center}.announce-item:not(:first-child){display:none}.announce-item{padding-right:0}}
 /* Hebrew announcement — Figma landing::1318:397: FbEzmel Regular 20 verbatim, line box 22, padding 32, on every breakpoint
    (.announce.announce--he outranks the 13px/12px/20px-padding .announce rules in the ≤768/≤400 blocks).
-   Short text ⇒ 20 items so half the track (~2680px desktop) still covers wide screens; durations keep today's ~42px/s. */
-.announce.announce--he{font-family:var(--heb);font-size:20px;letter-spacing:0;line-height:22px;padding:32px 0;--announce-duration:63s}
+   2026-11-30 text "תערוכה חדשה ובושם חדש!" (Korin): item ≈204.5px + gap ⇒ half track ≈3005px desktop / 2525px mobile; 72s / 60s keep ~42px/s. */
+.announce.announce--he{font-family:var(--heb);font-size:20px;letter-spacing:0;line-height:22px;padding:32px 0;--announce-duration:72s}
 
 /* ===== SECTION HEADERS ===== */
 .section-header{font-family:var(--cop);font-size:36px;font-weight:400;letter-spacing:.02em;line-height:1.1}
@@ -274,6 +274,8 @@ a.opencall-card:hover .img img{transform:scale(1.03)}
 .ex-now .artist{flex:0 0 178px;display:flex;flex-direction:column;align-items:center;gap:8px;scroll-snap-align:start}
 .ex-now .artist img,.ex-now .artist .portrait-placeholder{width:178px;height:148px;object-fit:cover;background:#e8e8e8;display:block;object-position:center 25%}
 .ex-now .artist .nm{font-family:var(--cop);font-weight:300;font-size:18px;line-height:18px;text-align:center;color:var(--artist);white-space:pre-line}
+/* OBSESSED. strip (2026-11-30): the first 8 = OBSESSED. artists (square 810² portraits, Figma 178² anchored to the top of the 148 box); the 22 after them keep their own rules */
+.ex-now .artists-list--obsessed .artist:nth-child(-n+8) img{object-position:50% 0%}
 /* Face-centered focal points per artist. Values are tuned for the 178x148 artist-slider crop. */
 .ex-now .artist[href$="/zohar-ron/"] img{object-position:50% 42%}
 .ex-now .artist[href$="/eitan-goldson/"] img{object-position:50% 18%}
@@ -880,7 +882,7 @@ a.collab-more:hover{opacity:.65}
 
   /* ANNOUNCEMENT */
   .announce{font-size:13px;letter-spacing:.01em;padding:20px 0;--announce-duration:25s;--announce-gap:48px}
-  .announce.announce--he{--announce-duration:52s}
+  .announce.announce--he{--announce-duration:60s}
 
   /* MOBILE-ONLY קול קורא (open-call carousel, .tri) */
   .mobile-cta{display:flex}
@@ -1185,28 +1187,28 @@ a.collab-more:hover{opacity:.65}
 </section>
 
 <!-- ANNOUNCEMENT — Hebrew marquee (Figma landing::1318:397); 20 identical items, see .announce--he -->
-<div class="announce announce--he" role="marquee" aria-label="קול קורא חדש באוויר !">
+<div class="announce announce--he" role="marquee" aria-label="תערוכה חדשה ובושם חדש!">
   <div class="announce-track" aria-hidden="true">
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
-    <span class="announce-item heb">קול קורא חדש באוויר !</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
+    <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
   </div>
 </div>
 
@@ -1308,7 +1310,23 @@ a.collab-more:hover{opacity:.65}
       <span class="lbl">our artists</span>
       <svg width="16" height="16" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0.926778 11.0004L0 10.0736L8.73379 1.33128H0.793662V0H11.0004V10.2067H9.6691V2.2666L0.926778 11.0004Z" fill="#1A1C1C"/></svg>
     </a>
-    <div class="artists-list">
+    <div class="artists-list artists-list--obsessed"><!-- 2026-11-30: 8 OBSESSED. artists first (Figma 2873:215 / 2873:266, Lev "put new artists first"), then the previous 22 -->
+      <a class="artist" href="artists/yuval-fella/"><img src="images/artists/yuval-fella/portrait.webp" width="810" height="810" alt="יובל פלה" decoding="async" loading="lazy"><div class="nm">yuval
+fella</div></a>
+      <a class="artist" href="artists/edith-codegoni/"><img src="images/artists/edith-codegoni/portrait.webp" width="810" height="810" alt="אדית קודגוני" decoding="async" loading="lazy"><div class="nm">edith
+codegoni</div></a>
+      <a class="artist" href="artists/refael-salem/"><img src="images/artists/refael-salem/portrait.webp" width="810" height="810" alt="רפאל סלם" decoding="async" loading="lazy"><div class="nm">refael
+salem</div></a>
+      <a class="artist" href="artists/lera-yestrel/"><img src="images/artists/lera-yestrel/portrait.webp" width="810" height="810" alt="לרה יסטרל" decoding="async" loading="lazy"><div class="nm">lera
+yestrel</div></a>
+      <a class="artist" href="artists/anaelle-levi-zemach/"><img src="images/artists/anaelle-levi-zemach/portrait.webp" width="810" height="810" alt="אנאל לוי צמח" decoding="async" loading="lazy"><div class="nm">anaelle
+levi zemach</div></a>
+      <a class="artist" href="artists/liri-keren/"><img src="images/artists/liri-keren/portrait.webp" width="810" height="810" alt="לירי קרן" decoding="async" loading="lazy"><div class="nm">liri
+keren</div></a>
+      <a class="artist" href="artists/aino-katzir/"><img src="images/artists/aino-katzir/portrait.webp" width="810" height="810" alt="אינו קציר" decoding="async" loading="lazy"><div class="nm">aino
+katzir</div></a>
+      <a class="artist" href="artists/polina-beskrovnaya/"><img src="images/artists/polina-beskrovnaya/portrait.webp" width="810" height="810" alt="פולינה בסקרובניה" decoding="async" loading="lazy"><div class="nm">polina
+beskrovnaya</div></a>
       <a class="artist" href="artists/zohar-ron/"><img src="images/artists/zohar-ron/portrait.webp" width="690" height="1044" alt="זוהר רון" decoding="async" loading="lazy"><div class="nm">zohar
 ron</div></a>
       <a class="artist" href="artists/eitan-goldson/"><img src="images/artists/eitan-goldson/portrait.webp" width="690" height="1044" alt="איתן גולדסון" decoding="async" loading="lazy"><div class="nm">eitan
