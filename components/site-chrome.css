@@ -48,12 +48,15 @@ site-header{display:block;position:sticky;top:0;z-index:100}
    (e.g. 24px type → ~14.5px box on iOS/Android) — explicit line-height prevents top clipping. */
 .nav-links a{font-family:var(--cop);font-weight:300;font-size:14px;line-height:1.2;color:var(--ink);letter-spacing:.04em;text-transform:uppercase;transition:opacity .2s;white-space:nowrap;display:inline-block}
 .nav-links a:hover{opacity:.6}
-/* 8 items (x our artists added 2026-11-11) don't fit next to the 177px logo below ~1340px at 14px:
-   the logo got squeezed to 0. Step the type + gap down on narrow desktops only (Figma = 1440, unchanged).
-   Budget: links ≤ viewport − ~310px (paddings, logo, gaps, search). */
-@media (min-width:1025px) and (max-width:1339px){.nav-links{gap:14px}.nav-links a{font-size:13px}}
-@media (min-width:1025px) and (max-width:1259px){.nav-links{gap:12px}.nav-links a{font-size:12px}}
-@media (min-width:1025px) and (max-width:1149px){.nav-links{gap:10px}.nav-links a{font-size:10.5px}}
+/* 9 items (x our artists 2026-11-11, exhibition perfumes 2026-12-01) don't fit next to the 177px logo at 14px
+   even at 1440 (.nav-inner max = 1440, so wider screens don't help); the logo gets squeezed (.logo is flex-shrink:1).
+   ⇒ desktop nav = 13px / gap 16 (Figma 14 — deliberate deviation), stepping down on narrower desktops.
+   Budget: links ≤ min(viewport,1440+64) − ~327px. Measured: .logo-svg stays 177 at 1025–1600 (node tools/qa — docs/routes/x-our-artists.md). */
+@media (min-width:1025px){.nav-links{gap:16px}.nav-links a{font-size:13px}}
+@media (min-width:1025px) and (max-width:1439px){.nav-links{gap:12px}.nav-links a{font-size:12px;letter-spacing:.02em}}
+@media (min-width:1025px) and (max-width:1289px){.nav-links{gap:10px}.nav-links a{font-size:11px;letter-spacing:.01em}}
+@media (min-width:1025px) and (max-width:1189px){.nav-links{gap:8px}.nav-links a{font-size:10px;letter-spacing:0}}
+@media (min-width:1025px) and (max-width:1099px){.nav-links{gap:7px}.nav-links a{font-size:9px}}
 /* Active: use loaded Copperplate 400 — not 500 (synthetic bold breaks uppercase "i" + metrics). */
 .nav-links a.active{font-weight:400;opacity:1}
 .hamburger{display:none;width:24px;height:24px;padding:0;background:transparent;border:0;cursor:pointer;position:relative;z-index:101}

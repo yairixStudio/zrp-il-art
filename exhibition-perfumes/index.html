@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exhibition Perfumes — Zielinski &amp; Rozen</title>
+<link rel="preload" href="../פונטים/Copperplate-Light.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../פונטים/CopperplateCC-Bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="../פונטים/FbEzmel-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="../components/site-boot.css">
+<meta name="description" content="בשמי התערוכות של גלריית ארז זילינסקי רוזן — בושם הנושא של כל תערוכה: OBSESSED., סבלנות (תערוכת הקולפן) ו-HOW MANY PARTNERS HAVE YOU HAD?">
+<style>
+/* ===== LOCAL FONTS ===== */
+@font-face{font-family:"Copperplate";src:url("../פונטים/Copperplate-Light.woff2") format("woff2"),url("../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../פונטים/Copperplate.woff2") format("woff2"),url("../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../פונטים/CopperplateCC-Bold.woff2") format("woff2"),url("../פונטים/CopperplateCC-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../פונטים/FbEzmel-Light.woff2") format("woff2"),url("../פונטים/FbEzmel-Light.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../פונטים/FbEzmel-Regular.woff2") format("woff2"),url("../פונטים/FbEzmel-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans Arabic";src:url("../פונטים/NotoSansArabic-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("../פונטים/NotoSansArabic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+
+:root{
+  --white:#FFFFFF;
+  --bg-grey:#EEF0EF;
+  --ink:#1B1B1B;
+  --max:1440px;
+  --cop:"Copperplate","Noto Sans Arabic","Times New Roman",serif;
+  --heb:"FbEzmel","Noto Sans Arabic","Arial Hebrew","David Libre",serif;
+  --pad-x:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--white);color:var(--ink);font-family:var(--cop);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+
+/* GLOBAL CASING RULE — all English text renders UPPERCASE (conventions.md §5). Hebrew is exempt. */
+body{text-transform:uppercase}
+.heb,.heb *,[dir="rtl"],[dir="rtl"] *{text-transform:none;font-family:var(--heb)}
+
+/* ===== EXHIBITION PERFUMES — Figma desktop 2914:3535 / mobile 2914:3637 (עמוד "exhibition perfumes")
+   כותרת "כמו בדפי האתר" (= works/) → 3 כרטיסי בושם. סדר ה-DOM = סדר המובייל (obsessed., סבלנות, how many);
+   בדסקטופ row-reverse ⇒ החדש מימין, כמו בפיגמה. ===== */
+
+/* HERO — #EEF0EF, padding 48/96/40, מיושר לימין. Figma "exhibition" Bold 80 lowercase (= small caps, 429px) → 65 אופטי;
+   "perfumes" Light 80 (393px) → 70.8; תיבת שורה 82.22 כמו בפיגמה */
+.hero{background:var(--bg-grey);padding:48px var(--pad-x) 40px}
+.hero-inner{width:100%;max-width:var(--max);margin:0 auto;text-align:right}
+.hero h1{font-family:var(--cop);color:var(--ink);letter-spacing:0;white-space:nowrap}
+.hero h1 .l1{display:block;font-weight:700;font-size:65px;line-height:82.22px}
+.hero h1 .l2{display:block;font-weight:300;font-size:70.8px;line-height:82.22px}
+
+/* CARDS — 3 × 392, gap 32, padding 64 / 112 */
+.perfumes{padding:64px var(--pad-x) 112px;display:flex;justify-content:center}
+.perfumes .cards{display:flex;flex-direction:row-reverse;gap:32px;width:100%;max-width:1240px;justify-content:center}
+.pf{flex:0 1 392px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.pf .photo{display:block;width:100%;aspect-ratio:1;overflow:hidden;background:#2a1a17}
+.pf .photo picture{display:contents}
+.pf .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+.pf a.photo:hover img{opacity:.92}
+.pf .info{display:flex;flex-direction:column;align-items:center;gap:8px;max-width:100%}
+.pf .he{font-family:var(--heb);font-weight:300;font-size:18px;line-height:19px;direction:rtl}
+.pf .nm-he{font-family:var(--heb);font-weight:400;font-size:20px;line-height:22px;direction:rtl}
+/* "how many partners have you had?" — Figma Copperplate Regular 20 lowercase (343px) → 15.6 אופטי */
+.pf .nm-en{font-family:var(--cop);font-weight:400;font-size:15.6px;line-height:21px;letter-spacing:0;white-space:nowrap}
+/* "obsessed." — Figma Copperplate Bold 20 lowercase (101px) → 15 אופטי */
+.pf .nm-ob{font-family:var(--cop);font-weight:700;font-size:15px;line-height:21px;letter-spacing:0}
+/* EXHIBITION • VOLUME N — Figma כבר UPPERCASE ⇒ 18 verbatim (106px / 92px), נקודה 4px, gap 8 */
+.pf .bar{display:flex;align-items:center;gap:8px;font-family:var(--cop);font-weight:300;font-size:18px;line-height:19px;white-space:nowrap}
+.pf .bar i{display:block;width:4px;height:4px;border-radius:50%;background:var(--ink)}
+/* Button — 1px #1B1B1B, padding 12/20, FbEzmel Light 18 */
+.pf a.btn{display:inline-flex;align-items:center;padding:12px 20px;border:1px solid var(--ink);font-family:var(--heb);font-weight:300;font-size:18px;line-height:19px;color:var(--ink);direction:rtl;transition:background .2s,color .2s}
+.pf a.btn:hover{background:var(--ink);color:var(--white)}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:1100px){
+  :root{--pad-x:48px}
+  .perfumes .cards{gap:24px}
+  .pf .nm-en{font-size:13.5px}
+}
+
+/* Mobile (2914:3637): כותרת על לבן, ממורכזת (padding 32/16/8); כרטיסים בעמודה 358, gap 48, padding 40/16/72 */
+@media (max-width:768px){
+  :root{--pad-x:16px}
+  .hero{background:var(--white);padding:32px 16px 8px}
+  .hero-inner{text-align:center}
+  /* Figma 58 Bold (310px) → 47.1 · 69.388 Light (340px) → 61.2; תיבות 60 / 71.7 */
+  .hero h1 .l1{font-size:min(47.1px,12.08vw);line-height:60px}
+  .hero h1 .l2{font-size:min(61.2px,15.69vw);line-height:71.7px}
+  .hero h1{min-height:138px} /* Figma Archive Info = תיבה קבועה 138 */
+  .perfumes{padding:40px 16px 72px}
+  .perfumes .cards{flex-direction:column;align-items:center;gap:48px}
+  .pf{flex:none;width:100%;max-width:358px}
+  .pf .he{font-size:16px;line-height:17px}
+  .pf .nm-he{font-size:18px;line-height:19px}
+  .pf .nm-en{font-size:14px;line-height:19px;white-space:normal} /* ב-390 בשורה אחת (309px); מתחת ל-~340 נשבר במקום לגלוש הצידה */
+  .pf .nm-ob{font-size:13.5px;line-height:19px}
+  .pf .bar{font-size:16px;line-height:16px}
+  .pf a.btn{font-size:16px;line-height:17px}
+}
+</style>
+<!-- SEO:auto:start -->
+<link rel="canonical" href="https://art.zrp.co.il/exhibition-perfumes/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="ZIELINSKI &amp; ROZEN">
+<meta property="og:locale" content="he_IL">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Exhibition Perfumes — Zielinski &amp; Rozen">
+<meta property="og:description" content="בשמי התערוכות של גלריית ארז זילינסקי רוזן — בושם הנושא של כל תערוכה: OBSESSED., סבלנות (תערוכת הקולפן) ו-HOW MANY PARTNERS HAVE YOU HAD?">
+<meta property="og:url" content="https://art.zrp.co.il/exhibition-perfumes/">
+<meta property="og:image" content="https://art.zrp.co.il/og/exhibition-perfumes.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exhibition Perfumes — Zielinski &amp; Rozen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Exhibition Perfumes — Zielinski &amp; Rozen">
+<meta name="twitter:description" content="בשמי התערוכות של גלריית ארז זילינסקי רוזן — בושם הנושא של כל תערוכה: OBSESSED., סבלנות (תערוכת הקולפן) ו-HOW MANY PARTNERS HAVE YOU HAD?">
+<meta name="twitter:image" content="https://art.zrp.co.il/og/exhibition-perfumes.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://art.zrp.co.il/exhibition-perfumes/#webpage","url":"https://art.zrp.co.il/exhibition-perfumes/","name":"Exhibition Perfumes — Zielinski & Rozen","isPartOf":{"@id":"https://art.zrp.co.il/#website"},"about":{"@id":"https://art.zrp.co.il/#org"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"OBSESSED.","url":"https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena"},{"@type":"ListItem","position":2,"name":"סבלנות","url":"https://www.zrp.co.il/product/perfume-incense-amber-leather"},{"@type":"ListItem","position":3,"name":"How Many Partners Have You Had?","url":"https://www.zrp.co.il/product/perfume-how-many-partners-have-you-had"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Exhibition Perfumes","item":"https://art.zrp.co.il/exhibition-perfumes/"}]}]}</script>
+<!-- SEO:auto:end -->
+</head>
+<body>
+
+<site-header></site-header>
+
+<main>
+
+  <!-- HERO — exhibition / perfumes -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1><span class="l1">exhibition</span><span class="l2">perfumes</span></h1>
+    </div>
+  </section>
+
+  <!-- 3 PERFUME CARDS — VOLUME לפי data/exhibitions.json (volume_en; עותק ידני — Mirror registry) -->
+  <section class="perfumes" aria-label="exhibition perfumes">
+    <div class="cards">
+
+      <article class="pf">
+        <a class="photo" href="https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../images/homepage/perfume-promo/obsessed.webp" srcset="../images/homepage/perfume-promo/obsessed-480w.webp 480w, ../images/homepage/perfume-promo/obsessed-768w.webp 768w, ../images/homepage/perfume-promo/obsessed.webp 1200w" sizes="(max-width:768px) 100vw, 392px" width="1200" height="1200" alt="בקבוק בושם OBSESSED. של ZIELINSKI &amp; ROZEN" decoding="async" fetchpriority="high"></a>
+        <div class="info">
+          <h2 class="nm-ob"><a href="../exhibitions/obsessed/">obsessed.</a></h2>
+          <p class="he heb">בושם הנושא של התערוכה</p>
+          <p class="bar"><span>EXHIBITION</span><i aria-hidden="true"></i><span>VOLUME 3</span></p>
+        </div>
+        <a class="btn heb" href="https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena" target="_blank" rel="noopener">עוד על הבושם באתר</a>
+      </article>
+
+      <article class="pf">
+        <a class="photo" href="https://www.zrp.co.il/product/perfume-incense-amber-leather" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../images/homepage/perfume-promo/savlanut.webp" srcset="../images/homepage/perfume-promo/savlanut-480w.webp 480w, ../images/homepage/perfume-promo/savlanut-768w.webp 768w, ../images/homepage/perfume-promo/savlanut.webp 931w" sizes="(max-width:768px) 100vw, 392px" width="931" height="934" alt="בקבוק בושם סבלנות — בושם הנושא של תערוכת הקולפן" loading="lazy" decoding="async"></a>
+        <div class="info">
+          <h2 class="nm-he heb">סבלנות</h2>
+          <p class="he heb">בושם הנושא של תערוכת <a href="../exhibitions/the-peeler/">הקולפן</a></p>
+          <p class="bar"><span>EXHIBITION</span><i aria-hidden="true"></i><span>VOLUME 2</span></p>
+        </div>
+        <a class="btn heb" href="https://www.zrp.co.il/product/perfume-incense-amber-leather" target="_blank" rel="noopener">עוד על הבושם באתר</a>
+      </article>
+
+      <article class="pf">
+        <a class="photo" href="https://www.zrp.co.il/product/perfume-how-many-partners-have-you-had" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../images/homepage/perfume-promo/how-many-v2.webp" srcset="../images/homepage/perfume-promo/how-many-v2-480w.webp 480w, ../images/homepage/perfume-promo/how-many-v2-768w.webp 768w, ../images/homepage/perfume-promo/how-many-v2.webp 1200w" sizes="(max-width:768px) 100vw, 392px" width="1200" height="1200" alt="בקבוק בושם HOW MANY PARTNERS HAVE YOU HAD? על שידת מגירות עץ" loading="lazy" decoding="async"></a>
+        <div class="info">
+          <p class="he heb">בושם הנושא של תערוכת</p>
+          <h2 class="nm-en"><a href="../exhibitions/how-many/">how many partners have you had?</a></h2>
+          <p class="bar"><span>EXHIBITION</span><i aria-hidden="true"></i><span>VOLUME 2</span></p>
+        </div>
+        <a class="btn heb" href="https://www.zrp.co.il/product/perfume-how-many-partners-have-you-had" target="_blank" rel="noopener">עוד על הבושם באתר</a>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="../components/site-chrome.js?v=7" defer></script>
+<script src="../components/analytics.js" defer></script>
+<script src="../components/picture-upgrade.js" defer></script>
+<script src="../components/embed-iframe.js" defer></script>
+</body>
+</html>

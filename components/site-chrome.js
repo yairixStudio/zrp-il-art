@@ -113,6 +113,7 @@
               '</li>' +
               '<li><a href="' + abs('') + '#opencalls" data-nav="opencall">open call</a></li>' +
               '<li><a href="' + abs('') + '#exhibitions" data-nav="exhibitions">exhibitions</a></li>' +
+              '<li><a href="' + abs('exhibition-perfumes/') + '" data-nav="perfumes">exhibition perfumes</a></li>' +
               '<li><a href="' + abs('works/') + '" data-nav="works">the art works</a></li>' +
               '<li><a href="' + abs('artists/') + '" data-nav="artists">the artists</a></li>' +
               '<li><a href="' + abs('x-our-artists/') + '" data-nav="x-our-artists">x our artists</a></li>' +
@@ -388,7 +389,7 @@
   function markActive(root) {
     // The current page key is derived from location.pathname.
     // Returns one of: home, opencall, exhibitions, works, artists,
-    // x-our-artists, galleries, about, press — or null if no match.
+    // x-our-artists, perfumes, galleries, about, press — or null if no match.
     const path = location.pathname;
     // Normalize trailing index.html so /works/index.html matches like /works/.
     const cleaned = path.replace(/\/index\.html$/, '/');
@@ -407,6 +408,8 @@
       key = 'works';
     } else if (last === 'about' || path.indexOf('/about/') !== -1) {
       key = 'about';
+    } else if (path.indexOf('/exhibition-perfumes/') !== -1 || last === 'exhibition-perfumes') {
+      key = 'perfumes';
     } else if (path.indexOf('/x-our-artists/') !== -1 || last === 'x-our-artists') {
       key = 'x-our-artists';
     } else if (path.indexOf('/artists/') !== -1) {

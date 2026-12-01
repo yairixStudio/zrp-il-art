@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terratiles Studio X The Art Gallery — Zielinski &amp; Rozen</title>
+<title>OBSESSED. X Terratiles Studio — Zielinski &amp; Rozen</title>
 <link rel="preload" href="../../פונטים/Copperplate-Light.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="../../פונטים/FbEzmel-Light.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="../../components/site-boot.css">
-<meta name="description" content="גלריית ארז זילינסקי רוזן בכיכר המדינה מארחת את לירון ועידן מהמותג TERRATILES STUDIO ב־HOSTING DESIGNERS POP UP, 26.10–9.11.2026. אוצרות: קורין אברהם.">
+<meta name="description" content="OBSESSED. × TERRATILES STUDIO — לירון דינצ׳י ועידן מזרחי מעצבים ומייצרים בעבודת יד רהיטים המשלבים נגרות ואריחי קרמיקה. גלריית כיכר המדינה, אוצרת התערוכה: קורין אברהם.">
 <style>
 @font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate-Light.woff2") format("woff2"),url("../../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
 @font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate.woff2") format("woff2"),url("../../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
@@ -19,12 +19,12 @@
 
 :root{
   --white:#FFFFFF;--bg-grey:#EEF0EF;--ink:#1B1B1B;--artist:#828282;
-  --divider:#D2D2D2;
+  --rule:#CCCCCC;
   --max:1248px;
+  --panel-max:1344px;     /* Figma 1440 − 2×48 */
   --cop:"Copperplate","Noto Sans Arabic","Times New Roman",serif;
   --heb:"FbEzmel","Noto Sans Arabic","Arial Hebrew","David Libre",serif;
   --pad-x:48px;
-  --col-gap:87px;          /* Figma: 1248 − 3×358 = 174 → 87 בין עמודות */
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -37,84 +37,80 @@ body{text-transform:uppercase}
 .heb,.heb *,[dir="rtl"],[dir="rtl"] *{text-transform:none;font-family:var(--heb)}
 .heb .lat{font-family:var(--cop);font-weight:300;text-transform:uppercase;font-size:.88em;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
 
-/* ===== SPONSOR / COLLAB PAGE — TERRATILES STUDIO (לירון דינצ'י ועידן מזרחי, רהיטים מחופים באריחי קרמיקה) × THE ART GALLERY — HOSTING DESIGNERS POP UP, גלריית כיכר המדינה
-   Figma desktop 2163:11 / mobile 2163:168. בסיס = עותק sponsors/ever-after.
-   סדר הסקשנים: panel → works (6, תמונות בלבד, 4+2) → the designer → the curator ===== */
+/* ===== OBSESSED. PARTNER PAGE — TERRATILES STUDIO (לירון דינצ׳י ועידן מזרחי, רהיטים מחופים באריחי קרמיקה) × OBSESSED. — גלריית כיכר המדינה
+   Figma desktop 2931:3978 / mobile 2931:4304 (רה-דיזיין 2026-12-01; החליף את עמוד ה-HOSTING DESIGNERS POP UP). בסיס = sponsors/michal-asraf-kurek.
+   סדר: panel (טקסט שמאל, hero 620×990 ימין — צילום cover + הצללה 30% + לוקאפ לבן עם לוגו) → photo strip (4) → the designer → the curator ===== */
 .sponsor{display:flex;flex-direction:column;background:var(--white)}
 
-/* PANEL — tinted #EEF0EF, two columns: text left (all content right-aligned, RTL), hero 492×744 right */
-.sp-hero{background:var(--bg-grey);padding:48px var(--pad-x);display:flex;justify-content:center}
-.sp-hero .row{display:flex;gap:48px;align-items:stretch;width:100%;max-width:var(--max)}
-.sp-hero .text-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:32px;padding:0 16px}
+/* PANEL — #EEF0EF, padding 72/48/48, gap 64 (Figma) */
+.sp-hero{background:var(--bg-grey);padding:72px 48px 48px;display:flex;justify-content:center}
+.sp-hero .row{display:flex;gap:64px;align-items:flex-start;width:100%;max-width:var(--panel-max)}
+.sp-hero .text-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:40px}
 
-/* Chip — bordered gallery tag (1px #1B1B1B, padding 4/8) */
-.chip-row{width:100%;display:flex;justify-content:flex-end}
-a.chip{display:inline-flex;align-items:center;padding:4px 8px;border:1px solid var(--ink);font-family:var(--heb);font-weight:300;font-size:18px;line-height:19.468px;color:var(--ink);direction:rtl;transition:opacity .2s}
+/* Chip — 1px #1B1B1B, padding 6/12, FbEzmel Light 22 */
+a.chip{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid var(--ink);font-family:var(--heb);font-weight:300;font-size:22px;line-height:1.35;color:var(--ink);direction:rtl;transition:opacity .2s}
 a.chip:hover{opacity:.65}
 
-/* Lockup — [לוגו] X [the art gallery by / erez zielinski rozen], row gap 16. X = 20.112 verbatim (גליף בודד);
-   שם הגלריה Copperplate 16 Figma (textCase LOWER) → 13px אופטי כמו roni-liani */
-.lockup{display:flex;align-items:center;gap:16px}
-.lockup .x{font-family:var(--cop);font-weight:300;font-size:20.112px;line-height:1}
-.lockup .brand{display:block;transition:opacity .2s;width:205.837px;height:28.31px}
-.lockup .brand picture{display:contents}
+/* Lockup — obsessed. (Figma Light 56 → 48.5 אופטי: 282px) · x (Figma 48 lowercase = small cap → 39) · לוגו TERRATILES■ 210×29.83; gap 24 */
+.lockup{display:flex;align-items:center;gap:24px;direction:ltr;font-weight:300}
+.lockup .ob{font-family:var(--cop);font-weight:300;font-size:48.5px;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.lockup .x{font-family:var(--cop);font-weight:300;font-size:39px;line-height:1}
+.lockup .brand{display:block;width:210px;height:29.83px;flex-shrink:0}
 .lockup .brand img{width:100%;height:100%;display:block;max-width:none}
-.lockup .gname{font-family:var(--cop);font-weight:300;font-size:13px;line-height:1.4;text-align:center;letter-spacing:.02em;transition:opacity .2s}
-.lockup .gname .ln1{letter-spacing:.05em}
-.lockup a.gname:hover,.lockup a.brand:hover{opacity:.65}
 
-/* Body + divider + links group (gap 16; divider section padding 24/16/16) */
-.sp-main{display:flex;flex-direction:column;align-items:flex-end;gap:16px;width:100%}
-.sp-body{width:100%;font-family:var(--heb);font-weight:300;font-size:18px;line-height:19.468px;text-align:right;direction:rtl;color:var(--ink)}
-.sp-body p+p{margin-top:19.468px}
-/* פסקת הפתיחה = Regular (עברית); שתי הריצות הלועזיות (TERRATILES STUDIO, HOSTING DESIGNERS POP UP) Regular בשני ה-breakpoints */
-.sp-body p.lede{font-weight:400;line-height:1.3}
-.sp-body p.lede .lat{line-height:1;font-size:.8em;font-weight:400}
-/* טווחי תאריכים (26.10-9.11 וכו') לא נשברים במקף */
-.sp-body bdi{white-space:nowrap}
-/* ריצת Copperplate UPPERCASE צופפה את שורות הפתיחה ⇒ ריווח שורות מעט גדול ואחיד (כמו ma-ren / roni-liani) */
-.sp-divider{width:100%;display:flex;justify-content:flex-end;padding:24px 16px 16px}
-.sp-divider i{display:block;width:72px;height:1px;background:var(--divider)}
-a.sp-site{font-family:var(--cop);font-weight:300;font-size:14.8px;letter-spacing:.04em;color:var(--ink);transition:opacity .2s}
-a.sp-site:hover{opacity:.65}
-.sp-credit,.sp-ig{font-family:var(--heb);font-weight:300;font-size:18px;line-height:19.468px;color:var(--ink);text-align:right;direction:rtl}
-.sp-ig a.ig{color:inherit;transition:opacity .2s}
-.sp-ig a.ig:hover{opacity:.65}
+/* Text — 4 פסקאות FbEzmel Light 20 / 1.35 ברוחב 560 (שורה ריקה בין פסקאות; Figma 378 = 14 שורות × 27) */
+.sp-text{width:100%;display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.sp-body{width:560px;max-width:100%;font-family:var(--heb);font-weight:300;font-size:20px;line-height:1.35;direction:rtl;text-align:right}
+.sp-body p+p{margin-top:1.35em}
+/* ריצת Copperplate בתוך שורה עברית לא מגביהה את השורה (אחרת +1–2px לשורה) */
+.sp-body .lat{line-height:1}
 
-/* Hero card — 492×744, תמונה + scrim (gradient to-top rgba(0,0,0,.4)→0), לוקאפ לבן ממורכז — בלי כותרת */
-.sp-hero .img-col{flex:0 0 492px;display:flex;justify-content:flex-end;flex-shrink:0}
-.sp-hero .card{position:relative;width:492px;height:744px;overflow:hidden;background:#000;flex-shrink:0}
-.sp-hero .card>picture{display:contents}
-.sp-hero .card img.photo{width:100%;height:100%;object-fit:cover;display:block}
-.sp-hero .card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.4),rgba(0,0,0,0));z-index:1;pointer-events:none}
-.sp-hero .card .center-text{position:absolute;left:50%;top:calc(50% + .5px);transform:translate(-50%,-50%);width:358px;max-width:calc(100% - 32px);display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;z-index:2;text-align:center}
-.center-text .gname{font-family:var(--cop);font-weight:300;font-size:23px;line-height:1.35;letter-spacing:.05em}
-.center-text .x{font-family:var(--cop);font-weight:300;font-size:36px;line-height:37.008px}
-/* לוגו לבן — Figma 176.754×24.31 דסקטופ / 154.941×21.31 מובייל (אותו וקטור) */
-.center-text .rl-logo{width:176.754px;height:24.31px;display:block;max-width:100%}
+/* Divider 110×1 #CCC */
+.sp-divider{display:block;width:110px;height:1px;background:var(--rule)}
 
-/* ===== WORKS — 6 תמונות בלבד (בלי כיתובים), 4+2 LTR מיושרות לשמאל ברוחבי הפיגמה (291, gap 24 בשורה, 10 בין השורות — Figma 2163:95) ===== */
-.sp-works{background:var(--bg-grey);padding:64px var(--pad-x);display:flex;justify-content:center}
-.sp-works .works{width:100%;max-width:var(--max);display:grid;grid-template-columns:repeat(4,minmax(0,291px));justify-content:start;column-gap:24px;row-gap:10px}
-.wk{display:flex;flex-direction:column;min-width:0}
-.wk .shot{display:block;width:100%;aspect-ratio:94/114;overflow:hidden;background:#F4F1ED}
-.wk .shot picture{display:contents}
-.wk .shot img{width:100%;height:100%;object-fit:cover;display:block}
+/* Credits — gap 8, right-aligned. Copperplate Light 20 Figma → 17.8 אופטי (131px "@terratiles_"), עברית FbEzmel Light 20 / 1.35 */
+.sp-credits{display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}
+.sp-credits .c{font-family:var(--cop);font-weight:300;font-size:17.8px;line-height:21px;letter-spacing:0;white-space:nowrap}
+.sp-credits a.c{transition:opacity .2s}
+.sp-credits a.c:hover{opacity:.65}
+.sp-credits .h{font-family:var(--heb);font-weight:300;font-size:20px;line-height:1.35;direction:rtl}
 
-/* THE DESIGNER / THE CURATOR — artists-strip pattern, single card. סדר לפי הפיגמה: designer ואז curator */
+/* Hero — 620×990, צילום cover + הצללה rgba(0,0,0,.3); לוקאפ לבן ממורכז בעמודה, gap 16:
+   obsessed. Figma 56 → 48.5 · x 48 → 39 · לוגו לבן 280×39.773 */
+.sp-hero .img-col{flex:0 0 620px;min-width:0}
+.sp-hero .card{position:relative;width:620px;height:990px;overflow:hidden;background:#3a3631}
+.sp-hero .card picture{display:contents}
+.sp-hero .card img{width:100%;height:100%;object-fit:cover;display:block}
+.sp-hero .card::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.3);z-index:1;pointer-events:none}
+.sp-hero .card .center-text{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff;text-align:center;white-space:nowrap}
+.center-text .ob{font-family:var(--cop);font-weight:300;font-size:48.5px;line-height:1.2}
+.center-text .x{font-family:var(--cop);font-weight:300;font-size:39px;line-height:1.2}
+/* סלקטור חזק מ-.sp-hero .card img (התמונה הראשית: 100%/cover) — אחרת הלוגו נמתח על כל הכרטיס */
+.sp-hero .card .center-text .tt-logo{display:block;width:280px;height:39.773px;max-width:calc(100% - 32px);object-fit:contain}
+
+/* PHOTO STRIP — 4 תמונות cover, gap 16, padding 48/48/64, 420 גובה ב-1440 (Figma 2931:4032); מובייל 358×434 */
+.sp-photos{padding:48px 48px 64px;display:flex;justify-content:center;background:var(--white)}
+.sp-photos .inner{display:flex;gap:16px;width:100%;max-width:var(--panel-max)}
+.sp-photos .ph{flex:1 1 0;min-width:0;aspect-ratio:324/420;overflow:hidden;background:#F4F1ED}
+.sp-photos .ph picture{display:contents}
+.sp-photos .ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* THE DESIGNER / THE CURATOR — artists-strip pattern, single card; designer קודם, curator אחרון */
 .sp-curator{padding:32px var(--pad-x);display:flex;justify-content:center;background:var(--white)}
 .sp-curator .inner{display:flex;flex-direction:column;gap:16px;width:100%;max-width:var(--max)}
-.sp-curator .label{font-family:var(--cop);font-weight:300;font-size:28px;color:var(--ink);text-align:left;letter-spacing:.02em}
+/* label: Figma 28 (174px רוחב) → 24 אופטי; מובייל 20 → 17 */
+.sp-curator .label{font-family:var(--cop);font-weight:300;font-size:24px;color:var(--ink);text-align:left;letter-spacing:0}
 .sp-curator .strip{display:flex;flex-direction:row;gap:6px}
 .sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 178px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:inherit}
 .sp-curator .strip .img{width:178px;height:148px;overflow:hidden;background:#f3f1ee}
 .sp-curator .strip .img picture{display:contents}
 .sp-curator .strip .img img{width:100%;height:100%;object-fit:cover;transition:filter .25s}
-/* thumb המעצבים: ריבוע בתוך מסגרת 178×148 מיושר למעלה */
-.sp-curator .strip .img img.top{object-position:top}
 .sp-curator .strip .name{font-family:var(--cop);font-weight:300;font-size:18px;line-height:18px;color:var(--artist);text-align:center;letter-spacing:.04em}
-/* שם המעצבים — Figma Copperplate Light 16 (לא 18 כמו האוצרת) → 14 אופטי, כדי ש-"liron dinatchi &" ייכנס ב-178 בשתי שורות כבפריים */
-.sp-curator--designer .strip .name{font-size:14px}
+/* thumb המעצבים: ריבוע (designer-thumb-v2 = קרופ מרכזי 934² של הצילום) בתוך מסגרת 178×148, מיושר למעלה — כמו בפיגמה */
+.sp-curator .strip .img img.top{object-position:top}
+/* שמות המעצבים: Figma Light 18 (150px "liron dinatchi &") → 16 אופטי; מובייל 16 (133px) → 14.2, כרטיס 133 */
+.sp-curator--designer .strip .name{display:flex;flex-direction:column;gap:2px;line-height:normal;font-size:16px;white-space:nowrap}
+.only-m{display:none}
 a.artist-card:hover .img img{filter:brightness(.92)}
 a.artist-card:hover .name{color:var(--ink)}
 
@@ -122,82 +118,68 @@ a.artist-card:hover .name{color:var(--ink)}
 a.artist-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s,opacity .2s}
 a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
 
-/* credit text differs per breakpoint (Figma: "אוצרות:" desktop / "אוצרת התערוכה -" mobile) */
-.only-m{display:none}
-
 /* ===== RESPONSIVE ===== */
 @media (min-width:1320px){ :root{--pad-x:96px} }
 
+/* Tablet — ה-hero מתכווץ ביחס 620:990, העמודה נשארת קריאה */
 @media (max-width:1319px) and (min-width:769px){
-  :root{--col-gap:48px}
-  .sp-hero .row{gap:32px;min-width:0}
-  .sp-hero .img-col{flex:0 1 400px;min-width:0;justify-content:center}
-  .sp-hero .card{width:100%;max-width:400px;height:640px}
-  .sp-body .dbr{display:none}
+  .sp-hero .row{gap:40px}
+  .sp-hero .img-col{flex:0 1 46%}
+  .sp-hero .card{width:100%;height:auto;aspect-ratio:620/990}
+}
+@media (max-width:1100px) and (min-width:769px){
+  /* עמודה צרה: הלוקאפ יורד לשורה שנייה במקום לחרוג משמאל */
+  .sp-text .lead{white-space:normal}
+  .lockup{flex-wrap:wrap;justify-content:flex-end;row-gap:8px;max-width:100%;gap:12px}
+  .lockup .ob{font-size:36px}
+  .lockup .x{font-size:30px}
+  .lockup .brand{width:160px;height:22.727px}
+  .center-text .ob{font-size:34.7px}
+  .center-text .x{font-size:26.2px}
+  .sp-hero .card .center-text .tt-logo{width:200px;height:28.41px}
 }
 
-/* Mobile (2163:168): hero full-bleed 390×520 under the header, then one white column.
-   Order: 1 hero · 2 chip · 3 lockup · 4 body · 5-8 divider/site/instagram/credit · 9+ works · designer · curator */
+/* Mobile (2931:4086): hero 390×520 מתחת להדר, ואז בלוק לבן: padding 24/16/32, gap 24 */
 @media (max-width:768px){
   :root{--pad-x:16px}
+  .sp-hero{padding:0;background:var(--white)}
+  .sp-hero .row{flex-direction:column-reverse;gap:0;align-items:stretch}
+  .sp-hero .img-col{flex:none;width:100%}
+  .sp-hero .card{width:100%;height:520px}
+  /* Hero lockup מובייל: obsessed. 40 → 34.7 · x 32 → 26.2 · לוגו 160×22.727; gap 12 */
+  .sp-hero .card .center-text{gap:12px}
+  .center-text .ob{font-size:34.7px}
+  .center-text .x{font-size:26.2px}
+  .sp-hero .card .center-text .tt-logo{width:160px;height:22.727px}
+  .sp-hero .text-col{padding:24px 16px 32px;gap:24px}
 
-  .sp-hero,.sp-hero .row,.sp-hero .text-col,.chip-row,.sp-main,
-  .sp-works,.sp-works .works{display:contents}
+  a.chip{padding:4px 8px;font-size:16px;line-height:1.35}
+  /* obsessed. 26 Figma → 22.6 אופטי (131px); x 22 → 18; לוגו 120×17.045; gap 12 */
+  .lockup{gap:12px}
+  .lockup .ob{font-size:22.6px}
+  .lockup .x{font-size:18px}
+  .lockup .brand{width:120px;height:17.045px}
+  /* Figma מעגל את גובה השורה ל-22px (16×1.35=21.6) — גם בשורות הריקות (Figma 352 = 16 שורות × 22) */
+  .sp-body{width:100%;font-size:16px;line-height:22px}
+  .sp-body p+p{margin-top:22px}
+  .sp-divider{width:72px}
+  .sp-credits .c{font-size:14.2px;line-height:16px}
 
-  .sp-hero .img-col{order:1;flex:none;width:100%;justify-content:center}
-  a.chip{order:2}
-  .lockup{order:3}
-  .sp-body{order:4}
-  .sp-divider{order:5}
-  a.sp-site{order:6}
-  .sp-ig{order:7}
-  .sp-credit{order:8}
-  .wk:nth-child(1){order:9}
-  .wk:nth-child(2){order:10}
-  .wk:nth-child(3){order:11}
-  .wk:nth-child(4){order:12}
-  .wk:nth-child(5){order:13}
-  .wk:nth-child(6){order:14}
-  .sp-curator--designer{order:20}
-  .sp-curator--curator{order:21}
+  /* Photos — 358×434, gap 16, padding 24/16/32 */
+  .sp-photos{padding:24px 16px 32px}
+  .sp-photos .inner{flex-direction:column}
+  .sp-photos .ph{flex:none;width:100%;aspect-ratio:358/434}
+  .sp-credits .h{font-size:16px;line-height:1.35}
 
-  .only-d{display:none}
-  .only-m{display:inline}
-
-  /* Hero — full-bleed 390×520 + scrim; קבוצה ממורכזת ברוחב 286.4, gap 6.4 */
-  .sp-hero .card{width:100%;max-width:none;height:520px}
-  .sp-hero .card .center-text{gap:6.4px;width:286.4px}
-  .center-text .gname{font-size:18px}
-  .center-text .x{font-size:28.8px;line-height:1}
-  .center-text .rl-logo{width:154.941px;height:21.31px}
-
-  /* Info blocks — white background, padding 16, 24px rhythm */
-  a.chip{margin:24px 16px 0 auto;font-size:16px;line-height:17.305px}
-  .lockup{background:var(--white);padding:24px 16px 0;width:100%;justify-content:flex-end}
-  .lockup .brand{width:138.146px;height:19px}
-  .sp-body{background:var(--white);padding:24px 16px 0;width:100%;font-size:16px;line-height:17.305px}
-  .sp-body p+p{margin-top:17.305px}
-  .sp-body .dbr{display:none}
-  .sp-body p.lede .lat{font-size:.78em;letter-spacing:0}
-  .sp-divider{background:var(--white);padding:24px 32px 0;width:100%}
-  .sp-divider i{background:#EFEFEF}
-  a.sp-site{background:var(--white);padding:16px 16px 0;width:100%;text-align:right;font-size:14.8px}
-  .sp-ig,.sp-credit{background:var(--white);padding:10px 16px 0;width:100%;font-size:16px;line-height:17.305px}
-
-  /* Works — כרטיס ברוחב התוכן (358), 24 בין כרטיסים */
-  .wk{background:var(--white);padding:24px 16px 0;width:100%}
-  .wk:last-child{padding-bottom:24px}
-
-  /* Strips (Figma mobile: designer thumb 132×110, curator 96×80) */
   .sp-curator{padding:32px 16px}
-  .sp-curator--designer{padding:32px 16px 8px}
-  .sp-curator .label{font-size:16px}
+  .sp-curator .label{font-size:17px}
   .sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 112px}
   .sp-curator .strip .img{width:96px;height:80px}
-  .sp-curator .strip .name{font-size:13px;line-height:16px}
-  .sp-curator--designer .strip>.artist-card{flex:0 0 132px}
-  .sp-curator--designer .strip .img{width:132px;height:110px}
-  .sp-curator--designer .strip .name{line-height:18px}
+  .sp-curator .strip .name{font-size:16px;line-height:18px}
+  .sp-curator--designer .strip>.artist-card{flex:0 0 133px}
+  .sp-curator--designer .strip .name{font-size:14.2px;line-height:normal}
+  .only-d{display:none}
+  .only-m{display:inline}
 }
 </style>
 <!-- SEO:auto:start -->
@@ -211,18 +193,18 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
 <meta property="og:site_name" content="ZIELINSKI &amp; ROZEN">
 <meta property="og:locale" content="he_IL">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Terratiles Studio X The Art Gallery — Zielinski &amp; Rozen">
-<meta property="og:description" content="גלריית ארז זילינסקי רוזן בכיכר המדינה מארחת את לירון ועידן מהמותג TERRATILES STUDIO ב־HOSTING DESIGNERS POP UP, 26.10–9.11.2026. אוצרות: קורין אברהם.">
+<meta property="og:title" content="OBSESSED. X Terratiles Studio — Zielinski &amp; Rozen">
+<meta property="og:description" content="OBSESSED. × TERRATILES STUDIO — לירון דינצ׳י ועידן מזרחי מעצבים ומייצרים בעבודת יד רהיטים המשלבים נגרות ואריחי קרמיקה. גלריית כיכר המדינה, אוצרת התערוכה: קורין אברהם.">
 <meta property="og:url" content="https://art.zrp.co.il/sponsors/terratiles-studio/">
 <meta property="og:image" content="https://art.zrp.co.il/og/sponsors-terratiles-studio-hero.jpg">
 <meta property="og:image:width" content="1086">
 <meta property="og:image:height" content="570">
-<meta property="og:image:alt" content="Terratiles Studio X The Art Gallery — Zielinski &amp; Rozen">
+<meta property="og:image:alt" content="OBSESSED. X Terratiles Studio — Zielinski &amp; Rozen">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Terratiles Studio X The Art Gallery — Zielinski &amp; Rozen">
-<meta name="twitter:description" content="גלריית ארז זילינסקי רוזן בכיכר המדינה מארחת את לירון ועידן מהמותג TERRATILES STUDIO ב־HOSTING DESIGNERS POP UP, 26.10–9.11.2026. אוצרות: קורין אברהם.">
+<meta name="twitter:title" content="OBSESSED. X Terratiles Studio — Zielinski &amp; Rozen">
+<meta name="twitter:description" content="OBSESSED. × TERRATILES STUDIO — לירון דינצ׳י ועידן מזרחי מעצבים ומייצרים בעבודת יד רהיטים המשלבים נגרות ואריחי קרמיקה. גלריית כיכר המדינה, אוצרת התערוכה: קורין אברהם.">
 <meta name="twitter:image" content="https://art.zrp.co.il/og/sponsors-terratiles-studio-hero.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://art.zrp.co.il/sponsors/terratiles-studio/#webpage","url":"https://art.zrp.co.il/sponsors/terratiles-studio/","name":"Terratiles Studio X The Art Gallery — Zielinski & Rozen","isPartOf":{"@id":"https://art.zrp.co.il/#website"},"publisher":{"@id":"https://art.zrp.co.il/#org"},"description":"גלריית ארז זילינסקי רוזן בכיכר המדינה מארחת את לירון ועידן מהמותג TERRATILES STUDIO ב־HOSTING DESIGNERS POP UP, 26.10–9.11.2026. אוצרות: קורין אברהם.","about":[{"@type":"Brand","name":"Terratiles Studio","url":"https://www.terratilestudio.com"}]},{"@type":"Event","@id":"https://art.zrp.co.il/sponsors/terratiles-studio/#event","url":"https://art.zrp.co.il/sponsors/terratiles-studio/","name":"Terratiles Studio X The Art Gallery — Zielinski & Rozen","image":"https://art.zrp.co.il/og/sponsors-terratiles-studio-hero.jpg","organizer":{"@id":"https://art.zrp.co.il/#org"},"location":{"@type":"ArtGallery","@id":"https://art.zrp.co.il/galleries/medina/#gallery","name":"Kikar Hamedina Gallery","url":"https://art.zrp.co.il/galleries/medina/","address":{"@type":"PostalAddress","streetAddress":"Jabotinsky 131","addressLocality":"Tel Aviv","addressCountry":"IL"}},"startDate":"2026-10-26","endDate":"2026-11-09","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Terratiles Studio","item":"https://art.zrp.co.il/sponsors/terratiles-studio/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://art.zrp.co.il/sponsors/terratiles-studio/#webpage","url":"https://art.zrp.co.il/sponsors/terratiles-studio/","name":"OBSESSED. X Terratiles Studio — Zielinski & Rozen","isPartOf":{"@id":"https://art.zrp.co.il/#website"},"publisher":{"@id":"https://art.zrp.co.il/#org"},"description":"OBSESSED. × TERRATILES STUDIO — לירון דינצ׳י ועידן מזרחי מעצבים ומייצרים בעבודת יד רהיטים המשלבים נגרות ואריחי קרמיקה. גלריית כיכר המדינה, אוצרת התערוכה: קורין אברהם.","image":"https://art.zrp.co.il/og/sponsors-terratiles-studio-hero.jpg","about":[{"@type":"Brand","name":"Terratiles Studio","url":"https://www.terratilestudio.com","sameAs":"https://www.instagram.com/terratiles_/"},{"@type":"ExhibitionEvent","@id":"https://art.zrp.co.il/exhibitions/obsessed/#event","name":"OBSESSED."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"OBSESSED.","item":"https://art.zrp.co.il/exhibitions/obsessed/"},{"@type":"ListItem","position":2,"name":"Terratiles Studio","item":"https://art.zrp.co.il/sponsors/terratiles-studio/"}]}]}</script>
 <!-- SEO:auto:end -->
 </head>
 <body>
@@ -231,46 +213,44 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
 
 <main class="sponsor">
 
-  <!-- PANEL — TERRATILES STUDIO: text column left (right-aligned content), hero card right (Figma 2163:11 desktop / 2163:168 mobile) -->
+  <!-- PANEL — OBSESSED. X TERRATILES STUDIO: text column left (right-aligned content), hero card right (Figma 2931:3978 desktop / 2931:4304 mobile) -->
   <section class="sp-hero">
     <div class="row">
 
       <div class="text-col">
-        <div class="chip-row">
-          <a class="chip heb" href="../../galleries/medina/">גלריית כיכר המדינה</a>
-        </div>
+        <a class="chip heb" href="../../galleries/medina/">גלריית כיכר המדינה</a>
 
         <h1 class="lockup">
-          <a class="brand" href="https://www.terratilestudio.com" target="_blank" rel="noopener" aria-label="Terratiles Studio"><img src="../../images/sponsors/terratiles-studio/terratiles-logo.svg" width="205.837" height="28.31" alt="Terratiles Studio" decoding="async"></a>
-          <span class="x">X</span>
-          <a class="gname" href="../../"><span class="ln1">the art gallery by</span><br>erez zielinski rozen</a>
+          <a class="ob" href="../../exhibitions/obsessed/">obsessed.</a>
+          <span class="x">x</span>
+          <a class="brand" href="https://www.instagram.com/terratiles_/" target="_blank" rel="noopener" aria-label="Terratiles Studio"><img src="../../images/sponsors/terratiles-studio/terratiles-wordmark.svg" width="210" height="29.83" alt="Terratiles Studio" decoding="async"></a>
         </h1>
 
-        <div class="sp-main">
+        <div class="sp-text">
           <div class="sp-body heb">
-            <p class="lede">גלריית <a class="artist-link" href="../../about/">ארז זילינסקי רוזן</a> בכיכר המדינה מארחת את לירון ועידן מהמותג <span class="lat">terratiles studio</span> ב־<span class="lat">Hosting Designers Pop Up</span>. יציגו בגלריה בין התאריכים ה<bdi dir="ltr">26.10-9.11</bdi>, וישתתפו בפופ אפ בין התאריכים <bdi dir="ltr">29-31.10</bdi>, <bdi dir="ltr">5-7.11</bdi>.</p>
-            <p><span class="lat">terratiles studio</span> נולד מתוך החיבור הזוגי והיצירתי בין לירון דינצ'י, מעצבת פנים, לעידן, מהנדס בניין. החיבור בין העולמות שלהם הפך לשפה משותפת של עיצוב, חומר וחשיבה מבנית, שמקבלת ביטוי ברהיטים בעבודת יד המחופים באריחי קרמיקה.</p>
-            <p>נקודת המוצא של הסטודיו היא האריח - חומר יומיומי ומוכר, שהופך לבסיס ליצירת רהיטים בעלי נוכחות פיסולית. כל פריט מתוכנן ונבנה מתוך משחק בין גריד, צבע, חומר ופרופורציה, כשהאריחים מרכיבים גם את המבנה, מגדירים את הקצב ומעניקים לכל רהיט נוכחות. <br class="dbr">לצד הדגמים הקיימים, הסטודיו יוצר פריטים בהתאמה אישית מלאה.</p>
-            <p>עבודתם של <span class="lat">terratiles studio</span> נעה בין עיצוב לאמנות שימושית: רהיטים שנועדו להשתלב בחיי היומיום, ובה בעת להכניס לחלל צבע, חומר ואופי.</p>
+            <p>לירון דינצ׳י, מעצבת פנים בת 27, ועידן מזרחי, הנדסאי בניין בן 29, מתגוררים בתל אביב והקימו יחד את <span class="lat">terratiles studio</span>. בסטודיו שלהם בתל אביב הם מעצבים ומייצרים בעבודת יד רהיטים המשלבים נגרות ואריחי קרמיקה.</p>
+            <p>נקודת המוצא של <span class="lat">terratiles studio</span> היא האריח, חומר יומיומי ומוכר שהופך לבסיס ליצירת רהיטים בעלי נוכחות פיסולית.</p>
+            <p>כל פריט מתוכנן ומיוצר בעבודת יד, מתוך משחק בין גריד, צבע, חומר ופרופורציה. האריחים מגדירים את הצורה ואת הקצב, ומעניקים לכל רהיט אופי משלו.</p>
+            <p>הרהיטים נעים בין עיצוב לאמנות שימושית. הם נועדו להשתלב בחיי היומיום ובה בעת להכניס לחלל צבע, חומר ואופי.</p>
           </div>
+        </div>
 
-          <div class="sp-divider" aria-hidden="true"><i></i></div>
+        <i class="sp-divider" aria-hidden="true"></i>
 
-          <a class="sp-site" href="https://www.terratilestudio.com" target="_blank" rel="noopener">www.terratilestudio.com</a>
-
-          <div class="sp-ig heb">אינסטגרם: <a class="ig" href="https://www.instagram.com/terratiles_/" target="_blank" rel="noopener"><bdi class="lat" dir="ltr">@terratiles_</bdi></a></div>
-
-          <div class="sp-credit heb"><span class="only-d">אוצרות: </span><span class="only-m">אוצרת התערוכה - </span><a class="artist-link" href="../../curators/korin-avraham/">קורין אברהם</a></div>
+        <div class="sp-credits">
+          <span class="h heb">לירון דינצ׳י | עידן מזרחי</span>
+          <a class="c" href="https://www.instagram.com/terratiles_/" target="_blank" rel="noopener">@terratiles_</a>
+          <span class="h heb">אוצרת התערוכה - <a class="artist-link" href="../../curators/korin-avraham/">קורין אברהם</a></span>
         </div>
       </div>
 
       <div class="img-col">
         <div class="card">
-          <img class="photo" src="../../images/sponsors/terratiles-studio/hero.webp" srcset="../../images/sponsors/terratiles-studio/hero-480w.webp 480w, ../../images/sponsors/terratiles-studio/hero-768w.webp 768w, ../../images/sponsors/terratiles-studio/hero.webp 1086w" sizes="(max-width:768px) 100vw, (max-width:1319px) 400px, 492px" width="1086" height="1448" alt="שידה מחופה באריחי קרמיקה בדוגמת שחמט של TERRATILES STUDIO — HOSTING DESIGNERS POP UP בגלריית כיכר המדינה" decoding="async" fetchpriority="high">
-          <div class="center-text">
-            <div class="gname"><span class="ln1">the art gallery by</span><br>erez zielinski rozen</div>
-            <div class="x">X</div>
-            <img class="rl-logo" src="../../images/sponsors/terratiles-studio/terratiles-logo-white.svg" width="176.754" height="24.31" alt="Terratiles Studio" decoding="async">
+          <img src="../../images/sponsors/terratiles-studio/hero.webp" srcset="../../images/sponsors/terratiles-studio/hero-480w.webp 480w, ../../images/sponsors/terratiles-studio/hero-768w.webp 768w, ../../images/sponsors/terratiles-studio/hero.webp 1086w" sizes="(max-width:768px) 100vw, (max-width:1319px) 46vw, 620px" width="1086" height="1448" alt="שידה מחופה באריחי קרמיקה בדוגמת שחמט של TERRATILES STUDIO" decoding="async" fetchpriority="high">
+          <div class="center-text" aria-hidden="true">
+            <div class="ob">obsessed.</div>
+            <div class="x">x</div>
+            <img class="tt-logo" src="../../images/sponsors/terratiles-studio/terratiles-wordmark-white.svg" width="280" height="39.773" alt="" decoding="async">
           </div>
         </div>
       </div>
@@ -278,40 +258,24 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
     </div>
   </section>
 
-  <!-- WORKS — 6 תמונות בלבד (Figma desktop 2163:11 / mobile 2163:168). סדר ה-DOM = סדר המובייל. -->
-  <section class="sp-works" aria-label="Terratiles Studio">
-    <div class="works">
-
-      <article class="wk">
-        <div class="shot"><img src="../../images/sponsors/terratiles-studio/blue-table.webp" width="768" height="1376" alt="שולחן נמוך מחופה באריחי קרמיקה כחולים עם ספרים ופרחים" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="wk">
-        <div class="shot"><img src="../../images/sponsors/terratiles-studio/checker-cubes.webp" width="768" height="1376" alt="שידות מחופות באריחים בדוגמת שחמט בבז׳ וכחול ליד מיטה" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="wk">
-        <div class="shot"><img src="../../images/sponsors/terratiles-studio/bench.webp" srcset="../../images/sponsors/terratiles-studio/bench-480w.webp 480w, ../../images/sponsors/terratiles-studio/bench-768w.webp 768w, ../../images/sponsors/terratiles-studio/bench.webp 1398w" sizes="(max-width:768px) 100vw, (max-width:1319px) 22vw, 291px" width="1398" height="1125" alt="ספסל מחופה באריחי קרמיקה בהירים" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="wk">
-        <div class="shot"><img src="../../images/sponsors/terratiles-studio/brown-cube.webp" srcset="../../images/sponsors/terratiles-studio/brown-cube-480w.webp 480w, ../../images/sponsors/terratiles-studio/brown-cube-768w.webp 768w, ../../images/sponsors/terratiles-studio/brown-cube.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1319px) 22vw, 291px" width="1600" height="1066" alt="קובייה מחופה באריחי קרמיקה חומים כהים" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="wk">
-        <div class="shot"><img src="../../images/sponsors/terratiles-studio/green-cube.webp" srcset="../../images/sponsors/terratiles-studio/green-cube-480w.webp 480w, ../../images/sponsors/terratiles-studio/green-cube-768w.webp 768w, ../../images/sponsors/terratiles-studio/green-cube.webp 1600w" sizes="(max-width:768px) 100vw, (max-width:1319px) 22vw, 291px" width="1600" height="1066" alt="קובייה מחופה באריחי קרמיקה ירוקים" loading="lazy" decoding="async"></div>
-      </article>
-      <article class="wk">
-        <div class="shot"><img src="../../images/sponsors/terratiles-studio/pastel-cubes.webp" srcset="../../images/sponsors/terratiles-studio/pastel-cubes-480w.webp 480w, ../../images/sponsors/terratiles-studio/pastel-cubes-768w.webp 768w, ../../images/sponsors/terratiles-studio/pastel-cubes.webp 1448w" sizes="(max-width:768px) 100vw, (max-width:1319px) 22vw, 291px" width="1448" height="1086" alt="שתי קוביות מחופות באריחים תכלת וצהוב" loading="lazy" decoding="async"></div>
-      </article>
-
+  <!-- PHOTO STRIP — 4 תמונות (Figma 2931:4032 desktop / 2931:4353 mobile) -->
+  <section class="sp-photos" aria-label="Terratiles Studio">
+    <div class="inner">
+      <div class="ph"><img src="../../images/sponsors/terratiles-studio/bench.webp" srcset="../../images/sponsors/terratiles-studio/bench-480w.webp 480w, ../../images/sponsors/terratiles-studio/bench-768w.webp 768w, ../../images/sponsors/terratiles-studio/bench.webp 1398w" sizes="(max-width:768px) 100vw, 25vw" width="1398" height="1125" alt="ספסל מחופה באריחי קרמיקה בהירים" loading="lazy" decoding="async"></div>
+      <div class="ph"><img src="../../images/sponsors/terratiles-studio/pastel-cubes.webp" srcset="../../images/sponsors/terratiles-studio/pastel-cubes-480w.webp 480w, ../../images/sponsors/terratiles-studio/pastel-cubes-768w.webp 768w, ../../images/sponsors/terratiles-studio/pastel-cubes.webp 1448w" sizes="(max-width:768px) 100vw, 25vw" width="1448" height="1086" alt="שתי קוביות מחופות באריחים תכלת וצהוב" loading="lazy" decoding="async"></div>
+      <div class="ph"><img src="../../images/sponsors/terratiles-studio/blue-table.webp" width="768" height="1376" alt="שולחן נמוך מחופה באריחי קרמיקה כחולים עם ספרים ופרחים" loading="lazy" decoding="async"></div>
+      <div class="ph"><img src="../../images/sponsors/terratiles-studio/checker-cubes.webp" width="768" height="1376" alt="שידות מחופות באריחים בדוגמת שחמט בבז׳ וכחול ליד מיטה" loading="lazy" decoding="async"></div>
     </div>
   </section>
 
-  <!-- THE DESIGNER — liron dinatchi & idan mizrachi (Figma: desktop label The Designer / mobile The Designers) (אין דף אומן — כרטיס לא מקושר, כמו שאר מעצבי הפופ-אפ) -->
+  <!-- THE DESIGNER — liron dinatchi & idan mizrahi (Figma: desktop "the designer" / mobile "the designers"; אין דף אומן — כרטיס לא מקושר) -->
   <section class="sp-curator sp-curator--designer" aria-label="המעצבים">
     <div class="inner">
       <div class="label"><span class="only-d">the designer</span><span class="only-m">the designers</span></div>
       <div class="strip" role="list">
         <div class="artist-card" role="listitem">
-          <div class="img"><img class="top" src="../../images/sponsors/terratiles-studio/designer-thumb.webp" width="712" height="712" alt="liron dinatchi &amp; idan mizrachi" loading="lazy" decoding="async"></div>
-          <div class="name">liron dinatchi &amp;<br>idan mizrachi</div>
+          <div class="img"><img class="top" src="../../images/sponsors/terratiles-studio/designer-thumb-v2.webp" width="712" height="712" alt="liron dinatchi &amp; idan mizrahi" loading="lazy" decoding="async"></div>
+          <div class="name"><span>liron dinatchi &amp;</span><span>idan mizrahi</span></div>
         </div>
       </div>
     </div>
