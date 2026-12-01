@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBSESSED. X Jewjew Crush — Zielinski &amp; Rozen</title>
+<link rel="preload" href="../../פונטים/Copperplate-Light.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../../פונטים/FbEzmel-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="../../components/site-boot.css">
+<meta name="description" content="OBSESSED. × JEW JEW CRUSH — שיתוף פעולה אופנתי עם המותג הפריזאי JEW JEW CRUSH ואשת האופנה סטפני רוש: סווטשירטים עם הסלוגן של התערוכה, בבלעדיות בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.">
+<style>
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate-Light.woff2") format("woff2"),url("../../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate.woff2") format("woff2"),url("../../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/CopperplateCC-Bold.woff2") format("woff2"),url("../../פונטים/CopperplateCC-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Light.woff2") format("woff2"),url("../../פונטים/FbEzmel-Light.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Regular.woff2") format("woff2"),url("../../פונטים/FbEzmel-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+
+:root{
+  --white:#FFFFFF;--bg-grey:#EEF0EF;--ink:#1B1B1B;--artist:#828282;
+  --rule:#CCCCCC;
+  --hero-bg:#FFFFFF;      /* רקע כרטיס ה-hero ותמונות הרצועה (contain) */
+  --max:1248px;
+  --panel-max:1344px;     /* Figma 1440 − 2×48 */
+  --cop:"Copperplate","Noto Sans Arabic","Times New Roman",serif;
+  --heb:"FbEzmel","Noto Sans Arabic","Arial Hebrew","David Libre",serif;
+  --pad-x:48px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--white);color:var(--ink);font-family:var(--cop);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+
+body{text-transform:uppercase}
+.heb,.heb *,[dir="rtl"],[dir="rtl"] *{text-transform:none;font-family:var(--heb)}
+.heb .lat{font-family:var(--cop);font-weight:300;text-transform:uppercase;font-size:.88em;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
+
+/* ===== OBSESSED. PARTNER PAGE — JEW JEW CRUSH (מותג אופנה פריזאי, עם סטפני רוש) × OBSESSED. — גלריית כיכר המדינה
+   Figma desktop 2931:3796 / mobile 2931:4153. בסיס = sponsors/amor (תבנית "OBSESSED. partner").
+   סדר: panel (טקסט שמאל, hero 620×990 ימין) → photo strip (3 סווטשירטים) → the curator ===== */
+.sponsor{display:flex;flex-direction:column;background:var(--white)}
+
+/* PANEL — #EEF0EF, padding 72/48/48, gap 64 (Figma) */
+.sp-hero{background:var(--bg-grey);padding:72px 48px 48px;display:flex;justify-content:center}
+.sp-hero .row{display:flex;gap:64px;align-items:flex-start;width:100%;max-width:var(--panel-max)}
+.sp-hero .text-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:40px}
+
+/* Chip — 1px #1B1B1B, padding 6/12, FbEzmel Light 22 */
+a.chip{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid var(--ink);font-family:var(--heb);font-weight:300;font-size:22px;line-height:normal;color:var(--ink);direction:rtl;transition:opacity .2s}
+a.chip:hover{opacity:.65}
+
+/* Lockup — obsessed. (Figma Light 56 → 48.5 אופטי: 282px בפיגמה) · x (Figma 48 lowercase = small cap, 24px רוחב → 39 אופטי) · לוגו jewjew crush 170×58.263; gap 24 */
+.lockup{display:flex;align-items:center;gap:24px;direction:ltr;font-weight:300}
+.lockup .ob{font-family:var(--cop);font-weight:300;font-size:48.5px;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.lockup .x{font-family:var(--cop);font-weight:300;font-size:39px;line-height:1}
+.lockup .brand{display:block;width:170px;height:58.263px;flex-shrink:0}
+.lockup .brand img{width:100%;height:100%;display:block;max-width:none}
+
+/* Text — gap 4: שורת פתיחה Copperplate 20 → 17.3 אופטי, ואז שתי פסקאות FbEzmel Light 20 / 1.35 ברוחב 560 (שורה ריקה בין פסקאות) */
+.sp-text{width:100%;display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
+.sp-text .lead{font-family:var(--cop);font-weight:300;font-size:17.3px;line-height:normal;white-space:nowrap}
+.sp-body{width:560px;max-width:100%;font-family:var(--heb);font-weight:300;font-size:20px;line-height:1.35;direction:rtl;text-align:right}
+.sp-body p+p{margin-top:1.35em}
+
+/* Divider 110×1 #CCC */
+.sp-divider{display:block;width:110px;height:1px;background:var(--rule)}
+
+/* Credits — gap 8, right-aligned. Copperplate Light 20 Figma → 17.3 אופטי (327px "craft cocktails…"), עברית FbEzmel Light 20 */
+.sp-credits{display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}
+.sp-credits .c{font-family:var(--cop);font-weight:300;font-size:17.3px;line-height:21px;letter-spacing:0;white-space:nowrap}
+.sp-credits a.c{transition:opacity .2s}
+.sp-credits a.c:hover{opacity:.65}
+.sp-credits .h{font-family:var(--heb);font-weight:300;font-size:20px;line-height:normal;direction:rtl}
+
+/* Hero — 620×990, רקע #FCEDE8, התמונה ב-contain */
+.sp-hero .img-col{flex:0 0 620px;min-width:0}
+.sp-hero .card{position:relative;width:620px;height:990px;overflow:hidden;background:var(--hero-bg)}
+.sp-hero .card picture{display:contents}
+.sp-hero .card img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* PHOTO STRIP — 3 תמונות, gap 16, padding 48/48/64, גובה 420 ב-1440 (contain על לבן) */
+.sp-photos{padding:48px 48px 64px;display:flex;justify-content:center;background:var(--white)}
+.sp-photos .inner{display:flex;gap:16px;width:100%;max-width:var(--panel-max)}
+.sp-photos .ph{flex:1 1 0;min-width:0;aspect-ratio:437.33/420;background:var(--hero-bg);overflow:hidden}
+.sp-photos .ph picture{display:contents}
+.sp-photos .ph img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* THE CURATOR — artists-strip pattern, single card */
+.sp-curator{padding:32px var(--pad-x);display:flex;justify-content:center;background:var(--white)}
+.sp-curator .inner{display:flex;flex-direction:column;gap:16px;width:100%;max-width:var(--max)}
+/* label: Figma 28 (174px רוחב) → 24 אופטי; מובייל 20 → 17 */
+.sp-curator .label{font-family:var(--cop);font-weight:300;font-size:24px;color:var(--ink);text-align:left;letter-spacing:0}
+.sp-curator .strip{display:flex;flex-direction:row;gap:6px}
+.sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 178px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:inherit}
+.sp-curator .strip .img{width:178px;height:148px;overflow:hidden;background:#f3f1ee}
+.sp-curator .strip .img picture{display:contents}
+.sp-curator .strip .img img{width:100%;height:100%;object-fit:cover;transition:filter .25s}
+.sp-curator .strip .name{font-family:var(--cop);font-weight:300;font-size:18px;line-height:18px;color:var(--artist);text-align:center;letter-spacing:.04em}
+a.artist-card:hover .img img{filter:brightness(.92)}
+a.artist-card:hover .name{color:var(--ink)}
+
+/* artist-link: אזכור אומן/אוצרת = קישור (docs/artist-linking.md) */
+a.artist-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s,opacity .2s}
+a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width:1320px){ :root{--pad-x:96px} }
+
+/* Tablet — ה-hero מתכווץ ביחס 620:990, העמודה נשארת קריאה */
+@media (max-width:1319px) and (min-width:769px){
+  .sp-hero .row{gap:40px}
+  .sp-hero .img-col{flex:0 1 46%}
+  .sp-hero .card{width:100%;height:auto;aspect-ratio:620/990}
+}
+@media (max-width:1100px) and (min-width:769px){
+  /* עמודה צרה: הלוקאפ יורד לשורה שנייה במקום לחרוג משמאל */
+  .sp-text .lead{white-space:normal}
+  .lockup{flex-wrap:wrap;justify-content:flex-end;row-gap:8px;max-width:100%;gap:16px}
+  .lockup .ob{font-size:36px}
+  .lockup .x{font-size:30px}
+  .lockup .brand{width:128px;height:43.87px}
+}
+
+/* Mobile (2931:4086): hero 390×520 מתחת להדר, ואז בלוק לבן: padding 24/16/32, gap 24 */
+@media (max-width:768px){
+  :root{--pad-x:16px}
+  .sp-hero{padding:0;background:var(--white)}
+  .sp-hero .row{flex-direction:column-reverse;gap:0;align-items:stretch}
+  .sp-hero .img-col{flex:none;width:100%}
+  .sp-hero .card{width:100%;height:520px}
+  .sp-hero .text-col{padding:24px 16px 32px;gap:24px}
+
+  a.chip{padding:4px 8px;font-size:16px;line-height:1.35}
+  /* obsessed. 26 Figma → 22.6 אופטי (131px); x 22 → 18 אופטי; לוגו 96×32.901; gap 12 */
+  .lockup{gap:12px}
+  .lockup .ob{font-size:22.6px}
+  .lockup .x{font-size:18px}
+  .lockup .brand{width:96px;height:32.901px}
+  .sp-text{gap:3px}
+  .sp-text .lead{font-size:13.8px;white-space:normal}
+  .sp-body{width:100%;font-size:16px}
+  .sp-divider{width:72px}
+  .sp-credits .c{font-size:13.8px;line-height:16px}
+  .sp-credits .h{font-size:16px;line-height:1.35}
+
+  /* Photos — ריבועים 358, gap 16, padding 24/16/32 */
+  .sp-photos{padding:24px 16px 32px}
+  .sp-photos .inner{flex-direction:column}
+  .sp-photos .ph{flex:none;width:100%;aspect-ratio:1}
+
+  .sp-curator{padding:32px 16px}
+  .sp-curator .label{font-size:17px}
+  .sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 112px}
+  .sp-curator .strip .img{width:96px;height:80px}
+  .sp-curator .strip .name{font-size:16px;line-height:18px}
+}
+</style>
+<!-- SEO:auto:start -->
+<link rel="canonical" href="https://art.zrp.co.il/sponsors/jewjew-crush/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="ZIELINSKI &amp; ROZEN">
+<meta property="og:locale" content="he_IL">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OBSESSED. X Jewjew Crush — Zielinski &amp; Rozen">
+<meta property="og:description" content="OBSESSED. × JEW JEW CRUSH — שיתוף פעולה אופנתי עם המותג הפריזאי JEW JEW CRUSH ואשת האופנה סטפני רוש: סווטשירטים עם הסלוגן של התערוכה, בבלעדיות בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.">
+<meta property="og:url" content="https://art.zrp.co.il/sponsors/jewjew-crush/">
+<meta property="og:image" content="https://art.zrp.co.il/og/sponsors-jewjew-crush-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OBSESSED. X Jewjew Crush — Zielinski &amp; Rozen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OBSESSED. X Jewjew Crush — Zielinski &amp; Rozen">
+<meta name="twitter:description" content="OBSESSED. × JEW JEW CRUSH — שיתוף פעולה אופנתי עם המותג הפריזאי JEW JEW CRUSH ואשת האופנה סטפני רוש: סווטשירטים עם הסלוגן של התערוכה, בבלעדיות בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.">
+<meta name="twitter:image" content="https://art.zrp.co.il/og/sponsors-jewjew-crush-hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://art.zrp.co.il/sponsors/jewjew-crush/#webpage","url":"https://art.zrp.co.il/sponsors/jewjew-crush/","name":"OBSESSED. X Jewjew Crush — Zielinski & Rozen","isPartOf":{"@id":"https://art.zrp.co.il/#website"},"publisher":{"@id":"https://art.zrp.co.il/#org"},"description":"OBSESSED. × JEW JEW CRUSH — שיתוף פעולה אופנתי עם המותג הפריזאי JEW JEW CRUSH ואשת האופנה סטפני רוש: סווטשירטים עם הסלוגן של התערוכה, בבלעדיות בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.","image":"https://art.zrp.co.il/og/sponsors-jewjew-crush-hero.jpg","about":[{"@type":"Brand","name":"Jew Jew Crush","sameAs":"https://www.instagram.com/jewjew_crush/"},{"@type":"ExhibitionEvent","@id":"https://art.zrp.co.il/exhibitions/obsessed/#event","name":"OBSESSED."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"OBSESSED.","item":"https://art.zrp.co.il/exhibitions/obsessed/"},{"@type":"ListItem","position":2,"name":"Jewjew Crush","item":"https://art.zrp.co.il/sponsors/jewjew-crush/"}]}]}</script>
+<!-- SEO:auto:end -->
+</head>
+<body>
+
+<site-header></site-header>
+
+<main class="sponsor">
+
+  <!-- PANEL — OBSESSED. X JEW JEW CRUSH: text column left (right-aligned content), hero card right (Figma 2931:3796 desktop / 2931:4153 mobile) -->
+  <section class="sp-hero">
+    <div class="row">
+
+      <div class="text-col">
+        <a class="chip heb" href="../../galleries/medina/">גלריית כיכר המדינה</a>
+
+        <h1 class="lockup">
+          <a class="ob" href="../../exhibitions/obsessed/">obsessed.</a>
+          <span class="x">x</span>
+          <a class="brand" href="https://www.instagram.com/jewjew_crush/" target="_blank" rel="noopener" aria-label="Jew Jew Crush"><img src="../../images/sponsors/jewjew-crush/jewjew-logo.svg" width="170" height="58.263" alt="Jew Jew Crush" decoding="async"></a>
+        </h1>
+
+        <div class="sp-text">
+          <p class="lead">the art gallery by <a class="artist-link" href="../../about/">erez zielinski rozen</a>.</p>
+          <div class="sp-body heb">
+            <p>חברה לשיתוף פעולה אופנתי עם <span class="lat">Jew Jew Crush</span> - מותג פריזאי שמביא לפרטי אופנה טוויסט שובב, עם סלוגנים שנונים וסווטשירטים של סטייטמנט.</p>
+            <p>יחד עם אשת האופנה סטפני רוש נוצר שיתוף פעולה במסגרת התערוכה החדשה שמוצגת בגלריה בכיכר המדינה, <a class="artist-link" href="../../exhibitions/obsessed/"><span class="lat">obsessed.</span></a>&lrm;, הפריטים נושאים את הסלוגן של התערוכה וימכרו בבלעדיות במסגרתה.</p>
+          </div>
+        </div>
+
+        <i class="sp-divider" aria-hidden="true"></i>
+
+        <div class="sp-credits">
+          <a class="c" href="https://www.instagram.com/jewjew_crush/" target="_blank" rel="noopener">@jewjew_crush</a>
+          <span class="h heb">אוצרת התערוכה - <a class="artist-link" href="../../curators/korin-avraham/">קורין אברהם</a></span>
+        </div>
+      </div>
+
+      <div class="img-col">
+        <div class="card">
+          <img src="../../images/sponsors/jewjew-crush/hoodie-black.webp" srcset="../../images/sponsors/jewjew-crush/hoodie-black-480w.webp 480w, ../../images/sponsors/jewjew-crush/hoodie-black-768w.webp 768w, ../../images/sponsors/jewjew-crush/hoodie-black-1080w.webp 1080w, ../../images/sponsors/jewjew-crush/hoodie-black.webp 1378w" sizes="(max-width:768px) 100vw, (max-width:1319px) 46vw, 620px" width="1378" height="1400" alt="סווטשירט שחור עם הכיתוב OBSESSED. — JEW JEW CRUSH × ZIELINSKI &amp; ROZEN" decoding="async" fetchpriority="high">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PHOTO STRIP — 3 סווטשירטים (Figma 2931:3839 desktop / 2931:4191 mobile); הראשון = תמונת ה-hero, כמו בפיגמה -->
+  <section class="sp-photos" aria-label="Jew Jew Crush × OBSESSED.">
+    <div class="inner">
+      <div class="ph"><img src="../../images/sponsors/jewjew-crush/hoodie-black.webp" srcset="../../images/sponsors/jewjew-crush/hoodie-black-480w.webp 480w, ../../images/sponsors/jewjew-crush/hoodie-black-768w.webp 768w, ../../images/sponsors/jewjew-crush/hoodie-black-1080w.webp 1080w, ../../images/sponsors/jewjew-crush/hoodie-black.webp 1378w" sizes="(max-width:768px) 100vw, 33vw" width="1378" height="1400" alt="סווטשירט שחור עם הכיתוב OBSESSED. בלבן" loading="lazy" decoding="async"></div>
+      <div class="ph"><img src="../../images/sponsors/jewjew-crush/hoodie-charcoal.webp" srcset="../../images/sponsors/jewjew-crush/hoodie-charcoal-480w.webp 480w, ../../images/sponsors/jewjew-crush/hoodie-charcoal-768w.webp 768w, ../../images/sponsors/jewjew-crush/hoodie-charcoal-1080w.webp 1080w, ../../images/sponsors/jewjew-crush/hoodie-charcoal.webp 1378w" sizes="(max-width:768px) 100vw, 33vw" width="1378" height="1400" alt="סווטשירט אפור פחם עם הכיתוב OBSESSED. בלבן" loading="lazy" decoding="async"></div>
+      <div class="ph"><img src="../../images/sponsors/jewjew-crush/hoodie-grey.webp" srcset="../../images/sponsors/jewjew-crush/hoodie-grey-480w.webp 480w, ../../images/sponsors/jewjew-crush/hoodie-grey-768w.webp 768w, ../../images/sponsors/jewjew-crush/hoodie-grey-1080w.webp 1080w, ../../images/sponsors/jewjew-crush/hoodie-grey.webp 1400w" sizes="(max-width:768px) 100vw, 33vw" width="1400" height="1348" alt="סווטשירט אפור בהיר עם הכיתוב OBSESSED. בבורדו" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+  <!-- THE CURATOR — korin avraham -->
+  <section class="sp-curator sp-curator--curator" aria-label="אוצרת התערוכה">
+    <div class="inner">
+      <div class="label">the curator</div>
+      <div class="strip" role="list">
+        <a class="artist-card" role="listitem" href="../../curators/korin-avraham/" aria-label="korin avraham">
+          <div class="img"><img src="../../images/sponsors/sumii/curator-thumb.webp" width="712" height="561" alt="korin avraham" loading="lazy" decoding="async"></div>
+          <div class="name">korin<br>avraham</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="../../components/site-chrome.js?v=7" defer></script>
+<script src="../../components/analytics.js" defer></script>
+<script src="../../components/picture-upgrade.js" defer></script>
+<script src="../../components/embed-iframe.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBSESSED. X Michal Asraf Kurek — Zielinski &amp; Rozen</title>
+<link rel="preload" href="../../פונטים/Copperplate-Light.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../../פונטים/FbEzmel-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="../../components/site-boot.css">
+<meta name="description" content="OBSESSED. × MICHAL ASRAF KUREK — SPIRITUAL ART: האובססיה אל הנשגב. האמנית מיכל אסרף קורק בתערוכה OBSESSED. בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.">
+<style>
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate-Light.woff2") format("woff2"),url("../../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate.woff2") format("woff2"),url("../../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/CopperplateCC-Bold.woff2") format("woff2"),url("../../פונטים/CopperplateCC-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Light.woff2") format("woff2"),url("../../פונטים/FbEzmel-Light.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Regular.woff2") format("woff2"),url("../../פונטים/FbEzmel-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+
+:root{
+  --white:#FFFFFF;--bg-grey:#EEF0EF;--ink:#1B1B1B;--artist:#828282;
+  --rule:#CCCCCC;
+  --max:1248px;
+  --panel-max:1344px;     /* Figma 1440 − 2×48 */
+  --cop:"Copperplate","Noto Sans Arabic","Times New Roman",serif;
+  --heb:"FbEzmel","Noto Sans Arabic","Arial Hebrew","David Libre",serif;
+  --pad-x:48px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--white);color:var(--ink);font-family:var(--cop);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+
+body{text-transform:uppercase}
+.heb,.heb *,[dir="rtl"],[dir="rtl"] *{text-transform:none;font-family:var(--heb)}
+.heb .lat{font-family:var(--cop);font-weight:300;text-transform:uppercase;font-size:.88em;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
+
+/* ===== OBSESSED. PARTNER PAGE — MICHAL ASRAF KUREK (SPIRITUAL ART) × OBSESSED. — גלריית כיכר המדינה
+   Figma desktop 2931:3879 / mobile 2931:4220. בסיס = sponsors/amor (תבנית "OBSESSED. partner").
+   סדר: panel (טקסט שמאל, hero 620×990 ימין — צילום cover + הצללה 30% + לוקאפ לבן) → the artist (לא מקושר) → the curator ===== */
+.sponsor{display:flex;flex-direction:column;background:var(--white)}
+
+/* PANEL — #EEF0EF, padding 72/48/48, gap 64 (Figma) */
+.sp-hero{background:var(--bg-grey);padding:72px 48px 48px;display:flex;justify-content:center}
+.sp-hero .row{display:flex;gap:64px;align-items:flex-start;width:100%;max-width:var(--panel-max)}
+.sp-hero .text-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:40px}
+
+/* Chip — 1px #1B1B1B, padding 6/12, FbEzmel Light 22 */
+a.chip{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid var(--ink);font-family:var(--heb);font-weight:300;font-size:22px;line-height:1.35;color:var(--ink);direction:rtl;transition:opacity .2s}
+a.chip:hover{opacity:.65}
+
+/* Lockup — obsessed. (Figma Light 40 → 34.8 אופטי: 202px) · x (Figma 36, 18px רוחב → 29.5) · michal asraf kurek (Figma Regular 26, 255px → 16.8 + .125em); gap 16 */
+.lockup{display:flex;align-items:center;gap:16px;direction:ltr;font-weight:300}
+.lockup .ob{font-family:var(--cop);font-weight:300;font-size:34.8px;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.lockup .x{font-family:var(--cop);font-weight:300;font-size:29.5px;line-height:1}
+/* השם: Figma Regular = small caps ⇒ גובה האותיות קטן ב-15% מ-UPPERCASE באותו רוחב ⇒ גודל ×0.85 + letter-spacing .125em (נמדד מול רינדור ה-node: 255px, גובה אות 11) */
+.lockup .nm{font-family:var(--cop);font-weight:400;font-size:16.8px;line-height:1.2;letter-spacing:.125em;white-space:nowrap}
+
+/* Text — gap 16: spiritual art (Copperplate 20 → 17.4, 133px) · כותרות FbEzmel Regular 24/20 · גוף Light 20 / 1.35 ברוחב 560 (שורה ריקה בין פסקאות) */
+.sp-text{width:100%;display:flex;flex-direction:column;align-items:flex-end;gap:16px;text-align:right}
+.sp-text .lead{font-family:var(--cop);font-weight:300;font-size:17.4px;line-height:normal;white-space:nowrap}
+.sp-text .hd{width:560px;max-width:100%;font-family:var(--heb);font-weight:400;font-size:24px;line-height:1.35;direction:rtl}
+.sp-text .hd.sm{font-size:20px}
+.sp-body{width:560px;max-width:100%;font-family:var(--heb);font-weight:300;font-size:20px;line-height:1.35;direction:rtl;text-align:right}
+.sp-body p+p{margin-top:1.35em}
+
+/* Divider 110×1 #CCC */
+.sp-divider{display:block;width:110px;height:1px;background:var(--rule)}
+
+/* Credits — gap 8, right-aligned. Copperplate Light 20 Figma → 17.6 אופטי (217px "@michal_asraf_kurek"), עברית FbEzmel Light 20 / 1.35 */
+.sp-credits{display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}
+.sp-credits .c{font-family:var(--cop);font-weight:300;font-size:17.6px;line-height:21px;letter-spacing:0;white-space:nowrap}
+.sp-credits a.c{transition:opacity .2s}
+.sp-credits a.c:hover{opacity:.65}
+.sp-credits .h{font-family:var(--heb);font-weight:300;font-size:20px;line-height:1.35;direction:rtl}
+
+/* Hero — 620×990, צילום cover + הצללה rgba(0,0,0,.3); לוקאפ לבן ממורכז בעמודה, gap 16:
+   obsessed. Figma 48 → 41.6 · x 40 → 32.7 · michal asraf kurek Regular 28 → 18 + .125em */
+.sp-hero .img-col{flex:0 0 620px;min-width:0}
+.sp-hero .card{position:relative;width:620px;height:990px;overflow:hidden;background:#3a3631}
+.sp-hero .card picture{display:contents}
+.sp-hero .card img{width:100%;height:100%;object-fit:cover;display:block}
+.sp-hero .card::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.3);z-index:1;pointer-events:none}
+.sp-hero .card .center-text{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff;text-align:center;white-space:nowrap}
+.center-text .ob{font-family:var(--cop);font-weight:300;font-size:41.6px;line-height:1.2}
+.center-text .x{font-family:var(--cop);font-weight:300;font-size:32.7px;line-height:1.2}
+.center-text .nm{font-family:var(--cop);font-weight:400;font-size:18px;line-height:1.2;letter-spacing:.125em}
+
+/* THE ARTIST / THE CURATOR — artists-strip pattern, single card; artist קודם, curator אחרון */
+.sp-curator{padding:32px var(--pad-x);display:flex;justify-content:center;background:var(--white)}
+.sp-curator .inner{display:flex;flex-direction:column;gap:16px;width:100%;max-width:var(--max)}
+/* label: Figma 28 (174px רוחב) → 24 אופטי; מובייל 20 → 17 */
+.sp-curator .label{font-family:var(--cop);font-weight:300;font-size:24px;color:var(--ink);text-align:left;letter-spacing:0}
+.sp-curator .strip{display:flex;flex-direction:row;gap:6px}
+.sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 178px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:inherit}
+.sp-curator .strip .img{width:178px;height:148px;overflow:hidden;background:#f3f1ee}
+.sp-curator .strip .img picture{display:contents}
+.sp-curator .strip .img img{width:100%;height:100%;object-fit:cover;transition:filter .25s}
+.sp-curator .strip .name{font-family:var(--cop);font-weight:300;font-size:18px;line-height:18px;color:var(--artist);text-align:center;letter-spacing:.04em}
+/* thumb האמנית = תמונת ה-hero: בפיגמה ריבוע 178 (cover) בתוך מסגרת 178×148 מיושר למעלה ⇒ אותו חיתוך = object-position 50% 37% */
+.sp-curator .strip .img img.top{object-position:50% 37%}
+.sp-curator--artists .strip .name{display:flex;flex-direction:column;gap:2px;line-height:normal}
+a.artist-card:hover .img img{filter:brightness(.92)}
+a.artist-card:hover .name{color:var(--ink)}
+
+/* artist-link: אזכור אומן/אוצרת = קישור (docs/artist-linking.md) */
+a.artist-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s,opacity .2s}
+a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width:1320px){ :root{--pad-x:96px} }
+
+/* Tablet — ה-hero מתכווץ ביחס 620:990, העמודה נשארת קריאה */
+@media (max-width:1319px) and (min-width:769px){
+  .sp-hero .row{gap:40px}
+  .sp-hero .img-col{flex:0 1 46%}
+  .sp-hero .card{width:100%;height:auto;aspect-ratio:620/990}
+}
+@media (max-width:1100px) and (min-width:769px){
+  /* עמודה צרה: הלוקאפ יורד לשורה שנייה במקום לחרוג משמאל */
+  .sp-text .lead{white-space:normal}
+  .lockup{flex-wrap:wrap;justify-content:flex-end;row-gap:8px;max-width:100%;gap:12px}
+  .lockup .ob{font-size:28px}
+  .lockup .x{font-size:24px}
+  .lockup .nm{font-size:13.6px}
+  .center-text .ob{font-size:34.7px}
+  .center-text .x{font-size:26.2px}
+  .center-text .nm{font-size:12.9px}
+}
+
+/* Mobile (2931:4086): hero 390×520 מתחת להדר, ואז בלוק לבן: padding 24/16/32, gap 24 */
+@media (max-width:768px){
+  :root{--pad-x:16px}
+  .sp-hero{padding:0;background:var(--white)}
+  .sp-hero .row{flex-direction:column-reverse;gap:0;align-items:stretch}
+  .sp-hero .img-col{flex:none;width:100%}
+  .sp-hero .card{width:100%;height:520px}
+  /* Hero lockup מובייל: obsessed. 40 → 34.7 · x 32 → 26.2 · שם 20 → 12.9 + .125em; gap 12 */
+  .sp-hero .card .center-text{gap:12px}
+  .center-text .ob{font-size:34.7px}
+  .center-text .x{font-size:26.2px}
+  .center-text .nm{font-size:12.9px}
+  .sp-hero .text-col{padding:24px 16px 32px;gap:24px}
+
+  a.chip{padding:4px 8px;font-size:16px;line-height:1.35}
+  /* obsessed. 26 Figma → 22.6 אופטי (131px); x 22 → 18; שם Regular 15 → 9.7 + .125em (147px); gap 12 */
+  .lockup{gap:12px}
+  .lockup .ob{font-size:22.6px}
+  .lockup .x{font-size:18px}
+  .lockup .nm{font-size:9.7px}
+  /* Text מובייל: gap 12; spiritual art 16 → 14; כותרות 18; גוף 16 */
+  .sp-text{gap:12px}
+  .sp-text .lead{font-size:14px}
+  .sp-text .hd,.sp-text .hd.sm{width:100%;font-size:18px}
+  .sp-body{width:100%;font-size:16px}
+  .sp-divider{width:72px}
+  .sp-credits .c{font-size:14.1px;line-height:16px}
+  .sp-credits .h{font-size:16px;line-height:1.35}
+
+  .sp-curator{padding:32px 16px}
+  .sp-curator .label{font-size:17px}
+  .sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 112px}
+  .sp-curator .strip .img{width:96px;height:80px}
+  .sp-curator .strip .name{font-size:16px;line-height:18px}
+}
+</style>
+<!-- SEO:auto:start -->
+<link rel="canonical" href="https://art.zrp.co.il/sponsors/michal-asraf-kurek/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="ZIELINSKI &amp; ROZEN">
+<meta property="og:locale" content="he_IL">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OBSESSED. X Michal Asraf Kurek — Zielinski &amp; Rozen">
+<meta property="og:description" content="OBSESSED. × MICHAL ASRAF KUREK — SPIRITUAL ART: האובססיה אל הנשגב. האמנית מיכל אסרף קורק בתערוכה OBSESSED. בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.">
+<meta property="og:url" content="https://art.zrp.co.il/sponsors/michal-asraf-kurek/">
+<meta property="og:image" content="https://art.zrp.co.il/og/sponsors-michal-asraf-kurek-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OBSESSED. X Michal Asraf Kurek — Zielinski &amp; Rozen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OBSESSED. X Michal Asraf Kurek — Zielinski &amp; Rozen">
+<meta name="twitter:description" content="OBSESSED. × MICHAL ASRAF KUREK — SPIRITUAL ART: האובססיה אל הנשגב. האמנית מיכל אסרף קורק בתערוכה OBSESSED. בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.">
+<meta name="twitter:image" content="https://art.zrp.co.il/og/sponsors-michal-asraf-kurek-hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://art.zrp.co.il/sponsors/michal-asraf-kurek/#webpage","url":"https://art.zrp.co.il/sponsors/michal-asraf-kurek/","name":"OBSESSED. X Michal Asraf Kurek — Zielinski & Rozen","isPartOf":{"@id":"https://art.zrp.co.il/#website"},"publisher":{"@id":"https://art.zrp.co.il/#org"},"description":"OBSESSED. × MICHAL ASRAF KUREK — SPIRITUAL ART: האובססיה אל הנשגב. האמנית מיכל אסרף קורק בתערוכה OBSESSED. בגלריית כיכר המדינה. אוצרת התערוכה: קורין אברהם.","image":"https://art.zrp.co.il/og/sponsors-michal-asraf-kurek-hero.jpg","about":[{"@type":"Person","name":"Michal Asraf Kurek","alternateName":"מיכל אסרף קורק","sameAs":"https://www.instagram.com/michal_asraf_kurek/"},{"@type":"ExhibitionEvent","@id":"https://art.zrp.co.il/exhibitions/obsessed/#event","name":"OBSESSED."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"OBSESSED.","item":"https://art.zrp.co.il/exhibitions/obsessed/"},{"@type":"ListItem","position":2,"name":"Michal Asraf Kurek","item":"https://art.zrp.co.il/sponsors/michal-asraf-kurek/"}]}]}</script>
+<!-- SEO:auto:end -->
+</head>
+<body>
+
+<site-header></site-header>
+
+<main class="sponsor">
+
+  <!-- PANEL — OBSESSED. X MICHAL ASRAF KUREK: text column left (right-aligned content), hero card right (Figma 2931:3879 desktop / 2931:4220 mobile) -->
+  <section class="sp-hero">
+    <div class="row">
+
+      <div class="text-col">
+        <a class="chip heb" href="../../galleries/medina/">גלריית כיכר המדינה</a>
+
+        <h1 class="lockup">
+          <a class="ob" href="../../exhibitions/obsessed/">obsessed.</a>
+          <span class="x">x</span>
+          <span class="nm">michal asraf kurek</span>
+        </h1>
+
+        <div class="sp-text">
+          <p class="lead">spiritual art</p>
+          <h2 class="hd heb">האובססיה אל הנשגב</h2>
+          <div class="sp-body heb">
+            <p>יש משהו כמעט מופרע בצורך האנושי לגעת בנשגב. התעקשות עתיקה למצוא חוקיות בתוך הכאוס, לזהות את פניו של אלוהים בסידור אבנים, גרגרים וזרעים, לחלץ מן החומר עדות לקיומו של משהו גדול מאיתנו.</p>
+            <p>אבן אחר אבן. צורה אחר צורה. שוב ושוב.</p>
+            <p>עד שהחזרה הופכת לטקס, והפעולה לתפילה.</p>
+            <p>האלטר <span class="lat">(altar)</span>, הוא המקום שבו האובססיה פוגשת את הקדושה. שבו האדמה מתבקשת להוכיח שיש שמיים, והאדם ממשיך להניח אבן על אבן, כאילו אפשר לבנות סולם אל הנצח.</p>
+            <p>אלא שהכל בר חלוף והכל נועד להתפרק.</p>
+            <p>אולי זו האובססיה הגדולה מכולן: הניסיון לברוא סדר ויופי מתוך הידיעה שהכול ארעי, שהחומר ישוב אל האדמה, ושגם הרגע המקודש ביותר עתיד לחלוף.</p>
+            <p>ובכל זאת, אנחנו כורעים שוב אל האדמה.</p>
+            <p>מרימים אבן.</p>
+            <p>ומתחילים מחדש.</p>
+          </div>
+          <h2 class="hd sm heb">על האמנית</h2>
+          <div class="sp-body heb">
+            <p>ילידת 1978, מתגוררת בפרדס חנה.</p>
+            <p>אמנית ויוצרת רב־תחומית, העוסקת במפגש שבין חומר, תודעה ורוח. עבודותיה נולדות מתוך התבוננות בדפוסים, בסמלים ובצורות גיאומטריות, ומתוך חקירה של קידודים עתיקים, כמו נצרבו בזיכרון הקולקטיבי של האנושות וממשיכים להדהד בתודעתנו.</p>
+            <p>באמצעות חומרים טבעיים, פעולות חוזרות ויצירה אינטואיטיבית, היא יוצרת מרחבים טקסיים שבהם פעולת היצירה עצמה הופכת לחלק בלתי נפרד מן העבודה.</p>
+            <p>יצירותיה מבקשות לעורר חוויה של היזכרות, ולא רק התבוננות.</p>
+          </div>
+        </div>
+
+        <i class="sp-divider" aria-hidden="true"></i>
+
+        <div class="sp-credits">
+          <span class="h heb">מיכל אסרף קורק</span>
+          <a class="c" href="https://www.instagram.com/michal_asraf_kurek/" target="_blank" rel="noopener">@michal_asraf_kurek</a>
+          <span class="h heb">אוצרת התערוכה - <a class="artist-link" href="../../curators/korin-avraham/">קורין אברהם</a></span>
+        </div>
+      </div>
+
+      <div class="img-col">
+        <div class="card">
+          <img src="../../images/sponsors/michal-asraf-kurek/hero.webp" width="545" height="805" alt="האמנית מיכל אסרף קורק" decoding="async" fetchpriority="high">
+          <div class="center-text" aria-hidden="true">
+            <div class="ob">obsessed.</div>
+            <div class="x">x</div>
+            <div class="nm">michal asraf kurek</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- THE ARTIST — michal asraf kurek (אין דף אומן — כרטיס לא מקושר, הכרעת משתמש 2026-12-01) -->
+  <section class="sp-curator sp-curator--artists" aria-label="האמנית">
+    <div class="inner">
+      <div class="label">the artist</div>
+      <div class="strip" role="list">
+        <div class="artist-card" role="listitem">
+          <div class="img"><img class="top" src="../../images/sponsors/michal-asraf-kurek/hero.webp" width="545" height="805" alt="michal asraf kurek" loading="lazy" decoding="async"></div>
+          <div class="name"><span>michal asraf</span><span>kurek</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE CURATOR — korin avraham -->
+  <section class="sp-curator sp-curator--curator" aria-label="אוצרת התערוכה">
+    <div class="inner">
+      <div class="label">the curator</div>
+      <div class="strip" role="list">
+        <a class="artist-card" role="listitem" href="../../curators/korin-avraham/" aria-label="korin avraham">
+          <div class="img"><img src="../../images/sponsors/sumii/curator-thumb.webp" width="712" height="561" alt="korin avraham" loading="lazy" decoding="async"></div>
+          <div class="name">korin<br>avraham</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="../../components/site-chrome.js?v=7" defer></script>
+<script src="../../components/analytics.js" defer></script>
+<script src="../../components/picture-upgrade.js" defer></script>
+<script src="../../components/embed-iframe.js" defer></script>
+</body>
+</html>
