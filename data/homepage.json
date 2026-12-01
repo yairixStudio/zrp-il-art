@@ -174,9 +174,9 @@
      "image": "images/homepage/perfume-promo/obsessed.webp",
      "image_mobile": "images/homepage/perfume-promo/obsessed-mobile.webp",
      "exclusive_he": null,
-     "cta_he": "עוד פרטים בקרוב",
-     "cta_url": null,
-     "_cta_note": "המוצר עוד לא באתר zrp.co.il (2026-11-30) — כשעולה: cta_he \"עוד על הבושם באתר\" + cta_url של עמוד המוצר, וגם ב-index.html",
+     "cta_he": "עוד על הבושם באתר",
+     "cta_url": "https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena",
+     "_cta_note": "עמוד המוצר עלה ב-zrp.co.il ב-2026-12-01",
      "figma_node_desktop": "2868:1140",
      "figma_node_mobile": "2868:1188",
      "figma_file": "XhGH289YTRcW811wrufRJz"
