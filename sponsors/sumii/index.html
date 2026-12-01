@@ -153,6 +153,20 @@ a.artist-card:hover .name{color:var(--ink)}
 a.artist-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s,opacity .2s}
 a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
 
+/* LETTER FROM THE EXHIBITION CURATOR — קורין אברהם (2026-12-01, לב: "to add this section (on web site under it we have another section, so keep it as well)")
+   Figma desktop 2938:4403 / mobile 2938:4411. אחרי FIGURES, לפני פאנל מלאני (שנשאר). לבן, padding 48/96/64, gap 48:
+   עמודת טקסט 708 (padding 0 16, gap 24, FbEzmel Light 18) משמאל · כותרת 492 מימין (Copperplate Light 31 → 26.3 אופטי: 291px; שורות 37, gap 6) */
+.sp-letter{background:var(--white);padding:48px var(--pad-x) 64px;display:flex;justify-content:center}
+.sp-letter .row{display:flex;gap:48px;align-items:flex-start;width:100%;max-width:var(--max)}
+.sp-letter .lt-text{flex:0 1 708px;min-width:0;padding:0 16px;display:flex;flex-direction:column;align-items:stretch;gap:24px;font-family:var(--heb);font-weight:300;font-size:18px;line-height:19px;text-align:right;direction:rtl;color:var(--ink)}
+/* Figma: "normal" של FbEzmel 18 = 19px; 1064 = 56 שורות × 19 (46 + 10 ריקות); חתימה 38 = 2×19. מובייל 17px (1309 / 34) */
+.sp-letter .lt-body p+p{margin-top:19px}
+.sp-letter .lt-body .lat{line-height:1}
+.sp-letter .lt-head{flex:1 0 0;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:8px;font-family:var(--cop);font-weight:300;font-size:26.3px;line-height:37px;color:var(--ink);text-align:center;margin:0}
+.sp-letter .lt-head span{display:block;white-space:nowrap}
+.sp-letter .lt-head .l1{width:300px}
+.sp-letter .lt-head .l2{width:340px}
+
 /* credit text differs per breakpoint (Figma: "אוצרות:" desktop / "אוצרת התערוכה -" mobile) */
 .only-m{display:none}
 
@@ -161,6 +175,9 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
 
 /* Narrow desktop / tablet — shrink the hero card and the column gutter, keep composition */
 @media (max-width:1319px) and (min-width:769px){
+  /* Letter: עמודת הכותרת ברוחב התוכן שלה (340), הטקסט מתכווץ */
+  .sp-letter .lt-text{flex:1 1 0}
+  .sp-letter .lt-head{flex:0 0 auto}
   :root{--col-gap:48px}
   .sp-hero .row,.mel-panel .row{gap:32px;min-width:0}
   .sp-hero .img-col{flex:0 1 400px;min-width:0;justify-content:center}
@@ -205,6 +222,8 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
   .sp-credit--mel{order:20}
   .sp-curator--artists{order:21}
   .sp-curator--curator{order:22}
+  /* המכתב: אחרי הקרדיט של sumii (order 10, אחריו ב-DOM), לפני מלאני — Figma 2938:4411 */
+  .sp-letter{order:10}
 
   .only-d{display:none}
   .only-m{display:inline}
@@ -258,6 +277,14 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
   .sp-curator .strip .img{width:96px;height:80px}
   .sp-curator--artists .strip .img{width:132px;height:110px}
   .sp-curator .strip .name{font-size:13px;line-height:16px}
+
+  /* Letter — כותרת קודם (ממורכזת, Copperplate 20 → 17, שורות 24, gap 2), אחריה הטקסט 16 והחתימה; padding 48/16/40, gap 24 */
+  .sp-letter{padding:48px 16px 40px}
+  .sp-letter .row{flex-direction:column-reverse;gap:24px;align-items:stretch}
+  .sp-letter .lt-text{flex:none;padding:0;font-size:16px;line-height:17px}
+  .sp-letter .lt-body p+p{margin-top:17px}
+  .sp-letter .lt-head{flex:none;align-items:center;gap:2px;padding-top:0;font-size:17px;line-height:24px}
+  .sp-letter .lt-head .l1,.sp-letter .lt-head .l2{width:auto}
 }
 </style>
 <!-- SEO:auto:start -->
@@ -376,6 +403,29 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
 — ניקי דה סן פאל</div>
       </article>
 
+    </div>
+  </section>
+
+  <!-- LETTER FROM THE EXHIBITION CURATOR — קורין אברהם (Figma 2938:4403 desktop / 2938:4411 mobile; 2026-12-01). DOM: טקסט ואז כותרת (דסקטופ: טקסט משמאל, כותרת מימין; מובייל column-reverse ⇒ כותרת למעלה) -->
+  <section class="sp-letter" aria-label="letter from the exhibition curator">
+    <div class="row">
+      <div class="lt-text">
+        <div class="lt-body heb">
+          <p><span class="lat">sumii</span> בחרה שלוש נשים, משלושה עולמות וזמנים שונים, והעניקה להן גוף חדש דרך הידיים שלה כחלק מקולקציית <span class="lat">figures</span>. גאיה, סוניה דלונה וניקי דה סן פאל הפכו אצלה לפסלים, אבל עבורי, המפגש ביניהן הפך למסע בין שלוש תחנות אנושיות: היכולת לברוא לעצמך קרקע, ליצור מתוכה עולם, ולחיות בתוכו.</p>
+          <p>שלוש נשים, שכל אחת בדרכה מזוהה עם עוצמה, מרד ויצירה. ובכל זאת, דווקא המפגש איתן גרם לי לחשוב על היחסים המורכבים שלי עם האופן שבו אנחנו מדברים על עוצמה נשית.</p>
+          <p>יש משהו שתמיד צורם לי כשאומרים לי שאני אישה חזקה. לא מפני שאני מתנגדת למילה אישה, וגם לא מפני שאני לא רוצה להיות חזקה. פשוט מעולם לא חוויתי את העוצמה שלי בהקשר מגדרי. אני בן אדם חזק. זו אחת האיכויות שלי. היא שלי. אני מאמינה שהייתה שלי גם אילו נולדתי גבר.<br>אולי משום כך, כשאני פוגשת את גאיה, סוניה וניקי, אני לא מחפשת בהן מודלים של נשיות חזקה. אני מסתכלת על המשאבים שכל אחת מהן פיתחה כדי להתקיים בעולם, ועל מה שהיא בחרה לעשות איתם אחר כך.</p>
+          <p>גאיה היא עבורי המקום הראשוני ביותר: היכולת לברוא לעצמך קרקע. במיתולוגיה היוונית היא אינה חיה על פני האדמה, היא האדמה עצמה. היא המקור, הרחם, המקום שממנו דברים נוצרים ואליו הם חוזרים. אני מכירה היטב את הצורך להיות הקרקע של עצמי. לבנות בתוכי בית, לסמוך על עצמי שאדע לשמור, לפתור, להבחין בין טוב לרע. הידיעה הזאת העניקה לי עוצמה עצומה.</p>
+          <p>אצל סוניה אני פוגשת את הצורך להפוך כאוס למבנה.<br>אני מודה, היא גם קצת מעצבנת אותי. אולי מפני שבמבט לאחור הסיפור שלה נראה כמעט פתור מדי: היא פיתחה שפה, הפכה אותה לציורים, לאופנה, לחללים ולעסק, ולבסוף גם זכתה להכרה הממסדית הגדולה ביותר. ובכל זאת, אני מזהה בה משהו שהוא עמוק מאוד גם בי: הצורך לקחת דבר שקיים רק בראש, בתחושה או בדמיון ולהעניק לו צורה בעולם.</p>
+          <p>ואז מגיעה ניקי.<br>ניקי דה סן פאל לא הסתירה את השברים שמהם הגיעה. היא ירתה בציורים, בנתה נשים עצומות שתופסות מקום בלי להתנצל, ולבסוף הקדישה שנים מחייה ליצירת עולם שלם, צבעוני, מופרך ומלא דמיון. מה שמרגש אותי בה אינו רק המרד, אלא העובדה שהיא לא אפשרה למה שקרה לה להפוך לגבול של מה שמותר לחיים שלה להיות.</p>
+          <p>אני מכירה את הידיעה שחיים יכולים להתפרק, ואולי משום כך למדתי להיות אדם מתפקד שאפשר לסמוך עליו. גם כשמרדתי, או ששברתי את הכללים, עשיתי זאת תוך ידיעה שאני עדיין שומרת על הבית. הרבה שנים חשבתי שזה חופש.</p>
+          <p>היום אני חושבת שאולי זה היה שלב בדרך אליו. אני אמנם לא רוצה לפרק את הבית שבניתי, אבל אני רוצה לגלות שהוא מספיק יציב כדי שאוכל סוף סוף לחיות בתוכו בלי פחד. לטעות. לא לדעת. לא לפתור. לא לשאת כל דבר. לא להיות תמיד האדם האחראי ולהשאיר לפעמים בלגן בלי למהר לסדר אותו. ובעיקר, אני רוצה לחגוג.<br>אולי זו הסיבה שניקי נוגעת בי כל כך. אחרי כל מה שקרה לה, היא לא הסתפקה בלהישאר בחיים. היא עשתה מהם משהו גדול, פראי, צבעוני ומשמח. היא תפסה מקום.</p>
+          <p>שלושת הפסלים האלה מתחילים עבורי במקום שבו אנחנו יודעים לשרוד, עוברים דרך היכולת שלנו ליצור לעצמנו עולם, ומגיעים לשאלה שמעסיקה אותי היום יותר מכל: אחרי שבנית לעצמך קרקע, בית ושפה -<br>האם את יכולה סוף סוף להפסיק לשמור עליהם כל כך בקפדנות?<br>שרדתי כדי לחיות. לחגוג את החיים. ולהיות חופשייה.</p>
+          <p>את <span class="lat">figures</span> מלווה בחלל עד עשר..., הניחוח שרקח <a class="artist-link" href="../../about/">ארז זילינסקי רוזן</a> כחלק מסדרת 24 שעות בפריז. אמברווד, ונילה ודוואנה יוצרים נוכחות מושכת, מפתה ואניגמטית - שכבה נוספת בחוויה של הפסלים והחלל.</p>
+          <p>אולי זה הדבר ש-<span class="lat">sumii</span> יצרה כאן, מבלי להכתיב לנו כיצד לקרוא אותו: שלושה פסלים שהפכו לשלוש תחנות, ושלוש נשים שהפכו למראה. היא פיסלה אותן מתוך הסיפור שלה; אני פגשתי בהן את שלי. עכשיו הן עומדות בחלל ומחכות לכל מי שייכנס למצוא בהן את הסיפור שלו.</p>
+        </div>
+        <p class="lt-sign heb"><a class="artist-link" href="../../curators/korin-avraham/">קורין אברהם</a>,<br>אוצרת התערוכה</p>
+      </div>
+      <h2 class="lt-head"><span class="l1">letter from the</span><span class="l2">exhibition curator</span></h2>
     </div>
   </section>
 
