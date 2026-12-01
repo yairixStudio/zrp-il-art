@@ -60,11 +60,13 @@ a.chip:hover{opacity:.65}
 
 /* Text — gap 16: spiritual art (Copperplate 20 → 17.4, 133px) · כותרות FbEzmel Regular 24/20 · גוף Light 20 / 1.35 ברוחב 560 (שורה ריקה בין פסקאות) */
 .sp-text{width:100%;display:flex;flex-direction:column;align-items:flex-end;gap:16px;text-align:right}
-.sp-text .lead{font-family:var(--cop);font-weight:300;font-size:17.4px;line-height:normal;white-space:nowrap}
+.sp-text .lead{font-family:var(--cop);font-weight:300;font-size:17.4px;line-height:21px;white-space:nowrap}
 .sp-text .hd{width:560px;max-width:100%;font-family:var(--heb);font-weight:400;font-size:24px;line-height:1.35;direction:rtl}
 .sp-text .hd.sm{font-size:20px}
 .sp-body{width:560px;max-width:100%;font-family:var(--heb);font-weight:300;font-size:20px;line-height:1.35;direction:rtl;text-align:right}
 .sp-body p+p{margin-top:1.35em}
+/* ריצת Copperplate בתוך שורה עברית לא מגביהה את השורה (אחרת +1–2px לשורה) */
+.sp-body .lat{line-height:1}
 
 /* Divider 110×1 #CCC */
 .sp-divider{display:block;width:110px;height:1px;background:var(--rule)}
@@ -152,9 +154,11 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
   .lockup .nm{font-size:9.7px}
   /* Text מובייל: gap 12; spiritual art 16 → 14; כותרות 18; גוף 16 */
   .sp-text{gap:12px}
-  .sp-text .lead{font-size:14px}
+  .sp-text .lead{line-height:16px;font-size:14px}
   .sp-text .hd,.sp-text .hd.sm{width:100%;font-size:18px}
-  .sp-body{width:100%;font-size:16px}
+  /* Figma מעגל את גובה השורה ל-22px (16×1.35=21.6) — גם בשורות הריקות; ב-21.6 הבלוק מתקצר ב-0.4px לשורה (18px אצל מיכל) */
+  .sp-body{width:100%;font-size:16px;line-height:22px}
+  .sp-body p+p{margin-top:22px}
   .sp-divider{width:72px}
   .sp-credits .c{font-size:14.1px;line-height:16px}
   .sp-credits .h{font-size:16px;line-height:1.35}
