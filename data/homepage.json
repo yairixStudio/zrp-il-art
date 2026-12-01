@@ -158,10 +158,15 @@
   "figma_node_mobile": "1318:583",
   "figma_file": "XhGH289YTRcW811wrufRJz"
  },
+ "obsessed_partners": {
+   "_note": "2026-12-01 — 4 סקשנים בהומפייג' לפני #designers-popup (Figma desktop 2911:2372/2389/2402/2414, mobile 2911:2495/2512/2525/2537). כל סקשן → sponsors/<slug>/; הטקסטים והתמונות ב-index.html (#partner-<slug>), הרשומות ב-sponsors.json.",
+   "sponsor_ids": ["amor", "jewjew-crush", "michal-asraf-kurek", "terratiles-studio"]
+ },
  "perfume_promo": {
    "perfumes": [
     {
      "id": "obsessed",
+     "tagline_en": "the exhibition perfume / limited edition",
      "title_en": "new perfume",
      "name_he": null,
      "subtitle_he": "בושם הנושא של התערוכה",
@@ -177,8 +182,9 @@
      "cta_he": "עוד על הבושם באתר",
      "cta_url": "https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena",
      "_cta_note": "עמוד המוצר עלה ב-zrp.co.il ב-2026-12-01",
-     "figma_node_desktop": "2868:1140",
-     "figma_node_mobile": "2868:1188",
+     "note_he": "מוצר בהזמנה מיוחדת אינו ניתן להחלפה או להחזרה, ולכן לא יינתן זיכוי או החזר כספי.",
+     "figma_node_desktop": "2889:1300",
+     "figma_node_mobile": "2889:1352",
      "figma_file": "XhGH289YTRcW811wrufRJz"
     }
    ]

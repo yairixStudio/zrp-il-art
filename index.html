@@ -541,6 +541,14 @@ a.gallery-card{color:inherit;text-decoration:none}
 .perfume-promo--obsessed .pp-ex-en{font-size:14px}
 .perfume-promo--obsessed .pp-exbar{font-size:19px}
 .perfume-promo--obsessed .pp-cta{font-weight:300} /* Figma: FbEzmel Light 18 */
+/* 2026-12-01 (Figma 2889:1300 / 2889:1352 "with special-order note 30.11"): tagline above the title + note under the CTA.
+   Tagline: Copperplate Regular 14 (mobile 15), tracking 4.76/5.1 = .34em, 2 lines (Figma 299 / 321 px wide) — calibrated below. */
+.pp-tagline{font-family:var(--cop);font-weight:400;font-size:13.3px;line-height:14px;letter-spacing:.34em;color:var(--ink);text-align:center;white-space:nowrap;margin-right:-.34em}
+.pp-cta-wrap{display:flex;flex-direction:column;align-items:center;gap:20px}
+.pp-note{font-family:var(--heb);font-weight:300;font-size:14px;line-height:1.35;color:#8A8A8A;text-align:center;direction:rtl}
+/* Figma 2889:1300: section padding 48/32 (not 56/40), title box 44 (text-box-trim cap) ⇒ section 584 like the frame */
+.perfume-promo--obsessed{padding-top:48px;padding-bottom:32px}
+.perfume-promo--obsessed .pp-title{line-height:44px}
 .pp-ex-en{font-family:var(--cop);font-weight:700;font-size:20px;line-height:1.15;letter-spacing:.04em;color:var(--ink)}
 .pp-ex-en a{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s}
 .pp-ex-en a:hover{text-decoration-color:rgba(27,27,27,.7)}
@@ -549,7 +557,7 @@ a.gallery-card{color:inherit;text-decoration:none}
   .pp-media{flex:0 0 auto;width:100%;max-width:492px}
   .pp-info{width:100%;max-width:560px;gap:32px}
   .pp-logo{display:none}
-  .pp-title,.perfume-promo--obsessed .pp-title{font-size:clamp(36px,7vw,56px)}
+  .pp-title,.perfume-promo--obsessed .pp-title{font-size:clamp(36px,7vw,56px);line-height:1}
 }
 @media (max-width:768px){
   .perfume-promo{padding:32px var(--pad-x)}
@@ -561,10 +569,11 @@ a.gallery-card{color:inherit;text-decoration:none}
   .pp-sub-en,.pp-exbar{font-size:16px}
   .pp-lines--obsessed{gap:8px}
   .pp-text--obsessed{gap:8px}
-  .perfume-promo--obsessed .pp-title{font-size:27px}
+  .perfume-promo--obsessed .pp-title{font-size:27px;line-height:37px} /* Figma 2889:1359 box 37 */
   .perfume-promo--obsessed .pp-ex-en{font-size:14px}
   .perfume-promo--obsessed .pp-exbar{font-size:19px}
   .perfume-promo--obsessed .pp-media{max-width:353px} /* Figma 2868:1190 */
+  .pp-tagline{font-size:min(14.3px,3.667vw);line-height:15px} /* 390 = 14.3 (321px); נרגע מתחת כדי לא לגלוש */
   .pp-ex-en{font-size:16px}
   .mbr{display:inline}
 }
@@ -647,6 +656,48 @@ a.sumii-strip:hover{opacity:.85}
   .sumii-teaser{padding:32px 16px 0}
   a.sumii-strip{gap:4px}
   .sumii-thumb{width:100.25px}
+}
+
+/* ===== OBSESSED. PARTNERS (2026-12-01) — 4 sections: amór · jewjew crush · michal asraf kurek · terratiles
+   Figma desktop 2911:2372 / 2911:2389 / 2911:2402 / 2911:2414 · mobile 2911:2495 / 2911:2512 / 2911:2525 / 2911:2537
+   (Lev: "new sections (by pressing open appropriate page from partners)") — lockup · credits · images · read more → sponsors/<slug>/.
+   Above #designers-popup (Figma order). Calibration vs Figma glyph widths: obsessed. 56→48.5 (282) · x 40→32.7 (20) ·
+   michal name Regular 36 small caps → 23.3 + .125em (352) · credits Copperplate 18→15.5–16 · read more 18→15.6 (95). ===== */
+.partner-teaser{padding:64px var(--pad-x);background:var(--white);display:flex;flex-direction:column;align-items:center;gap:40px;max-width:1440px;margin:0 auto;box-sizing:border-box;text-align:center}
+.partner-teaser a{color:inherit;text-decoration:none}
+.pt-lockup{display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .2s}
+a.pt-lockup:hover{opacity:.75}
+.pt-ob{font-family:var(--cop);font-weight:300;font-size:48.5px;line-height:58px;white-space:nowrap}
+.pt-x{font-family:var(--cop);font-weight:300;font-size:32.7px;line-height:41px}
+.pt-logo{display:block;max-width:none}
+.pt-logo--amor{width:202.5px;height:60.138px}
+.pt-logo--jewjew{width:202.5px;height:69.401px}
+.pt-logo--terratiles{width:297px;height:42.188px}
+.pt-name{font-family:var(--cop);font-weight:400;font-size:23.3px;line-height:37px;letter-spacing:.125em;white-space:nowrap;margin-right:-.125em}
+.pt-credits{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pt-credits .c{font-family:var(--cop);font-weight:300;font-size:15.6px;line-height:19px;white-space:nowrap}
+.pt-credits .h{font-family:var(--heb);font-weight:300;font-size:18px;line-height:19px;direction:rtl}
+.pt-images{display:flex;gap:16px;justify-content:center}
+.pt-images a{display:block;width:220px;height:268px;overflow:hidden;background:#F4F1ED;flex:0 0 auto}
+.pt-images picture{display:contents}
+.pt-images img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+.pt-images a:hover img{opacity:.9}
+.pt-more{display:inline-flex;align-items:center;padding:4px 16px;border:1px solid var(--ink);font-family:var(--cop);font-weight:300;font-size:15.6px;line-height:19px;color:var(--ink);transition:background .2s,color .2s}
+.pt-more:hover{background:var(--ink);color:var(--white)}
+@media (max-width:768px){
+  /* mobile: padding 32/16, obsessed. 40→34.8 (202) · x 32→29.5 (18) · logos width 150 · name 274 → 18.1 · credits 16 · images 100×122 gap 4 · read more 16→14 (85) */
+  .partner-teaser{padding:32px 16px}
+  .pt-ob{font-size:34.8px;line-height:41px}
+  .pt-x{font-size:29.5px;line-height:37px}
+  .pt-logo--amor{width:150px;height:44.547px}
+  .pt-logo--jewjew{width:150px;height:51.408px}
+  .pt-logo--terratiles{width:220px;height:31.25px}
+  .pt-name{font-size:18.1px;line-height:29px}
+  .pt-credits .c{font-size:13.9px;line-height:16px}
+  .pt-credits .h{font-size:16px;line-height:17px}
+  .pt-images{gap:4px}
+  .pt-images a{width:min(100px,calc((100vw - 40px) / 3));height:auto;aspect-ratio:100/122}
+  .pt-more{font-size:14px;line-height:16px}
 }
 
 /* ===== COLLAB TEASERS (#designers-popup — Figma 2039:2860 · #ma-ren — Figma 2039:1449) — מובייל בלבד בפיגמה; דסקטופ = אדפטציה באותו כיול כמו #sumii (gname 30→24, title 18→14, dates 16→13). מעל #sumii, padding-bottom 0 כמו #sumii · data: homepage.json :: popup_designers_collab / ma_ren_collab ===== */
@@ -1372,7 +1423,7 @@ porta</div></a>
   </div>
 </section>
 
-<!-- PERFUME PROMO — OBSESSED. (new perfume, 2026-11-30) · Figma 2868:1140 desktop / 2868:1188 mobile — replaces how-many + סבלנות (Lev: "new perfume (delete 2 old ones)").
+<!-- PERFUME PROMO — OBSESSED. (new perfume, 2026-11-30) · Figma 2889:1300 desktop / 2889:1352 mobile (was 2868:1140 / 2868:1188; +tagline +special-order note 2026-12-01) — replaces how-many + סבלנות (Lev: "new perfume (delete 2 old ones)").
      Image on the right on desktop (row-reverse), first on mobile. CTA → the OBSESSED. product page on zrp.co.il (live 2026-12-01). -->
 <section class="perfume-promo perfume-promo--obsessed" id="perfume-promo" aria-label="new perfume — obsessed.">
   <div class="perfume-promo-inner">
@@ -1387,6 +1438,7 @@ porta</div></a>
     <div class="pp-info">
       <img class="pp-logo" src="images/header:footer:general/sponsor-logo.svg" width="214" height="64" alt="Zielinski &amp; Rozen" decoding="async" loading="lazy">
       <div class="pp-text pp-text--obsessed">
+      <p class="pp-tagline">the exhibition perfume<br>limited edition</p>
       <h2 class="pp-title">new perfume</h2>
       <div class="pp-lines pp-lines--obsessed">
         <p class="pp-ex-en"><a href="exhibitions/obsessed/">obsessed.</a></p>
@@ -1394,7 +1446,10 @@ porta</div></a>
         <p class="pp-exbar" aria-label="exhibition — volume 3"><span>exhibition</span><span class="dot" aria-hidden="true"></span><span>volume 3</span></p>
       </div>
       </div>
-      <a class="pp-cta heb" dir="rtl" href="https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena" target="_blank" rel="noopener">עוד על הבושם באתר</a>
+      <div class="pp-cta-wrap">
+        <a class="pp-cta heb" dir="rtl" href="https://www.zrp.co.il/product/perfume-obsessed-neroli-verbena" target="_blank" rel="noopener">עוד על הבושם באתר</a>
+        <p class="pp-note heb">מוצר בהזמנה מיוחדת אינו ניתן להחלפה או להחזרה,<br>ולכן לא יינתן זיכוי או החזר כספי.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -1679,6 +1734,31 @@ porta</div></a>
   </div>
   </div>
   </div>
+</section>
+
+<!-- OBSESSED. PARTNERS — 4 sections (2026-12-01) · Figma desktop 2911:2372…2414 / mobile 2911:2495…2537 · each opens its partner page (sponsors/<slug>/) -->
+<section class="partner-teaser" id="partner-amor" aria-label="obsessed. x amór">
+  <a class="pt-lockup" href="sponsors/amor/"><span class="pt-ob">obsessed.</span><span class="pt-x">x</span><img class="pt-logo pt-logo--amor" src="images/sponsors/amor/amor-logo.svg" width="202.5" height="60.138" alt="Amór" decoding="async" loading="lazy"></a>
+  <div class="pt-credits"><span class="c">craft cocktails by segev &amp; mosh</span></div>
+  <div class="pt-images"><a href="sponsors/amor/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/amor/hero.webp" srcset="images/sponsors/amor/hero-480w.webp 480w, images/sponsors/amor/hero.webp 1129w" sizes="(max-width:768px) 100px, 220px" width="1129" height="1083" alt="תווית OBSESSED. COSMO LYCHEE — ZIELINSKI &amp; ROZEN × AMÓR" loading="lazy" decoding="async"></a></div>
+  <a class="pt-more" href="sponsors/amor/">read more</a>
+</section>
+<section class="partner-teaser" id="partner-jewjew-crush" aria-label="obsessed. x jewjew crush">
+  <a class="pt-lockup" href="sponsors/jewjew-crush/"><span class="pt-ob">obsessed.</span><span class="pt-x">x</span><img class="pt-logo pt-logo--jewjew" src="images/sponsors/jewjew-crush/jewjew-logo.svg" width="202.5" height="69.401" alt="Jew Jew Crush" decoding="async" loading="lazy"></a>
+  <div class="pt-images"><a href="sponsors/jewjew-crush/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/jewjew-crush/hoodie-black.webp" srcset="images/sponsors/jewjew-crush/hoodie-black-480w.webp 480w, images/sponsors/jewjew-crush/hoodie-black.webp 1378w" sizes="(max-width:768px) 100px, 220px" width="1378" height="1400" alt="סווטשירט שחור OBSESSED." loading="lazy" decoding="async"></a><a href="sponsors/jewjew-crush/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/jewjew-crush/hoodie-charcoal.webp" srcset="images/sponsors/jewjew-crush/hoodie-charcoal-480w.webp 480w, images/sponsors/jewjew-crush/hoodie-charcoal.webp 1378w" sizes="(max-width:768px) 100px, 220px" width="1378" height="1400" alt="סווטשירט אפור פחם OBSESSED." loading="lazy" decoding="async"></a><a href="sponsors/jewjew-crush/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/jewjew-crush/hoodie-grey.webp" srcset="images/sponsors/jewjew-crush/hoodie-grey-480w.webp 480w, images/sponsors/jewjew-crush/hoodie-grey.webp 1400w" sizes="(max-width:768px) 100px, 220px" width="1400" height="1348" alt="סווטשירט אפור בהיר OBSESSED." loading="lazy" decoding="async"></a></div>
+  <a class="pt-more" href="sponsors/jewjew-crush/">read more</a>
+</section>
+<section class="partner-teaser" id="partner-michal-asraf-kurek" aria-label="obsessed. x michal asraf kurek">
+  <a class="pt-lockup" href="sponsors/michal-asraf-kurek/"><span class="pt-ob">obsessed.</span><span class="pt-x">x</span><span class="pt-name">michal asraf kurek</span></a>
+  <div class="pt-credits"><span class="c">spiritual art</span><span class="h heb">מיכל אסרף קורק</span></div>
+  <div class="pt-images"><a href="sponsors/michal-asraf-kurek/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/michal-asraf-kurek/hero.webp" width="545" height="805" alt="האמנית מיכל אסרף קורק" loading="lazy" decoding="async"></a></div>
+  <a class="pt-more" href="sponsors/michal-asraf-kurek/">read more</a>
+</section>
+<section class="partner-teaser" id="partner-terratiles-studio" aria-label="obsessed. x terratiles studio">
+  <a class="pt-lockup" href="sponsors/terratiles-studio/"><span class="pt-ob">obsessed.</span><span class="pt-x">x</span><img class="pt-logo pt-logo--terratiles" src="images/sponsors/terratiles-studio/terratiles-wordmark.svg" width="297" height="42.188" alt="Terratiles Studio" decoding="async" loading="lazy"></a>
+  <div class="pt-credits"><span class="h heb">לירון דינצ׳י | עידן מזרחי</span><span class="c">@terratiles_</span></div>
+  <div class="pt-images"><a href="sponsors/terratiles-studio/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/terratiles-studio/bench.webp" srcset="images/sponsors/terratiles-studio/bench-480w.webp 480w, images/sponsors/terratiles-studio/bench.webp 1398w" sizes="(max-width:768px) 100px, 220px" width="1398" height="1125" alt="ספסל מחופה באריחי קרמיקה בהירים" loading="lazy" decoding="async"></a><a href="sponsors/terratiles-studio/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/terratiles-studio/hero.webp" srcset="images/sponsors/terratiles-studio/hero-480w.webp 480w, images/sponsors/terratiles-studio/hero.webp 1086w" sizes="(max-width:768px) 100px, 220px" width="1086" height="1448" alt="שידה מחופה באריחים בדוגמת שחמט" loading="lazy" decoding="async"></a><a href="sponsors/terratiles-studio/" tabindex="-1" aria-hidden="true"><img src="images/sponsors/terratiles-studio/pastel-cubes.webp" srcset="images/sponsors/terratiles-studio/pastel-cubes-480w.webp 480w, images/sponsors/terratiles-studio/pastel-cubes.webp 1448w" sizes="(max-width:768px) 100px, 220px" width="1448" height="1086" alt="שתי קוביות מחופות באריחים תכלת וצהוב" loading="lazy" decoding="async"></a></div>
+  <a class="pt-more" href="sponsors/terratiles-studio/">read more</a>
 </section>
 
 <!-- HOSTING DESIGNERS POP UP — collab teaser · Figma 2039:2860 mobile / 1881:1904 desktop (chips; rest = adaptation, same scale as #sumii) · data: homepage.json :: popup_designers_collab · שמות המעצבות = צ'יפים ממוסגרים (יקושרו לדפי אמן כשייבנו) -->
