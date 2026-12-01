@@ -57,6 +57,9 @@ site-header{display:block;position:sticky;top:0;z-index:100}
 @media (min-width:1025px) and (max-width:1289px){.nav-links{gap:10px}.nav-links a{font-size:11px;letter-spacing:.01em}}
 @media (min-width:1025px) and (max-width:1189px){.nav-links{gap:8px}.nav-links a{font-size:10px;letter-spacing:0}}
 @media (min-width:1025px) and (max-width:1099px){.nav-links{gap:7px}.nav-links a{font-size:9px}}
+/* Pages with --max < 1376 (1248: sponsors/, galleries/, events/<slug>/) cap .nav-inner at 1248 ⇒ at ≥1440 they get the
+   1290–1439 step (set by markNarrowNav in site-chrome.js). Measured: logo 177 at 1440/1920 on sponsors/sumii. */
+@media (min-width:1440px){.nav[data-nav-narrow] .nav-links{gap:12px}.nav[data-nav-narrow] .nav-links a{font-size:12px;letter-spacing:.02em}}
 /* Active: use loaded Copperplate 400 — not 500 (synthetic bold breaks uppercase "i" + metrics). */
 .nav-links a.active{font-weight:400;opacity:1}
 .hamburger{display:none;width:24px;height:24px;padding:0;background:transparent;border:0;cursor:pointer;position:relative;z-index:101}

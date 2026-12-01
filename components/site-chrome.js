@@ -385,6 +385,15 @@
     });
   }
 
+  // ---- Narrow nav: pages whose --max caps .nav-inner below ~1376px (sponsors, galleries, event pages: 1248)
+  // get the 1290–1439 type step at ≥1440 too, or the 9 links squeeze the logo (site-chrome.css "data-nav-narrow").
+  function markNarrowNav(root) {
+    const nav = root.querySelector('.nav');
+    if (!nav) return;
+    const max = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--max'));
+    if (max && max < 1376) nav.setAttribute('data-nav-narrow', '');
+  }
+
   // ---- Auto-mark active link based on current URL ------------
   function markActive(root) {
     // The current page key is derived from location.pathname.
@@ -1073,6 +1082,7 @@
       this.innerHTML = headerHTML();
       wireHamburger(this);
       markActive(this);
+      markNarrowNav(this);
       wireBookmark(this);
       wireSearch(this);
       wireLogoChooser(this);
