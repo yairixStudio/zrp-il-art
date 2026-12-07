@@ -1533,5 +1533,85 @@
 "jpg": "og/artists-michal-lubell-koren-portrait-v2.jpg",
 "w": 810,
 "h": 810
+},
+"images/works/v2/polina-beskrovnaya-2.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-2.jpg",
+"w": 800,
+"h": 1200
+},
+"images/works/v2/polina-beskrovnaya-3.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-3.jpg",
+"w": 800,
+"h": 1200
+},
+"images/works/v2/polina-beskrovnaya-4.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-4.jpg",
+"w": 800,
+"h": 1200
+},
+"images/works/v2/polina-beskrovnaya-5.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-5.jpg",
+"w": 800,
+"h": 1200
+},
+"images/works/v2/polina-beskrovnaya-6.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-6.jpg",
+"w": 621,
+"h": 1200
+},
+"images/works/v2/polina-beskrovnaya-7.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-7.jpg",
+"w": 800,
+"h": 1200
+},
+"images/works/v2/polina-beskrovnaya-8.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-8.jpg",
+"w": 840,
+"h": 846
+},
+"images/works/v2/polina-beskrovnaya-9.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-9.jpg",
+"w": 840,
+"h": 868
+},
+"images/works/v2/polina-beskrovnaya-10.webp": {
+"jpg": "og/works-v2-polina-beskrovnaya-10.jpg",
+"w": 840,
+"h": 850
+},
+"images/works/v2/talya-magi-selinger-1.webp": {
+"jpg": "og/works-v2-talya-magi-selinger-1.jpg",
+"w": 1200,
+"h": 1200
+},
+"images/works/v2/lahat-cohen-1.webp": {
+"jpg": "og/works-v2-lahat-cohen-1.jpg",
+"w": 1200,
+"h": 900
+},
+"images/works/v2/zohar-ron-10.webp": {
+"jpg": "og/works-v2-zohar-ron-10.jpg",
+"w": 1097,
+"h": 1200
+},
+"images/works/v2/zohar-ron-11.webp": {
+"jpg": "og/works-v2-zohar-ron-11.jpg",
+"w": 1199,
+"h": 1199
+},
+"images/works/v2/zohar-ron-12.webp": {
+"jpg": "og/works-v2-zohar-ron-12.jpg",
+"w": 1097,
+"h": 1200
+},
+"images/artists/talya-magi-selinger/portrait.webp": {
+"jpg": "og/artists-talya-magi-selinger-portrait.jpg",
+"w": 810,
+"h": 810
+},
+"images/artists/lahat-cohen/portrait.webp": {
+"jpg": "og/artists-lahat-cohen-portrait.jpg",
+"w": 774,
+"h": 774
 }
 }

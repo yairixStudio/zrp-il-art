@@ -39,8 +39,8 @@ body{text-transform:uppercase}
 .heb .lat{font-family:var(--cop);font-weight:300;text-transform:uppercase;font-size:.88em;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
 
 /* ===== OBSESSED. PARTNER PAGE — AMÓR (קוקטיילים של שגב ומוש) × OBSESSED. — גלריית כיכר המדינה
-   Figma desktop 2931:3713 / mobile 2931:4086. תבנית "OBSESSED. partner" (בסיס ל-jewjew-crush ול-michal-asraf-kurek).
-   סדר: panel (טקסט שמאל, hero 620×990 ימין) → the curator ===== */
+   Figma desktop 2984:4467 / mobile 2984:4578. תבנית "OBSESSED. partner" (בסיס ל-jewjew-crush ול-michal-asraf-kurek).
+   סדר: panel (טקסט שמאל, hero 620×990 ימין) → works → the curator ===== */
 .sponsor{display:flex;flex-direction:column;background:var(--white)}
 
 /* PANEL — #EEF0EF, padding 72/48/48, gap 64 (Figma) */
@@ -74,6 +74,21 @@ a.chip:hover{opacity:.65}
 .sp-hero .card{position:relative;width:620px;height:990px;overflow:hidden;background:var(--hero-bg)}
 .sp-hero .card picture{display:contents}
 .sp-hero .card img{width:100%;height:100%;object-fit:contain;display:block}
+
+/* WORKS — 5 כרטיסים (Figma 2984:4514 "works (כמו landing 2039:2052)" / מובייל 2984:4620): רקע לבן, padding 48/96, גריד 3 עמודות LTR,
+   gap 48 × 87 (1248 − 3×358 = 174), כרטיס 358: תמונה 358×434 cover על #EFEEF0 → 12 → שם Copperplate Regular 18 → שם עברי FbEzmel Regular 18, מיושרים לימין */
+.sp-works{background:var(--white);padding:48px var(--pad-x);display:flex;justify-content:center}
+.sp-works .works{width:100%;max-width:var(--max);display:grid;grid-template-columns:repeat(3,minmax(0,358px));justify-content:space-between;row-gap:48px;column-gap:24px}
+.wk{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0}
+.wk .shot{display:block;width:100%;aspect-ratio:358/434;overflow:hidden;background:#EFEEF0}
+.wk .shot picture{display:contents}
+.wk .shot img{width:100%;height:100%;object-fit:cover;display:block}
+.wk .names{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
+/* Copperplate Regular 18 Figma → 15.75 אופטי (כיול .875 כמו ma-ren) */
+.wk .en{font-family:var(--cop);font-weight:400;font-size:15.75px;line-height:21px;letter-spacing:.02em;color:var(--ink)}
+.wk a.artist-link{text-decoration-color:transparent}
+.wk a.artist-link:hover{text-decoration-color:currentColor}
+.wk .he{font-family:var(--heb);font-weight:400;font-size:18px;line-height:normal;direction:rtl;color:var(--ink)}
 
 /* THE CURATOR — artists-strip pattern, single card */
 .sp-curator{padding:32px var(--pad-x);display:flex;justify-content:center;background:var(--white)}
@@ -129,6 +144,8 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
   .sp-credits .c{font-size:13.8px;line-height:16px}
   .sp-credits .h{font-size:16px;line-height:1.35}
 
+  .sp-works{padding:24px 16px}
+  .sp-works .works{grid-template-columns:minmax(0,358px);justify-content:start;row-gap:32px}
   .sp-curator{padding:32px 16px}
   .sp-curator .label{font-size:17px}
   .sp-curator .strip>.artist-card,.sp-curator .strip>a.artist-card{flex:0 0 112px}
@@ -197,6 +214,47 @@ a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <!-- WORKS — 5 עבודות (Figma 2984:4514 desktop / 2984:4620 mobile). אומן = קישור (artist-linking). -->
+  <section class="sp-works" aria-label="העבודות">
+    <div class="works">
+      <article class="wk">
+        <a class="shot" href="../../artists/anaelle-levi-zemach/" tabindex="-1" aria-hidden="true"><img src="../../images/sponsors/amor/anaelle-100ml.webp" srcset="../../images/sponsors/amor/anaelle-100ml-480w.webp 480w, ../../images/sponsors/amor/anaelle-100ml-768w.webp 768w, ../../images/sponsors/amor/anaelle-100ml.webp 1074w" sizes="(max-width:768px) 100vw, (max-width:1319px) 30vw, 358px" width="1074" height="1302" alt="אנאל לוי צמח — בקבוק OBSESSED. COSMO LYCHEE 100 מ״ל משובץ אבני סברובסקי" loading="lazy" decoding="async"></a>
+        <div class="names">
+          <a class="en artist-link" href="../../artists/anaelle-levi-zemach/">anaelle levi zemach</a>
+          <a class="he heb artist-link" href="../../artists/anaelle-levi-zemach/">אנאל לוי צמח</a>
+        </div>
+      </article>
+      <article class="wk">
+        <a class="shot" href="../../artists/anaelle-levi-zemach/" tabindex="-1" aria-hidden="true"><img src="../../images/sponsors/amor/anaelle-700ml.webp" srcset="../../images/sponsors/amor/anaelle-700ml-480w.webp 480w, ../../images/sponsors/amor/anaelle-700ml-768w.webp 768w, ../../images/sponsors/amor/anaelle-700ml.webp 1074w" sizes="(max-width:768px) 100vw, (max-width:1319px) 30vw, 358px" width="1074" height="1302" alt="אנאל לוי צמח — בקבוק OBSESSED. COSMO LYCHEE 700 מ״ל" loading="lazy" decoding="async"></a>
+        <div class="names">
+          <a class="en artist-link" href="../../artists/anaelle-levi-zemach/">anaelle levi zemach</a>
+          <a class="he heb artist-link" href="../../artists/anaelle-levi-zemach/">אנאל לוי צמח</a>
+        </div>
+      </article>
+      <article class="wk">
+        <a class="shot" href="../../artists/polina-beskrovnaya/" tabindex="-1" aria-hidden="true"><img src="../../images/sponsors/amor/polina-lips.webp" srcset="../../images/sponsors/amor/polina-lips-480w.webp 480w, ../../images/sponsors/amor/polina-lips-768w.webp 768w, ../../images/sponsors/amor/polina-lips.webp 1074w" sizes="(max-width:768px) 100vw, (max-width:1319px) 30vw, 358px" width="1074" height="1302" alt="פולינה בסקרובניה — שפתיים מפסיפס מראות אדום ובקבוק OBSESSED. COSMO LYCHEE" loading="lazy" decoding="async"></a>
+        <div class="names">
+          <a class="en artist-link" href="../../artists/polina-beskrovnaya/">polina beskrovnaya</a>
+          <a class="he heb artist-link" href="../../artists/polina-beskrovnaya/">פולינה בסקרובניה</a>
+        </div>
+      </article>
+      <article class="wk">
+        <a class="shot" href="../../artists/polina-beskrovnaya/" tabindex="-1" aria-hidden="true"><img src="../../images/sponsors/amor/polina-heart.webp" srcset="../../images/sponsors/amor/polina-heart-480w.webp 480w, ../../images/sponsors/amor/polina-heart-768w.webp 768w, ../../images/sponsors/amor/polina-heart.webp 1074w" sizes="(max-width:768px) 100vw, (max-width:1319px) 30vw, 358px" width="1074" height="1302" alt="פולינה בסקרובניה — לב מפסיפס מראות ורוד ובקבוק OBSESSED. COSMO LYCHEE" loading="lazy" decoding="async"></a>
+        <div class="names">
+          <a class="en artist-link" href="../../artists/polina-beskrovnaya/">polina beskrovnaya</a>
+          <a class="he heb artist-link" href="../../artists/polina-beskrovnaya/">פולינה בסקרובניה</a>
+        </div>
+      </article>
+      <article class="wk">
+        <a class="shot" href="../../artists/polina-beskrovnaya/" tabindex="-1" aria-hidden="true"><img src="../../images/sponsors/amor/polina-cherry.webp" srcset="../../images/sponsors/amor/polina-cherry-480w.webp 480w, ../../images/sponsors/amor/polina-cherry-768w.webp 768w, ../../images/sponsors/amor/polina-cherry.webp 1074w" sizes="(max-width:768px) 100vw, (max-width:1319px) 30vw, 358px" width="1074" height="1302" alt="פולינה בסקרובניה — דובדבנים מפסיפס מראות ובקבוק OBSESSED. COSMO LYCHEE" loading="lazy" decoding="async"></a>
+        <div class="names">
+          <a class="en artist-link" href="../../artists/polina-beskrovnaya/">polina beskrovnaya</a>
+          <a class="he heb artist-link" href="../../artists/polina-beskrovnaya/">פולינה בסקרובניה</a>
+        </div>
+      </article>
     </div>
   </section>
 

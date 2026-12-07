@@ -135,6 +135,8 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .ex-statement{font-family:var(--heb);font-weight:300;font-size:18px;line-height:1.35;color:var(--ink);direction:rtl;text-align:right;display:flex;flex-direction:column;gap:8px;align-self:flex-end;max-width:1040px}
 .ex-statement p{margin:0}
 .ex-statement .lat{font-family:var(--cop);font-weight:300;font-size:0.88em;text-transform:uppercase;letter-spacing:.03em;direction:ltr;unicode-bidi:isolate}
+/* page-local (OBSESSED. 2026-12-07, as natasha-zeriker): the OBSESSED. group statement is typeset like the banners + statement_title_he line "חי | alive" (Figma: Hebrew Regular, Latin Copperplate Bold) */
+.ex-statement.obs{font-size:16px;line-height:normal;gap:1lh}.ex-statement.obs .ws-head{margin:0;font-size:16px;font-weight:400;letter-spacing:0;line-height:normal}.ex-statement.obs .ws-head .lat{font-weight:700}
 .ex-divider{border:0;border-top:1px solid var(--sep);margin:0;width:100%}
 
 /* ===== "PAGE COMING SOON" — for artists with no figma data ===== */
@@ -713,7 +715,7 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
         if(!byKey[key]){byKey[key]={title:w.exhibition_title_he,route:w.exhibition_route,slug:w.exhibition_slug,statement:exStatement(a.slug,w.exhibition_title_he),items:[]};groups.push(byKey[key]);}
         byKey[key].items.push(w);
       });
-      groups=groups.map(function(g,i){return {g:g,i:i,r:exRank(g.slug)};})
+      groups=groups.map(function(g,i){return {g:g,i:i,r:(g.title==="OBSESSED."&&!g.slug?1e6:exRank(g.slug))};}) /* page-local 2026-12-07 (as natasha-zeriker): OBSESSED. = newest, on top */
         .sort(function(x,y){return (y.r-x.r)||(x.i-y.i);})
         .map(function(o){return o.g;});
       var gi=0;
@@ -722,7 +724,7 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
         if(g.title){
           var hi=mixedHtml(g.title);
           var hh='<h3 class="ex-heading">'+(g.route?'<a href="../../'+escapeHtml(g.route)+'/">'+hi+'</a>':hi)+'</h3>';
-          var st=g.statement?('<div class="ex-statement">'+statementHtml(g.statement)+'</div>'):'';
+          var _sr=(window.__EX_STATEMENTS_INLINE__||[]).filter(function(r){return r.artist_slug===a.slug&&r.exhibition_title_he===g.title;})[0];var _stt=_sr&&_sr.statement_title_he;var st=g.statement?('<div class="ex-statement'+(g.title==="OBSESSED."?' obs':'')+'">'+(_stt?'<div class="ws-head">'+mixedHtml(_stt)+'</div>':'')+statementHtml(g.statement)+'</div>'):'';
           head='<header class="ex-group-head">'+hh+st+'</header>';
         }
         var cards=g.items.map(function(w){if(w.statement_he&&w.statement_he.length){var _wt=(w.title_he||w.title_en||"");var _wh=_wt?'<div class="ws-head">'+mixedHtml(_wt)+'</div>':"";return '<div class="work-statement"><span class="ws-rule"></span>'+_wh+'<div class="ws-body">'+statementHtml(w.statement_he)+'</div></div>'+buildRichCard(w,gi++);}return buildRichCard(w,gi++);}).join("");

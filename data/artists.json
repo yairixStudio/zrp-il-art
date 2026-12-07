@@ -1222,6 +1222,36 @@
       "homepage_featured": false
     },
     {
+      "id": "talya-magi-selinger",
+      "slug": "talya-magi-selinger",
+      "name_en": "talya magi selinger",
+      "name_he": "טליה מגי זלינגר",
+      "portrait": "images/artists/talya-magi-selinger/portrait.webp",
+      "work_image": null,
+      "instagram_handle": "@talyamagi",
+      "bio_he": "טליה מגי זלינגר, בת 45, מתגוררת בתל אביב. אמנית רב־תחומית, משוררת, פסיכותרפיסטית ומנחת קבוצות. יצירתה נעה בין המרחב הפואטי, החומרי והטיפולי ומתחקה אחר הארכיטקטורה הסמויה של הנפש. חומרי השירה שלה נולדים מתוך התבוננות מעמיקה וחקר מתמשך של יחסים אינטימיים על שלל צורותיהם, של תנועות ההיקשרות וההיפרדות ושל האופנים שבהם נפש אחת מותירה את רישומה בגופה של נפש אחרת. בעבודותיה היא מחפשת שפה מקודשת המאפשרת למצוא תשוקה בחומרי היומיום ולהפקיד בהם את הגעגוע אל הנשגב. השירה משמשת כאיבר חישה נוסף, המאפשר נשימה יתרה בתוך צפיפות החומר.",
+      "bio_en": null,
+      "works": [],
+      "figma_artist_page_mobile": "XhGH289YTRcW811wrufRJz::3036:268",
+      "figma_artist_page_desktop": null,
+      "homepage_featured": false
+    },
+    {
+      "id": "lahat-cohen",
+      "slug": "lahat-cohen",
+      "name_en": "lahat cohen",
+      "name_he": "להט כהן",
+      "portrait": "images/artists/lahat-cohen/portrait.webp",
+      "work_image": null,
+      "instagram_handle": "@lahatshalevcohen",
+      "bio_he": null,
+      "bio_en": null,
+      "works": [],
+      "figma_artist_page_mobile": "XhGH289YTRcW811wrufRJz::3036:338",
+      "figma_artist_page_desktop": null,
+      "homepage_featured": false
+    },
+    {
       "id": "aino-katzir",
       "slug": "aino-katzir",
       "name_en": "aino katzir",
