@@ -266,11 +266,7 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 /* studio artist: full name stays on ONE line (.first); studio name (.last) below — same as tali-zelnik.
    Desktop: "SHIRA TURBOWICZ" nowrap at the template's 80px (~742px) overflows the 676px text column
    next to the 492px portrait → 64px (the site-wide 80→64 optical calibration for Copperplate). */
-.hero-name .first{white-space:nowrap}
-.hero-name .last{white-space:normal}
-@media (min-width:1101px){
-  .hero-name .first,.hero-name .last{font-size:64px}
-}
+/* 2026-12-07 (Figma 3036:164): name = "adam" / "leisner" on two lines like the other OBSESSED. artists — template sizes, no studio line */
 /* all-Latin group heading ("POP UP ART RESIDENCY"): no Hebrew to balance against — calibrated to Figma (28px→22px mobile) */
 .ex-heading .lat{font-size:.93em}
 /* artist credit "שירה טורבוביץ | sumii": Latin run in Copperplate, optically matched (conventions §5.2) */
@@ -292,15 +288,11 @@ a.artist-card:hover .img img{filter:brightness(.92)}
 a.artist-card:hover .name{color:var(--ink)}
 @media (max-width:768px){
   /* "SHIRA TURBOWICZ" nowrap at 36px = 334px of 358 (our Copperplate runs ~28% wider than Figma's) → 32px ≈ the ~300px the frame shows */
-  .hero-name .first,.hero-name .last{font-size:32px}
   .curator-strip{padding:0 16px 32px}
   .curator-strip .label{font-size:20px}
   .curator-strip .strip>a.artist-card{flex:0 0 112px}
   .curator-strip .strip .img{width:96px;height:80px}
   .curator-strip .strip .name{font-size:13px;line-height:16px}
-}
-@media (max-width:400px){
-  .hero-name .first,.hero-name .last{font-size:29px}
 }
 </style>
 <!-- SEO:auto:start -->
@@ -521,9 +513,7 @@ a.artist-card:hover .name{color:var(--ink)}
     function heroNameParts(nameEn){
       /* artist with a studio/brand: full name stays on ONE line (.first), studio name
          goes on the line below (.last) — Figma 1608:5754/5755 ("Shira Turbowicz" / "sumii") */
-      if(a.studio_en){
-        return {first:String(nameEn||"").trim(),last:String(a.studio_en).trim()};
-      }
+      /* page-local 2026-12-07: Figma 3036:164 drops the "ma ren" studio line — studio_en is ignored here */
       var s=String(nameEn||"").trim();
       var parts=s.split(/\s+/);
       if(parts.length>=2&&parts[parts.length-1].replace(/[^A-Za-z0-9]/g,'').length===1){
@@ -685,6 +675,8 @@ a.artist-card:hover .name{color:var(--ink)}
     var worksHTML="";
     var WV2BASE="../../images/works/v2/";
     var rich=(window.__ART_WORKS_INLINE__||[]).filter(function(w){return w.artist_slug===a.slug || (w.artist_pages && w.artist_pages.indexOf(a.slug)>=0);});
+    /* page-local 2026-12-07: Figma 3036:164 hides the "ma ren block" — the ma ren works stay on /works/ and sponsors/ma-ren, not here */
+    rich=rich.filter(function(w){return w.exhibition_route!=="sponsors/ma-ren";});
     /* per-artist Figma order (artist-pages frames) — falls back to array order when null */
     rich.sort(function(x,y){return (x.artist_page_pos||1e9)-(y.artist_page_pos||1e9);});
 
@@ -845,7 +837,8 @@ a.artist-card:hover .name{color:var(--ink)}
       'korin-avraham':{name:['korin','avraham'],thumb:'images/sponsors/sumii/curator-thumb.webp',w:712,h:561}
     };
     var curatorHTML="";
-    if(a.curator_slug && CURATORS[a.curator_slug]){
+    /* page-local 2026-12-07: Figma 3036:164 has no THE CURATOR strip */
+    if(false && a.curator_slug && CURATORS[a.curator_slug]){
       var c=CURATORS[a.curator_slug];
       curatorHTML=
         '<section class="curator-strip" aria-label="the curator"><div class="inner">'+
