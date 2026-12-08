@@ -62,7 +62,7 @@ body{text-transform:uppercase}
 @media (max-width:768px){
   :root{--pad-x:24px}
   .info{padding:40px var(--pad-x) 64px}
-  .info h1{font-size:34px}
+  .info h1{font-size:min(34px,calc((100vw - 48px) / 9))} /* the single word "accessibility" is ~8.8× its font-size wide: shrink below ~354px so it never scrolls sideways */
   .info h2{font-size:19px;line-height:1.12}
   .info p,.info li{font-size:16px;line-height:1.22}
 }
