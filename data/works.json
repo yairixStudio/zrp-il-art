@@ -906,11 +906,11 @@
       "artist_he": "זוהר רון",
       "artist_en": "zohar ron",
       "title_he": "חי",
-      "title_en": "alive",
+      "title_en": "live",
       "gallery_slug": "medina",
       "gallery_en": "Hamedina Square Gallery",
       "sold": false,
-      "details_he": "30x45 ס״מ",
+      "details_he": "30x45 ס״מ\nצילום ותפירה",
       "img": "zohar-ron-10",
       "w": 1199,
       "h": 1312,
@@ -931,11 +931,11 @@
       "artist_he": "זוהר רון",
       "artist_en": "zohar ron",
       "title_he": "חי",
-      "title_en": "alive",
+      "title_en": "live",
       "gallery_slug": "medina",
       "gallery_en": "Hamedina Square Gallery",
       "sold": false,
-      "details_he": "30x45 ס״מ",
+      "details_he": "30x45 ס״מ\nצילום ותפירה",
       "img": "zohar-ron-11",
       "w": 1199,
       "h": 1199,
@@ -956,11 +956,11 @@
       "artist_he": "זוהר רון",
       "artist_en": "zohar ron",
       "title_he": "חי",
-      "title_en": "alive",
+      "title_en": "live",
       "gallery_slug": "medina",
       "gallery_en": "Hamedina Square Gallery",
       "sold": false,
-      "details_he": "30x45 ס״מ",
+      "details_he": "30x45 ס״מ\nצילום ותפירה",
       "img": "zohar-ron-12",
       "w": 1199,
       "h": 1312,
@@ -5937,7 +5937,7 @@
         "להפיח חיים בדימוי דומם. רקמה אנושית בין צילום לחומר, בין גוף לנשמה. דיוקן בשחור־לבן שעובר טרנספורמציה דרך תפירה ידנית של חוטים צבעוניים. פעולה אינטימית כמעט מיתית, המבקשת לברוא מחדש את הדמות, לנוע בין פנטזיה למציאות, בין הקפוא לחי ובין מה שיש למה שיכול להיות.",
         "הצילום מקפיא רגע. הרקמה מנסה להחזיר לו נשמה."
       ],
-      "statement_title_he": "חי | alive"
+      "statement_title_he": "חי | live"
     }
   ]
 }
