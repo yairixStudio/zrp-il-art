@@ -161,6 +161,9 @@ body{text-transform:uppercase}
   .gx-bar{gap:6.1053595542907715px;font-size:12px;line-height:14.56px}
   .gx-bar i{width:2.82px;height:2.82px}
   .gx-he{font-size:14px;line-height:14.56px}.gx-he--lat{font-size:12px}
+  /* ≤389: the 2-up card's content box is 50vw-34px, but "EXHIBITION • VOLUME 3" (~12.4em, nowrap) and the date (~14.4em, nowrap) need more → they were clipped at 300–320. Shrink with the viewport; Figma sizes unchanged from 390 up */
+  .gx-bar{font-size:min(12px,calc((50vw - 34px) / 13))}
+  .gx-date{font-size:min(10.5px,calc((50vw - 34px) / 14.8))}
 
   /* triptych — center 216×378, peeks 117×204.75 bleeding past the viewport edges (Figma 1467:900) */
   .g-art .tri{width:calc(100% + 32px);margin:0 -16px;--tri-center-w:216px;--tri-center-h:378px;--tri-peek-w:117px;--tri-peek-h:204.75px;--tri-peek-left:calc(50% - 194.5px);--tri-peek-right:calc(50% + 194.5px)}

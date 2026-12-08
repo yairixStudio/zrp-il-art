@@ -302,6 +302,9 @@ a.artist-card:hover .name{color:var(--ink)}
 }
 @media (max-width:400px){
   .hero-name .first,.hero-name .last{font-size:29px}
+  /* "SHIRA TURBOWICZ" nowrap = 11.3em wide (327px @29px) but the column is 100vw-56px → below ~385px it ran past the
+     column and, below 355px, scrolled the page sideways. Shrink with the viewport so it always fits on one line (29px cap). */
+  .hero-name .first{font-size:min(29px,calc((100vw - 56px) / 11.3))}
 }
 </style>
 <!-- SEO:auto:start -->
