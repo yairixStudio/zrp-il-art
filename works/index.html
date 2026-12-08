@@ -50,6 +50,8 @@ body{text-transform:uppercase}
 .hero h1,.hero h2{font-family:var(--cop);font-size:80px;line-height:.96;color:var(--ink);letter-spacing:.02em}
 .hero h1{font-weight:700}
 .hero h2{font-weight:300}
+/* proceeds line under the title — Figma 3107:2160 (desktop: FbEzmel Light 18, right, 32 below the title) / 3107:2166 (mobile: 16, centered, 24 below) */
+.hero .hero-sub{margin-top:32px;font-family:var(--heb);font-weight:300;font-size:18px;line-height:normal;color:var(--ink);text-transform:none;letter-spacing:0}
 
 /* ===== ARTWORK GRID — 3 columns desktop (Figma 542:499), 2 columns mobile (489:4) ===== */
 .grid{
@@ -119,6 +121,8 @@ body{text-transform:uppercase}
   .hero-inner{text-align:center}
   .hero h1{font-size:clamp(40px,15vw,58px)}
   .hero h2{font-size:clamp(64px,24vw,91px);margin-top:-.12em}
+  .hero:has(.hero-sub){padding-bottom:0}
+  .hero .hero-sub{margin-top:24px;font-size:16px}
   .grid{grid-template-columns:repeat(2,1fr);padding:32px 16px;column-gap:16px;row-gap:40px}
   .card{gap:12px;order:var(--o,0)}
   /* מובייל בלבד: ksenia-wert-1 ו-aharon-bas-1 מחליפות מקום (אחרת היצירה המשותפת של מקס וקסניה יושבת אחת מתחת לשנייה) */
@@ -174,6 +178,7 @@ body{text-transform:uppercase}
   <div class="hero-inner">
     <h1>THE ART</h1>
     <h2>works</h2>
+    <p class="hero-sub" dir="rtl">כל הכנסות מכירת היצירות מועברות במלואן לאמנים ולאמניות המשתתפים בתערוכה.</p>
   </div>
 </section>
 
