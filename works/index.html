@@ -85,6 +85,11 @@ body{text-transform:uppercase}
 .meta .title.is-bi .title-he{font-family:var(--heb);direction:rtl;text-transform:none}
 .meta .title.is-bi .title-sep{display:inline-block;width:1.4px;height:0.85em;background:var(--ink);opacity:.55;align-self:center;flex-shrink:0;direction:ltr;unicode-bidi:isolate}
 .meta .title.is-bi .title-en{font-family:var(--cop);font-weight:400;font-size:14px;line-height:1.2;text-transform:uppercase;letter-spacing:.03em;direction:ltr;unicode-bidi:isolate}
+/* 2026-12-08 owner: English mirror title = same weight as the Hebrew (400), same visual size (Copperplate 400 caps .73em vs FbEzmel .515em → .75em (measured on the rendered crops: Hebrew core = English caps)), own line under the Hebrew, no separator */
+.meta .title.is-bi{display:block;text-align:right}
+.meta .title.is-bi .title-he{display:block}
+.meta .title.is-bi .title-sep{display:none}
+.meta .title.is-bi .title-en{display:block;font-weight:inherit;font-size:.75em;margin-top:.25em}
 .meta .details{font-family:var(--heb);font-weight:300;font-size:15px;color:var(--grey-mid);line-height:1.2;direction:rtl;max-width:100%;white-space:pre-line;text-transform:none}
 .dim{direction:ltr;unicode-bidi:isolate}
 .meta .details .det-en{font-family:var(--cop);font-weight:300;font-size:.85em;text-transform:uppercase;letter-spacing:.02em;direction:ltr;unicode-bidi:isolate}
@@ -122,7 +127,7 @@ body{text-transform:uppercase}
   .meta .artist{font-size:18px}
   .meta .title{font-size:15px}
   .meta .title.is-en{font-weight:400;font-size:12px;line-height:1.2;letter-spacing:0.45px}
-  .meta .title.is-bi .title-en{font-size:14px;font-weight:400}
+  .meta .title.is-bi .title-en{font-size:.75em}
   .meta .details{font-size:15px;line-height:1.2}
 }
 
