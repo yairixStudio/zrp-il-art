@@ -231,6 +231,29 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
   .hero.is-collab .hero-portrait.dual{width:100%;max-width:358px;height:200px}
 }
 
+/* 2026-12-08 owner: mobile work card = Lev's new artist frames (Figma 3073:1647 Edith, 3036:268 talya): image box 171x207.27 = 132/160 (same as the /works/ grid), name 29px (Figma = 36px lowercase Copperplate = small caps; 29px caps = same ink width), Figma gaps, bio line pitch 17 (16 lines = 272), no 72px rule above the per-work banner. Values measured on the rendered ink vs the Figma 2x export. */
+@media (max-width:768px){
+  .hero-name .first,.hero-name .last{font-size:29px;line-height:31px}
+  .hero-bio .intro,.hero-bio .body{line-height:17px}
+  .hero-bio .bio-col,.hero-bio .body{gap:17px}
+  .works{padding-top:56px}
+  .works-inner{gap:64px}
+  .work .img{aspect-ratio:132/160}
+  .works-grid{column-gap:16px;row-gap:64px}
+  .work{gap:16px}
+  .ex-group{gap:18px}
+  .ex-heading{font-size:28px;margin-top:-.15em}
+  .work-statement{margin-bottom:-40px}
+  .ws-rule{display:none}
+  .work-meta .title.is-en{font-size:12px;font-weight:400}
+  .work-meta .details{font-size:16px;line-height:17px}
+  .work-meta .gallery{font-size:9px;font-weight:400;max-width:151px;text-align:right;line-height:1.3}
+  .work-meta-foot{padding-top:20px}
+}
+/* Figma frames are 390 wide: portrait 262 there; the smaller ≤400 sizes start below 390 */
+@media (min-width:390px) and (max-width:400px){
+  .hero-portrait,.hero-portrait.dual{width:262px;height:262px}
+}
 /* Artist page: white nav from tablet up; wide collab hero only true desktop (>1100) */
 @media (min-width:769px){
   body .nav{background:var(--white)}
