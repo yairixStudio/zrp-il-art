@@ -832,6 +832,8 @@ a.collab-more:hover{opacity:.65}
 .press-card .tag .tag-sep{line-height:1;flex:0 0 auto}
 /* title — Figma 16px; English Copperplate → 13px optical */
 .press-card .ttl{font-family:var(--heb);font-size:16px;font-weight:400;line-height:1.4;color:var(--ink);text-align:right}
+/* israel hayom card (Figma 3067:1571): desktop title tracking -0.24px keeps it on one line at 292, as in the frame; mobile frame 3067:1595 has none */
+@media (min-width:769px){.press-card--ih .ttl{letter-spacing:-.24px}}
 .press-card .ttl .lat{font-family:var(--cop);font-size:.88em;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
 .press-card .ttl.en{font-family:var(--cop);direction:ltr;unicode-bidi:embed;font-size:13px;line-height:1.5;letter-spacing:.02em}
 /* Hebrew run inside an English title (gala night - הקולפן) — optical match, same as /press/ */
@@ -1937,10 +1939,18 @@ porta</div></a>
     <a class="b" href="press/">press</a>
     <a class="l" href="press/">&amp; events</a>
   </div>
-  <!-- 13 cards — chronological newest→oldest (Figma 1322:258): all press + the two exhibition openings,
-       plus the gala night evening (Figma 1323:570, added on user request 2026-08-12).
-       Desktop: cards 1-7 down the RIGHT column, 8-13 down the LEFT. Full archive → /press/. -->
+  <!-- 14 cards — chronological newest→oldest (Figma 1322:258; israel hayom card 3067:1571 / 3067:1595 on top, 2026-12-08):
+       all press + the two exhibition openings, plus the gala night evening (Figma 1323:570, added on user request 2026-08-12).
+       Desktop: cards 1-7 down the RIGHT column, 8-14 down the LEFT. Full archive → /press/. -->
   <div class="press-rows">
+    <a class="press-card press-card--ih" href="https://www.israelhayom.co.il/lifestyle/fashion/article/22012196" target="_blank" rel="noopener">
+      <div class="img"><img src="images/press/israel-hayom/home-card.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <span class="tag"><span>ישראל היום</span><span class="tag-sep">|</span><span>אופנה</span></span>
+        <p class="ttl">אובססיה: שיתוף פעולה פריזאי חדש בכיכר המדינה</p>
+        <span class="date">7.12.2026</span>
+      </div>
+    </a>
     <a class="press-card" href="events/hadas-tuval/">
       <div class="img"><img src="images/events/hadas-tuval/list-card.webp" width="876" height="487" alt="" loading="lazy" decoding="async"></div>
       <div class="info">

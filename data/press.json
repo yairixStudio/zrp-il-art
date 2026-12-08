@@ -3,6 +3,28 @@
   "_note": "Press articles + gallery events. Article bodies live inline in press/<slug>/index.html (long-form Hebrew copy is too verbose to round-trip JSON). This file holds metadata + cover only.",
   "items": [
     {
+      "id": "israelhayom-obsession",
+      "type": "press",
+      "source_he": "ישראל היום",
+      "source_en": "Israel Hayom",
+      "tag_he": "אופנה",
+      "title_he": "אובססיה: שיתוף פעולה פריזאי חדש בכיכר המדינה",
+      "title_en": null,
+      "subtitle_he": null,
+      "url": "https://www.israelhayom.co.il/lifestyle/fashion/article/22012196",
+      "date": "2026-12-07",
+      "author_he": null,
+      "cover_image": "images/press/israel-hayom/home-card.webp",
+      "exhibition_id": "obsessed",
+      "homepage_visible": true,
+      "route": null,
+      "figma_article_desktop": null,
+      "figma_article_mobile": null,
+      "figma_home_card_desktop": "XhGH289YTRcW811wrufRJz::3067:1571",
+      "figma_home_card_mobile": "XhGH289YTRcW811wrufRJz::3067:1595",
+      "_note": "כתבה חיצונית בלי עמוד פנימי (אין פריים כתבה) — route:null הוא לא כרטיס 'בקרוב': הכרטיסים בהומפייג' וב-/press/ מקשרים ל-url בטאב חדש. 2026-12-08 (הערת לב 7.12 \"new article on the home page\")."
+    },
+    {
       "id": "event-sumii-live-studio",
       "type": "event",
       "tag_en": "gallery event",
