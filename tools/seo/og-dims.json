@@ -1618,5 +1618,9 @@
 "jpg": "og/artists-lahat-cohen-portrait.jpg",
 "w": 774,
 "h": 774
-}
+},
+  "images/press/obsessed-mako/hero.webp": {"jpg": "og/press-obsessed-mako.jpg", "w": 1097, "h": 1200},
+  "images/press/obsessed-israel-hayom/hero.webp": {"jpg": "og/press-obsessed-israel-hayom.jpg", "w": 1200, "h": 1066},
+  "images/press/obsessed-maariv/hero.webp": {"jpg": "og/press-obsessed-maariv.jpg", "w": 973, "h": 657},
+  "images/press/obsessed-time-out/hero.webp": {"jpg": "og/press-obsessed-time-out.jpg", "w": 1200, "h": 1196}
 }

@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="../components/site-boot.css">
 <meta name="description" content="כל הכתבות והאירועים של גלריות זילינסקי רוזן בתל אביב: עיתונות, שיחות אמנים, פתיחות תערוכות, מיצגים וסדנאות — הארכיון המלא, מהחדש לישן.">
 <style>
+@media (min-width:769px){.cards .pcard--ih{grid-row:1;grid-column:2}}
 /* ===== LOCAL FONTS ===== */
 @font-face{font-family:"Copperplate";src:url("../פונטים/Copperplate-Light.woff2") format("woff2"),url("../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
 @font-face{font-family:"Copperplate";src:url("../פונטים/Copperplate.woff2") format("woff2"),url("../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
@@ -59,9 +60,9 @@ body{text-transform:uppercase}
    The filter is the exact complement of the one there (`(date_end||date) >= today`), so an event
    moves from /events/ to /press/ on its own the day after it ends.
    The row count is therefore computed in JS (`--pc-rows`) from the cards that survived;
-   the static repeat(20,…) is only the no-JS fallback for all 40 cards.
+   the static repeat(21,…) is only the no-JS fallback for all 41 cards.
    ⚠️ Adding a card: bump that fallback to ceil(cards/2), else a 3rd column appears without JS. */
-.cards{max-width:var(--max);margin:0 auto;padding:48px var(--pad-x);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:var(--pc-rows,repeat(20,auto));grid-auto-flow:column;gap:48px;direction:rtl}
+.cards{max-width:var(--max);margin:0 auto;padding:48px var(--pad-x);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:var(--pc-rows,repeat(21,auto));grid-auto-flow:column;gap:48px;direction:rtl}
 .pcard{display:flex;gap:16px;min-width:0;direction:rtl;color:inherit;text-decoration:none;transition:opacity .2s}
 .pcard:hover{opacity:.75}
 .pcard--soon{cursor:default}
@@ -189,8 +190,17 @@ body{text-transform:uppercase}
      the-space-between (3.9) postdates the frame and was added at the top. -->
 <section class="cards" id="press-list" aria-label="press and events archive">
 
+    <a class="pcard pcard--obsessed-time-out" href="obsessed-time-out/">
+      <div class="img"><img src="../images/press/obsessed-time-out/hero.webp" srcset="../images/press/obsessed-time-out/hero-480w.webp 480w, ../images/press/obsessed-time-out/hero.webp 1200w" sizes="(max-width:768px) 171px, 292px" width="1200" height="1196" alt="" fetchpriority="high" decoding="async"></div>
+      <div class="info">
+        <span class="tag"><span>טיים אאוט</span><span class="tag-sep">|</span><span>תרבות</span></span>
+        <p class="ttl"><span class="lat">OBSESSED</span> // גלריה זילינסקי רוזן</p>
+        <time class="date" datetime="2026-12-09">9.12.2026</time>
+      </div>
+    </a>
+
   <a class="pcard pcard--ih" href="https://www.israelhayom.co.il/lifestyle/fashion/article/22012196" target="_blank" rel="noopener">
-    <div class="img"><img src="../images/press/israel-hayom/home-card.webp" width="1200" height="800" alt="" fetchpriority="high" decoding="async"></div>
+    <div class="img"><img src="../images/press/israel-hayom/home-card.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"></div>
     <div class="info">
       <span class="tag"><span>ישראל היום</span><span class="tag-sep">|</span><span>אופנה</span></span>
       <p class="ttl">אובססיה: שיתוף פעולה פריזאי חדש בכיכר המדינה</p>
@@ -561,7 +571,7 @@ body{text-transform:uppercase}
 <site-footer></site-footer>
 
 <!-- Site chrome: shared header + footer (single source of truth) -->
-<script src="../components/site-chrome.js?v=7" defer></script>
+<script src="../components/site-chrome.js?v=8" defer></script>
 
 <!-- ARCHIVE FILTER — /press/ shows PAST events only; today's and upcoming ones live on /events/.
      Exact complement of the `(date_end || date) >= today` filter in events/index.html, both on

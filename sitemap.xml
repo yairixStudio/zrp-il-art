@@ -2040,4 +2040,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://art.zrp.co.il/press/obsessed-mako/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://art.zrp.co.il/press/obsessed-israel-hayom/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://art.zrp.co.il/press/obsessed-maariv/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://art.zrp.co.il/press/obsessed-time-out/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://art.zrp.co.il/collaborations/designers-pop-up/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 </urlset>

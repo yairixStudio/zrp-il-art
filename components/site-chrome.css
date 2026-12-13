@@ -4,6 +4,35 @@
    Loaded automatically by components/site-chrome.js.
    ============================================================ */
 
+/* Pages can supply their own palette, font stacks and spacing. Defaults in a
+   layer let those unlayered rules win even though this file loads later. */
+@font-face{font-family:"Chrome Copperplate";src:url("../פונטים/Copperplate-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Chrome Copperplate";src:url("../פונטים/Copperplate.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Chrome Copperplate";src:url("../פונטים/CopperplateCC-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Chrome FbEzmel";src:url("../פונטים/FbEzmel-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Chrome FbEzmel";src:url("../פונטים/FbEzmel-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+
+@layer site-chrome-defaults {
+  :root{
+    --ink:#1B1B1B;
+    --white:#FFFFFF;
+    --bg-grey:#EEF0EF;
+    --grey-mid:#808080;
+    --copy-grey:#6B7280;
+    --cop:"Chrome Copperplate", "Times New Roman", serif;
+    --heb:"Chrome FbEzmel", Arial, sans-serif;
+    --max:1440px;
+    --pad-x:96px;
+  }
+  @media (max-width:1100px){:root{--pad-x:48px}}
+  @media (max-width:768px){:root{--pad-x:16px}}
+
+  :where(site-header,site-footer),
+  :where(site-header,site-footer) *{box-sizing:border-box}
+  :where(site-header,site-footer) :where(ul,h2,p){margin:0;padding:0}
+  :where(site-header,site-footer) a{text-decoration:none}
+}
+
 /* Offset anchor navigation so the sticky header doesn't cover the target.
    53/52px = header min-height, 24px = breathing room. */
 :root{--site-header-h:53px}

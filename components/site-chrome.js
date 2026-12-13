@@ -59,7 +59,7 @@
   if (!document.querySelector('link[data-site-chrome-css]')) {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = abs('components/site-chrome.css?v=9');
+    link.href = abs('components/site-chrome.css?v=10');
     link.setAttribute('data-site-chrome-css', '');
     document.head.appendChild(link);
   }

@@ -814,8 +814,20 @@ a.collab-more:hover{opacity:.65}
 .press-title .b{font-weight:700}
 .press-title .l{font-weight:300}
 .press-title a:hover{opacity:.55}
-.press-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:48px;direction:rtl}
+.press-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(9,auto);grid-auto-flow:column;gap:48px;direction:rtl}
 .press-card{display:flex;gap:16px;min-width:0;direction:rtl;color:inherit;text-decoration:none;transition:opacity .2s}
+/* Leading OBSESSED cards run in reading order across the first two desktop rows. */
+@media (min-width:769px){
+  .press-card--obsessed-mako{grid-area:1/1}
+  .press-card--obsessed-israel-hayom{grid-area:1/2}
+  .press-card--obsessed-maariv{grid-area:2/1}
+  .press-card--obsessed-time-out{grid-area:2/2}
+  .press-card--obsessed-israel-hayom .img img{object-position:center 31%}
+}
+@media (max-width:768px){
+  .press-card.press-card--obsessed-mako .img{aspect-ratio:171/121}
+  .press-card--obsessed-israel-hayom .img img{object-position:center 24%}
+}
 .press-card:hover{opacity:.75}
 .press-card .img img{transition:transform .6s}
 .press-card:hover .img img{transform:scale(1.04)}
@@ -1749,7 +1761,7 @@ porta</div></a>
   </ul>
 </section>
 
-<!-- COLLABORATIONS ARCHIVE (5 cards) · Figma desktop 2997:4706 / mobile 2997:4772 · replaces the old sections #designers-popup, #ma-ren, #sumii, #soos, #tribe-teaser (removed 2026-12-07, owner) · designers pop up card has no link (no page; its section is gone) -->
+<!-- COLLABORATIONS ARCHIVE (5 cards) · Figma desktop 3203:70 / mobile 3201:4 -->
 <section class="collabs collabs--archive" id="collaborations-archive" aria-labelledby="collaborations-archive-t">
   <div class="collabs-head">
     <h2 class="collabs-title" id="collaborations-archive-t"><span class="l">collaborations</span> <span class="b">archive</span></h2>
@@ -1759,8 +1771,8 @@ porta</div></a>
     <li><a class="cc" href="sponsors/sumii/"><span class="cc-photo"><img src="images/homepage/collaborations/sumii.webp" width="624" height="780" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">x sumii</span><span class="cc-sub">pop up art residency</span></span></a></li>
     <li><a class="cc" href="sponsors/ma-ren/"><span class="cc-photo"><img src="images/homepage/collaborations/ma-ren.webp" width="894" height="1117" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">x ma ren</span><span class="cc-sub">window take over</span></span></a></li>
     <li><a class="cc" href="sponsors/soos/"><span class="cc-photo"><img src="images/homepage/collaborations/soos.webp" width="623" height="779" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">x soos</span><span class="cc-sub">the peeler</span></span></a></li>
-    <li><div class="cc"><span class="cc-photo"><img src="images/homepage/collaborations/designers-popup.webp" srcset="images/homepage/collaborations/designers-popup-480w.webp 480w, images/homepage/collaborations/designers-popup-768w.webp 768w, images/homepage/collaborations/designers-popup.webp 960w" sizes="(max-width:768px) 72vw, (max-width:1100px) 256px, 20vw" width="960" height="1200" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">designers pop up</span><span class="cc-sub">hosting 5 designers</span></span></div></li>
-    <li><a class="cc" href="exhibitions/loneliness/"><span class="cc-photo"><img src="images/homepage/collaborations/tribe.webp" width="306" height="383" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">x the tribe</span><span class="cc-sub">loneliness</span></span></a></li>
+    <li><a class="cc" href="collaborations/designers-pop-up/"><span class="cc-photo"><img src="images/homepage/collaborations/designers-popup.webp" srcset="images/homepage/collaborations/designers-popup-480w.webp 480w, images/homepage/collaborations/designers-popup-768w.webp 768w, images/homepage/collaborations/designers-popup.webp 960w" sizes="(max-width:768px) 72vw, (max-width:1100px) 256px, 20vw" width="960" height="1200" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">designers pop up</span><span class="cc-sub">hosting 5 designers</span></span></a></li>
+    <li><a class="cc" href="exhibitions/loneliness/"><span class="cc-photo"><img src="images/homepage/collaborations/tribe.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></span><span class="cc-text"><span class="cc-name">x the tribe</span><span class="cc-sub">loneliness</span></span></a></li>
   </ul>
 </section>
 
@@ -1939,10 +1951,40 @@ porta</div></a>
     <a class="b" href="press/">press</a>
     <a class="l" href="press/">&amp; events</a>
   </div>
-  <!-- 14 cards — chronological newest→oldest (Figma 1322:258; israel hayom card 3067:1571 / 3067:1595 on top, 2026-12-08):
-       all press + the two exhibition openings, plus the gala night evening (Figma 1323:570, added on user request 2026-08-12).
-       Desktop: cards 1-7 down the RIGHT column, 8-14 down the LEFT. Full archive → /press/. -->
+  <!-- 18 cards in mobile reading order. The four new press cards share the first two desktop rows. -->
   <div class="press-rows">
+    <a class="press-card press-card--obsessed-mako" href="press/obsessed-mako/">
+      <div class="img"><img src="images/press/obsessed-mako/hero.webp" srcset="images/press/obsessed-mako/hero-480w.webp 480w, images/press/obsessed-mako/hero.webp 1199w" sizes="(max-width:768px) 171px, 292px" width="1199" height="1312" alt="" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <span class="tag"><span class="tag-lat">mako</span><span class="tag-sep">|</span><span>אומנות</span></span>
+        <p class="ttl"><span class="lat">obsessed</span>: תערוכת האומנות שנוצרה מהאובססיות הפרטיות של האומנים</p>
+        <time class="date" datetime="2026-12-09">9.12.2026</time>
+      </div>
+    </a>
+    <a class="press-card press-card--obsessed-israel-hayom" href="press/obsessed-israel-hayom/">
+      <div class="img"><img src="images/press/obsessed-israel-hayom/hero.webp" srcset="images/press/obsessed-israel-hayom/hero-480w.webp 480w, images/press/obsessed-israel-hayom/hero.webp 1200w" sizes="(max-width:768px) 171px, 292px" width="1200" height="1066" alt="" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <span class="tag"><span>ישראל היום</span><span class="tag-sep">|</span><span>אמנות</span></span>
+        <p class="ttl">אובססיה פרטית, בושם אישי: 28 אמנים בתערוכה קבוצתית חדשה בתל אביב</p>
+        <time class="date" datetime="2026-12-09">9.12.2026</time>
+      </div>
+    </a>
+    <a class="press-card press-card--obsessed-maariv" href="press/obsessed-maariv/">
+      <div class="img"><img src="images/press/obsessed-maariv/hero.webp" srcset="images/press/obsessed-maariv/hero-480w.webp 480w, images/press/obsessed-maariv/hero.webp 973w" sizes="(max-width:768px) 171px, 292px" width="973" height="657" alt="" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <span class="tag"><span>מעריב</span><span class="tag-sep">|</span><span>אמנות</span></span>
+        <p class="ttl">בין תשוקה לקיבעון: תערוכה חדשה בתל אביב חוקרת את עולם האובססיות</p>
+        <time class="date" datetime="2026-12-09">9.12.2026</time>
+      </div>
+    </a>
+    <a class="press-card press-card--obsessed-time-out" href="press/obsessed-time-out/">
+      <div class="img"><img src="images/press/obsessed-time-out/hero.webp" srcset="images/press/obsessed-time-out/hero-480w.webp 480w, images/press/obsessed-time-out/hero.webp 1200w" sizes="(max-width:768px) 171px, 292px" width="1200" height="1196" alt="" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <span class="tag"><span>טיים אאוט</span><span class="tag-sep">|</span><span>תרבות</span></span>
+        <p class="ttl"><span class="lat">OBSESSED</span> // גלריה זילינסקי רוזן</p>
+        <time class="date" datetime="2026-12-09">9.12.2026</time>
+      </div>
+    </a>
     <a class="press-card press-card--ih" href="https://www.israelhayom.co.il/lifestyle/fashion/article/22012196" target="_blank" rel="noopener">
       <div class="img"><img src="images/press/israel-hayom/home-card.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"></div>
       <div class="info">
@@ -2067,7 +2109,7 @@ porta</div></a>
 <script src="components/artwork-lightbox.js?v=6" defer></script>
 
 <!-- Site chrome: shared header + footer (single source of truth) -->
-<script src="components/site-chrome.js?v=7" defer></script>
+<script src="components/site-chrome.js?v=8" defer></script>
 
 <!-- Triptych gallery component (.tri — #mobile-cta open calls + #x-our-artists) -->
 <script src="components/triptych-gallery.js" defer></script>

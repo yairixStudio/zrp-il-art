@@ -1,0 +1,161 @@
+/* ===== LOCAL FONTS ===== */
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate-Light.woff2") format("woff2"),url("../../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate.woff2") format("woff2"),url("../../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/CopperplateCC-Bold.woff2") format("woff2"),url("../../פונטים/CopperplateCC-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Light.woff2") format("woff2"),url("../../פונטים/FbEzmel-Light.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Regular.woff2") format("woff2"),url("../../פונטים/FbEzmel-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+
+:root{
+  --white:#FFFFFF;--bg-grey:#EEF0EF;--ink:#1B1B1B;--copy-grey:#6B7280;
+  --caption:#989898;--icon-grey:#707070;--placeholder:#FAFAFA;
+  --max:1440px;--col:600px;
+  --cop:"Copperplate","Noto Sans Arabic","Times New Roman",serif;
+  --heb:"FbEzmel","Noto Sans Arabic","Arial Hebrew","David Libre",serif;
+  --pad-x:96px;--col-pad:max(16px, calc((100vw - var(--col))/2));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--cop);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+
+/* GLOBAL CASING — English uppercase, Hebrew/.heb/RTL exempt */
+body{text-transform:uppercase}
+.heb,.heb *,[dir="rtl"],[dir="rtl"] *{text-transform:none;font-family:var(--heb)}
+
+/* nav/footer styles in ../../components/site-chrome.css */
+
+/* ===== ARTICLE LAYOUT ===== */
+.article{background:var(--white);display:flex;flex-direction:column;padding-bottom:8px}
+
+/* meta header (tag | source) */
+.article-head{padding:32px var(--col-pad) 0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.meta-line{display:flex;align-items:center;justify-content:center;gap:4px}
+.meta-line .tag,.meta-line .src{font-family:var(--heb);font-weight:300;font-size:18px;color:var(--ink);direction:rtl}
+.meta-line .tag{display:flex;justify-content:flex-end}
+.meta-line .src{font-family:var(--cop);font-weight:300;text-align:right;padding-right:0}
+.meta-line .sep{font-family:var(--heb);font-weight:300;font-size:16px;color:var(--ink);width:auto;direction:rtl}
+
+.article-title{font-family:var(--heb);font-weight:400;font-size:48px;line-height:1.18;color:var(--ink);text-align:center;direction:rtl;padding:0 16px;width:100%}
+.article-title .lat{font-family:var(--cop);font-weight:300}
+.article-subtitle{font-family:var(--heb);font-weight:400;font-size:18px;line-height:1.15;color:var(--ink);text-align:center;direction:rtl;padding:0 16px;width:100%}
+
+.article-meta-bar{padding:0 10px 24px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.byline{display:flex;align-items:center;gap:8px;font-family:var(--heb);font-weight:300;font-size:16px;color:var(--ink);direction:rtl}
+.byline .dot{width:3px;height:3px;border-radius:50%;background:var(--icon-grey);flex-shrink:0}
+.byline .item{text-align:center}
+.actions{display:flex;align-items:center;justify-content:space-between;width:96px;padding:8px 16px;border:1px solid var(--icon-grey);border-radius:100px}
+.actions svg{width:16px;height:16px;color:var(--ink)}
+.actions .vsep{width:1px;height:16px;background:var(--icon-grey)}
+
+/* hero / image blocks */
+.article-figure{padding:16px var(--col-pad);display:flex;justify-content:center}
+.article-figure .frame{width:100%;max-width:var(--col);display:flex;flex-direction:column;gap:10px}
+.article-figure .img{width:100%;aspect-ratio:600/909.62;background:var(--placeholder);overflow:hidden}
+.article-figure .img.cover img{width:100%;height:100%;object-fit:cover}
+.article-figure .cap{font-family:var(--heb);font-weight:300;font-size:16px;line-height:1.25;color:var(--caption);text-align:right;direction:rtl;width:331px;align-self:flex-end}
+
+/* body section (notes / location detail) */
+.body-block{padding:16px var(--col-pad);display:flex;flex-direction:column;align-items:center}
+.body-block .col{width:100%;max-width:var(--col);display:flex;flex-direction:column;gap:24px;padding:16px 0;min-width:0}
+.body-block .col>*{min-width:0;max-width:100%}
+.body-section-h{font-family:var(--heb);font-weight:400;font-size:18px;line-height:1.4;color:var(--ink);direction:rtl;text-align:right;unicode-bidi:plaintext;overflow-wrap:break-word}
+.body-section-h .lat{font-family:var(--cop);font-weight:400}
+.body-text{font-family:var(--heb);font-weight:300;font-size:18px;line-height:normal;color:var(--ink);direction:rtl;text-align:right}
+.body-text .lat{font-family:var(--cop);font-weight:300}
+
+/* divider */
+.divider-row{padding:10px var(--col-pad) 10px;display:flex;justify-content:flex-end}
+.divider-row .line{width:72px;height:1px;background:#EFEFEF}
+
+/* read more */
+.readmore-row{padding:16px var(--col-pad);display:flex;justify-content:flex-end}
+.readmore{display:inline-flex;align-items:center;gap:6px;font-family:var(--heb);font-weight:300;font-size:16px;color:var(--caption);direction:rtl;flex-direction:row-reverse}
+.readmore svg{width:16px;height:16px}
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width:768px){
+  :root{--pad-x:16px;--col-pad:0px}
+
+  /* article */
+  .article-head{padding:32px 0 0}
+  .meta-line .tag,.meta-line .src{font-size:16px}
+  .article-title{font-size:clamp(26px, 8.8vw, 36px);line-height:1.12;padding:0 10px}
+  .article-subtitle{font-size:clamp(12px, 4.2vw, 16px);line-height:1.12;padding:0 10px}
+  .byline{font-size:14px}
+
+  .article-figure{padding:16px}
+  .article-figure .img{aspect-ratio:358/542.74}
+  .article-figure .cap{width:100%;max-width:331px;font-size:14px}
+
+  .body-block{padding:16px}
+  .body-section-h{font-size:18px}
+  .body-text{font-size:16px;line-height:normal}
+
+  .divider-row{padding:10px 16px 10px}
+  .readmore-row{padding:16px}
+}
+
+/* artist-link injected: every artist mention in copy/captions/figures links to its page */
+a.artist-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s,opacity .2s}
+a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
+a.location-link{color:#D60000;text-decoration-color:rgba(214,0,0,.35)}
+
+/* The OBSESSED press frames use a centered 600px article column. */
+.article-head > .article-title, .article-head > .article-subtitle{max-width:600px}
+.article-title{line-height:1.0834}
+.article-meta-bar{gap:16px;padding-bottom:24px}
+.article-title .lat{font-size:.83em}
+.article .lat{direction:ltr;unicode-bidi:isolate}
+.meta-line .src:lang(he){font-family:var(--heb);font-size:16px}
+.meta-line .src:lang(en){font-size:13px}
+.article-figure .frame{gap:8px}
+.article-figure .img.cover{aspect-ratio:600/var(--figure-height)}
+.article-figure .img picture{display:contents}
+.article-figure .cap{width:100%;max-width:none}
+.body-block .col{gap:20px}
+.body-section-h,.body-text{line-height:1.15}
+.body-text:has(.lat) .lat{font-size:.83em}
+.divider-row,.readmore-row{width:100%;max-width:632px;align-self:center;padding-inline:16px}
+@media(min-width:769px){
+  .article-title{letter-spacing:.02em}
+  .article-subtitle{letter-spacing:-.01em}
+}
+@media(max-width:768px){
+  .article-head{padding-inline:16px}
+  .article-title,.article-subtitle{padding-inline:0}
+  .article-title{line-height:1.0834;font-size:clamp(27px,9.24vw,36px)}
+  .article-subtitle{line-height:1.065}
+  .article-meta-bar{gap:16px;padding-bottom:16px}
+  .article-figure .img.cover{aspect-ratio:358/var(--figure-mobile-height)}
+  .article-figure .cap{font-size:16px}
+  .body-block .col{gap:16px;padding:0}
+}
+
+/* Time Out places the section title and copy on consecutive lines of one text block. */
+.article--timeout .article-title .lat{font-size:.83em;font-weight:700}
+.article--timeout .article-subtitle{line-height:19px}
+.article--timeout .article-meta-bar{padding-bottom:26px}
+.article--timeout .byline{display:grid;grid-template-columns:120px 1px 120px;line-height:17px}
+.article--timeout .byline .item:first-child{text-align:left}
+.article--timeout .byline time{text-align:right}
+.article--timeout .byline .dot{width:1px;height:1px}
+.article--timeout .body-block .col{gap:0}
+.article--timeout .body-section-h,.article--timeout .body-text{line-height:19px}
+.article--timeout .body-section-h .lat{font-size:.75em;line-height:0}
+.article--timeout .body-section-h a,.article--timeout .location-link{color:inherit;text-decoration:none}
+.article--timeout .body-section-h a:hover,.article--timeout .location-link:hover{text-decoration:underline}
+.article--timeout .article-figure .frame{gap:10px}
+.article--timeout .article-figure .cap{line-height:17px}
+.article--timeout .divider-row{padding-block:28px}
+@media(max-width:768px){
+  .article--timeout .article-head{padding-top:31px}
+  .article--timeout .article-subtitle{line-height:17px}
+  .article--timeout .byline{line-height:15px}
+  .article--timeout .body-section-h,.article--timeout .body-text{font-size:16px;line-height:17px}
+  .article--timeout .body-section-h{padding-inline-start:4px}
+  .article--timeout .divider-row{padding-block:20px}
+}
