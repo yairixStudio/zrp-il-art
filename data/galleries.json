@@ -13,16 +13,17 @@
       "city": "tel aviv",
       "status": "open",
       "route": "galleries/medina/",
+      "phone": "054-751-9202",
       "hours": [
         {
           "days_he": "א'-ה'",
           "days_en": "Sun-Thu",
-          "time": "18:00-11:00"
+          "time": "17:55-11:00"
         },
         {
           "days_he": "ו'",
           "days_en": "Fri",
-          "time": "14:00-11:00"
+          "time": "13:55-10:00"
         },
         {
           "days_he": "שבת סגור",
