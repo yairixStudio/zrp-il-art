@@ -3,6 +3,27 @@
   "_note": "Press articles + gallery events. Article bodies live inline in press/<slug>/index.html (long-form Hebrew copy is too verbose to round-trip JSON). This file holds metadata + cover only.",
   "items": [
     {
+      "id": "obsessed-walla",
+      "type": "press",
+      "source_he": "וואלה",
+      "source_en": "Walla",
+      "tag_he": "אמנות",
+      "title_he": "מהאובססיה ליצירה: התערוכה החדשה בכיכר המדינה",
+      "title_en": null,
+      "subtitle_he": "28 אמנים ואמניות התבקשו לקחת את האובססיות הפרטיות שלהם ולהפוך אותן ליצירות אמנות. התוצאה, שמוצגת בגלריה של ארז זילינסקי רוזן בתל אביב, משלבת בין אמנות לבישום ומציעה הצצה לעולמם הפנימי",
+      "url": "https://www.walla.co.il/entertainment/ontheagenda/383965280",
+      "date": "2026-12-09",
+      "author_he": "וואלה תרבות",
+      "cover_image": "images/press/israelhayom-obsession/lera.webp",
+      "exhibition_id": "obsessed",
+      "homepage_visible": true,
+      "route": "press/obsessed-walla/",
+      "figma_article_desktop": "XhGH289YTRcW811wrufRJz::3225:121",
+      "figma_article_mobile": "XhGH289YTRcW811wrufRJz::3225:49",
+      "figma_home_card_desktop": "XhGH289YTRcW811wrufRJz::2432:5452",
+      "figma_home_card_mobile": "XhGH289YTRcW811wrufRJz::2432:7035"
+    },
+    {
       "id": "obsessed-mako",
       "type": "press",
       "source_he": "mako",
