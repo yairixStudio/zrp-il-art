@@ -20,7 +20,7 @@ Generated targets:
   galleries/*/, curators/korin-avraham/ #fallback-galleries ← data/galleries.json
   events/index.html           #events-list-data   ← data/events.json (one card per event, past ones
                                                      included — the page filters by date at runtime)
-  x-our-artists/index.html    GENERATED:xoa-grid  ← data/homepage.json x_our_artists.items (static
+  x-our-artists/index.html    GENERATED:xoa-grid group=…  ← data/homepage.json x_our_artists.items by group (static
                                                      HTML cards, same order/images as the homepage carousel)
 
 Usage (repo root or anywhere):
@@ -274,8 +274,9 @@ def sync_events_list():
     return problems
 
 
-# ------------------------------------------------ /x-our-artists/ bottles grid
-XOA_RE = re.compile(r'(<!-- GENERATED:xoa-grid[^>]*-->).*?[ \t]*(<!-- /GENERATED:xoa-grid -->)', re.S)
+# ------------------------------------------------ /x-our-artists/ bottles grids (one per exhibition)
+# Markers: <!-- GENERATED:xoa-grid group=<obsessed|kolpan> ... --> … <!-- /GENERATED:xoa-grid -->
+XOA_RE = re.compile(r'(<!-- GENERATED:xoa-grid group=([a-z-]+)[^>]*-->).*?[ \t]*(<!-- /GENERATED:xoa-grid -->)', re.S)
 
 
 def esc_html(s):
@@ -284,31 +285,47 @@ def esc_html(s):
 
 
 def sync_xoa_page():
-    """Static cards for /x-our-artists/ from homepage.json :: x_our_artists.items[] — the page grid
-    and the homepage #x-our-artists carousel share one order and one set of images."""
+    """Static cards for /x-our-artists/ from homepage.json :: x_our_artists.items[] (2026-12-17: split by
+    exhibition, Figma 3233:223). Each grid takes the items of its `group` in items[] order, with the
+    `pending_korin` items moved to the end of the group (= the Figma order). The homepage #x-our-artists
+    carousel keeps items[] order and ignores both fields."""
     fp = "x-our-artists/index.html"
     full = os.path.join(ROOT, fp)
     if not os.path.exists(full):
         return []
-    problems, cards = [], []
+    problems, cards = [], {}
     for it in load("homepage.json")["x_our_artists"]["items"]:
+        g = it.get("group")
+        if not g:
+            problems.append("data/homepage.json x_our_artists: %s — missing group" % it.get("slug"))
+            continue
         try:
             w, h = webp_size(os.path.join(ROOT, it["image"]))
         except (OSError, ValueError, KeyError) as err:
             problems.append("data/homepage.json x_our_artists: %s — %s" % (it.get("slug"), err))
             continue
         name = esc_html(it["name_en"])
-        cards.append(
+        cards.setdefault(g, []).append((bool(it.get("pending_korin")),
             '    <a class="bottle" href="../artists/%s/">'
             '<span class="img"><img src="../%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></span>'
             '<span class="nm">%s</span></a>'
-            % (it["slug"], it["image"], name, w, h, name))
+            % (it["slug"], it["image"], name, w, h, name)))
     if problems:
         return problems
     t = open(full, encoding="utf-8").read()
-    t2, n = XOA_RE.subn(lambda m: m.group(1) + "\n" + "\n".join(cards) + "\n    " + m.group(2), t, count=1)
-    if not n:
-        return ["GENERATED:xoa-grid markers not found in " + fp]
+    seen = []
+
+    def fill(m):
+        g = m.group(2)
+        seen.append(g)
+        rows = [c for p, c in cards.get(g, []) if not p] + [c for p, c in cards.get(g, []) if p]
+        return m.group(1) + "\n" + "\n".join(rows) + "\n    " + m.group(3)
+    t2 = XOA_RE.sub(fill, t)
+    missing = sorted(set(cards) - set(seen))
+    if not seen:
+        return ["GENERATED:xoa-grid group=… markers not found in " + fp]
+    if missing:
+        return ["%s: no GENERATED:xoa-grid marker for group(s) %s" % (fp, ", ".join(missing))]
     emit(fp, t2)
     return []
 

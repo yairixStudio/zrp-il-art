@@ -218,278 +218,387 @@
  },
  "x_our_artists": {
   "_note": "Focus carousel (.tri) on both breakpoints. items[] = Figma \"x our artists — NEW ORDER 10.11.2026\" (landing 2395:677, Korin; replaces 1873:1146), 33 items in Figma row-major order; carousel opens on items[1] (nir giorgio levin, data-tri-start=\"1\"). Images = node-rendered PNGs (crop/FIT/#FAFAFA-bg baked in -> object-fit:cover). work-N file names are the OLD positions (no longer 1:1 with the index since 2026-11-11). Dropped as duplicate photos: work-17/30/32/34/36/37/38 (files kept, golden rule 8). work-10/23/31 = -v2 renders; work-39 shira turbowicz; work-40 adam leisner (node 2312:165). 2026-11-19: +4 OBSESSED. bottles at the top (order frame landing 2432:5758, 37 cards): work-41 max wert x ksenia wert (2441:7224, one card for the shared work, links to max-wert), work-42 lera yestrel (2441:7220), work-43 refael salem (2432:5759), work-44 elad amsalem (2441:7216) — on /x-our-artists/ and in the homepage carousel (desktop frame 2432:4929: opens on lera yestrel, max x ksenia left, refael salem right; data-tri-start stays 1). 37 items. 2026-11-24: 48 items (Figma 2432:5750 / grid 2432:5758, Lev comment #380 'new bottles'): 11 new = work-45..55 at positions 4-8 and 10-15; elad amsalem moved #4 -> #9. 2026-11-26: 52 items (Figma 2432:5758): +work-56 lera yestrel (2nd bottle, #3), work-57 anaelle levi zemach (#10), work-58 anat wegier (2nd, #12), work-59 gila babich (#13); yuval fella ↔ tal holy kadosh (#14/#15). 2026-12-07: 54 items — full order re-synced to Figma 'mobile order — new' 2843:42046 (aino·neta·noemi·natasha·lera#2·polina·refael·edan·anaelle·max×ksenia·elad·anat·gila·yuval·talya·holy kadosh·lera#1·mai·liri·michal lubell-koren·zohar ron·edith codegoni·nir giorgio …); +work-60 talya magi selinger (2931:4398), work-61 edith codegoni (2843:42127), work-46-v2 neta cohen (new image, 2843:42063). Carousel opens on trio 2432:4914 aino · noemi (centre) · neta: items 2 and 3 are swapped vs. the Figma grid row (aino, neta, noemi) by owner decision; data-tri-start=1.",
+  "_note_groups": "2026-12-17 (Lev 16.12 'layout update (two posters)', Figma 3233:223 / 3233:522; owner approved): /x-our-artists/ is split by exhibition. group = obsessed (21, work-41..61) | kolpan (33). pending_korin = the 8 kolpan bottles Figma labels 'pending Korin' — still shown, at the end of the kolpan grid (owner default). The homepage carousel ignores both fields and keeps items[] order.",
   "title_b": "Zielinski Rozen",
   "title_l": "x our artists",
   "items": [
    {
     "name_en": "aino katzir",
     "image": "images/homepage/x-our-artists/work-53.webp",
-    "slug": "aino-katzir"
+    "slug": "aino-katzir",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "noemi safir",
     "image": "images/homepage/x-our-artists/work-49.webp",
-    "slug": "noemi-safir"
+    "slug": "noemi-safir",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "neta cohen",
     "image": "images/homepage/x-our-artists/work-46-v2.webp",
-    "slug": "neta-cohen"
+    "slug": "neta-cohen",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "natasha zeriker",
     "image": "images/homepage/x-our-artists/work-47.webp",
-    "slug": "natasha-zeriker"
+    "slug": "natasha-zeriker",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "lera yestrel",
     "image": "images/homepage/x-our-artists/work-56.webp",
-    "slug": "lera-yestrel"
+    "slug": "lera-yestrel",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "polina beskrovnaya",
     "image": "images/homepage/x-our-artists/work-45.webp",
-    "slug": "polina-beskrovnaya"
+    "slug": "polina-beskrovnaya",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "refael salem",
     "image": "images/homepage/x-our-artists/work-43.webp",
-    "slug": "refael-salem"
+    "slug": "refael-salem",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "edan weiss",
     "image": "images/homepage/x-our-artists/work-48.webp",
-    "slug": "edan-weiss"
+    "slug": "edan-weiss",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "anaelle levi zemach",
     "image": "images/homepage/x-our-artists/work-57.webp",
-    "slug": "anaelle-levi-zemach"
+    "slug": "anaelle-levi-zemach",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "max wert x ksenia wert",
     "image": "images/homepage/x-our-artists/work-41.webp",
-    "slug": "max-wert"
+    "slug": "max-wert",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "elad amsalem",
     "image": "images/homepage/x-our-artists/work-44.webp",
-    "slug": "elad-amsalem"
+    "slug": "elad-amsalem",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "anat wegier",
     "image": "images/homepage/x-our-artists/work-58.webp",
-    "slug": "anat-wegier"
+    "slug": "anat-wegier",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "gila babich",
     "image": "images/homepage/x-our-artists/work-59.webp",
-    "slug": "gila-babich"
+    "slug": "gila-babich",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "yuval fella",
     "image": "images/homepage/x-our-artists/work-51.webp",
-    "slug": "yuval-fella"
+    "slug": "yuval-fella",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "talya magi selinger",
     "image": "images/homepage/x-our-artists/work-60.webp",
-    "slug": "talya-magi-selinger"
+    "slug": "talya-magi-selinger",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "tal holy kadosh",
     "image": "images/homepage/x-our-artists/work-50.webp",
-    "slug": "holy-kadosh"
+    "slug": "holy-kadosh",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "lera yestrel",
     "image": "images/homepage/x-our-artists/work-42.webp",
-    "slug": "lera-yestrel"
+    "slug": "lera-yestrel",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "mai gurewitz",
     "image": "images/homepage/x-our-artists/work-52.webp",
-    "slug": "mai-gurewitz"
+    "slug": "mai-gurewitz",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "liri keren",
     "image": "images/homepage/x-our-artists/work-54.webp",
-    "slug": "liri-keren"
+    "slug": "liri-keren",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "michal lubell-koren",
     "image": "images/homepage/x-our-artists/work-55.webp",
-    "slug": "michal-lubell-koren"
+    "slug": "michal-lubell-koren",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "zohar ron",
     "image": "images/homepage/x-our-artists/work-13.webp",
-    "slug": "zohar-ron"
+    "slug": "zohar-ron",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "edith codegoni",
     "image": "images/homepage/x-our-artists/work-61.webp",
-    "slug": "edith-codegoni"
+    "slug": "edith-codegoni",
+    "group": "obsessed",
+    "pending_korin": false
    },
    {
     "name_en": "nir giorgio levin",
     "image": "images/homepage/x-our-artists/work-14.webp",
-    "slug": "nir-giorgio-levin"
+    "slug": "nir-giorgio-levin",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "gilad kenan",
     "image": "images/homepage/x-our-artists/work-15.webp",
-    "slug": "gilad-kenan"
+    "slug": "gilad-kenan",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "maria artamonova",
     "image": "images/homepage/x-our-artists/work-10-v2.webp",
-    "slug": "maria-artamonova"
+    "slug": "maria-artamonova",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "hadas tuval",
     "image": "images/homepage/x-our-artists/work-9.webp",
-    "slug": "hadas-tuval"
+    "slug": "hadas-tuval",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "michael konovalenko",
     "image": "images/homepage/x-our-artists/work-8.webp",
-    "slug": "michael-konovalenko"
+    "slug": "michael-konovalenko",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "talia zoref",
     "image": "images/homepage/x-our-artists/work-7.webp",
-    "slug": "talia-zoref"
+    "slug": "talia-zoref",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "jessica tabarovsky",
     "image": "images/homepage/x-our-artists/work-6.webp",
-    "slug": "jessica-tabarovsky"
+    "slug": "jessica-tabarovsky",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "amnon lipkin",
     "image": "images/homepage/x-our-artists/work-5.webp",
-    "slug": "amnon-lipkin"
+    "slug": "amnon-lipkin",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "livay levi",
     "image": "images/homepage/x-our-artists/work-4.webp",
-    "slug": "livay-levi"
+    "slug": "livay-levi",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "elsa ers brosh",
     "image": "images/homepage/x-our-artists/work-3.webp",
-    "slug": "elsa-ars-brush"
+    "slug": "elsa-ars-brush",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "alice de bellis",
     "image": "images/homepage/x-our-artists/work-2.webp",
-    "slug": "alice-debellis"
+    "slug": "alice-debellis",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "lahav barak",
     "image": "images/homepage/x-our-artists/work-1.webp",
-    "slug": "lahav-barak"
+    "slug": "lahav-barak",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "adam leisner",
     "image": "images/homepage/x-our-artists/work-40.webp",
-    "slug": "adam-leisner"
+    "slug": "adam-leisner",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "shira turbowicz",
     "image": "images/homepage/x-our-artists/work-39.webp",
-    "slug": "shira-turbowicz"
+    "slug": "shira-turbowicz",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "yarden amir",
     "image": "images/homepage/x-our-artists/work-35.webp",
-    "slug": "yarden-amir"
+    "slug": "yarden-amir",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "gal pollak",
     "image": "images/homepage/x-our-artists/work-31-v2.webp",
-    "slug": "gal-polk"
+    "slug": "gal-polk",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "baruch torgeman",
     "image": "images/homepage/x-our-artists/work-29.webp",
-    "slug": "baruch-torgeman"
+    "slug": "baruch-torgeman",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "maya nachum levy",
     "image": "images/homepage/x-our-artists/work-20.webp",
-    "slug": "maya-nachum-levy"
+    "slug": "maya-nachum-levy",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "maya nachum levy",
     "image": "images/homepage/x-our-artists/work-27.webp",
-    "slug": "maya-nachum-levy"
+    "slug": "maya-nachum-levy",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "maya nachum levy",
     "image": "images/homepage/x-our-artists/work-25.webp",
-    "slug": "maya-nachum-levy"
+    "slug": "maya-nachum-levy",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "bar cohen",
     "image": "images/homepage/x-our-artists/work-12.webp",
-    "slug": "bar-cohen"
+    "slug": "bar-cohen",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "nir giorgio levin",
     "image": "images/homepage/x-our-artists/work-11.webp",
-    "slug": "nir-giorgio-levin"
+    "slug": "nir-giorgio-levin",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "natasha zeriker",
     "image": "images/homepage/x-our-artists/work-19.webp",
-    "slug": "natasha-zeriker"
+    "slug": "natasha-zeriker",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "noemi safir",
     "image": "images/homepage/x-our-artists/work-18.webp",
-    "slug": "noemi-safir"
+    "slug": "noemi-safir",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "anat wegier",
     "image": "images/homepage/x-our-artists/work-21.webp",
-    "slug": "anat-wegier"
+    "slug": "anat-wegier",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "alon manjoch",
     "image": "images/homepage/x-our-artists/work-24.webp",
-    "slug": "alon"
+    "slug": "alon",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "zohar ron",
     "image": "images/homepage/x-our-artists/work-26.webp",
-    "slug": "zohar-ron"
+    "slug": "zohar-ron",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "gilad kenan",
     "image": "images/homepage/x-our-artists/work-28.webp",
-    "slug": "gilad-kenan"
+    "slug": "gilad-kenan",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "baruch torgeman",
     "image": "images/homepage/x-our-artists/work-16.webp",
-    "slug": "baruch-torgeman"
+    "slug": "baruch-torgeman",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "tanya shin",
     "image": "images/homepage/x-our-artists/work-22.webp",
-    "slug": "tanya-shin"
+    "slug": "tanya-shin",
+    "group": "kolpan",
+    "pending_korin": false
    },
    {
     "name_en": "yarden amir",
     "image": "images/homepage/x-our-artists/work-23-v2.webp",
-    "slug": "yarden-amir"
+    "slug": "yarden-amir",
+    "group": "kolpan",
+    "pending_korin": true
    },
    {
     "name_en": "noemi safir",
     "image": "images/homepage/x-our-artists/work-33.webp",
-    "slug": "noemi-safir"
+    "slug": "noemi-safir",
+    "group": "kolpan",
+    "pending_korin": true
    }
   ],
   "figma_node_desktop": "412:334",
@@ -682,10 +791,11 @@
   "figma_gallery_strip_mobile": "363:649"
  },
  "press_section": {
-  "_note": "רה-דיזיין 2026-08 (Figma 1322:258): כל כתבות העיתונות + שני אירועי הפתיחה (בקשת קורין); שאר האירועים בעמוד /press/. חריג: ערב הגאלה (event-gala-night, Figma 1323:570) נוסף בבקשת המשתמש 2026-08-12, ואיתו שיחת האמנים של הדס טובל (event-hadas-tuval-talk, Figma 1468:1324) ושיחת האמנים של ליוואי לוי (event-livay-levi-talk, Figma 1496:413); ב-2026-08-18 נוספה כתבת פורטפוליו portfolio-the-shared-list (כתבה רגילה — לפי הכלל) → 13 כרטיסים; ב-2026-12-08 נוספה בראש כתבת ישראל היום israelhayom-obsession (קישור חיצוני, Figma 3067:1571) → 14 כרטיסים; בסבב 2026-12-13 נוספו 4 כתבות OBSESSED. מ-9.12 → 18 כרטיסים. הסדר כרונולוגי חדש→ישן = סדר ה-DOM (מובייל עמודה אחת; דסקטופ שתי ריצות-עמודה). כפתור more press & events → /press/.",
+  "_note": "רה-דיזיין 2026-08 (Figma 1322:258): כל כתבות העיתונות + שני אירועי הפתיחה (בקשת קורין); שאר האירועים בעמוד /press/. חריג: ערב הגאלה (event-gala-night, Figma 1323:570) נוסף בבקשת המשתמש 2026-08-12, ואיתו שיחת האמנים של הדס טובל (event-hadas-tuval-talk, Figma 1468:1324) ושיחת האמנים של ליוואי לוי (event-livay-levi-talk, Figma 1496:413); ב-2026-08-18 נוספה כתבת פורטפוליו portfolio-the-shared-list (כתבה רגילה — לפי הכלל) → 13 כרטיסים; ב-2026-12-08 נוספה בראש כתבת ישראל היום israelhayom-obsession (קישור חיצוני, Figma 3067:1571) → 14 כרטיסים; בסבב 2026-12-13 נוספו 4 כתבות OBSESSED. מ-9.12 → 18 כרטיסים; 2026-12-17 נוספה בראש כתבת וואלה obsessed-walla (Figma 2432:5452 / 2432:7035) → 19 כרטיסים. הסדר כרונולוגי חדש→ישן = סדר ה-DOM (מובייל עמודה אחת; דסקטופ שתי ריצות-עמודה). כפתור more press & events → /press/.",
   "title_b": "press",
   "title_l": "& events",
   "item_ids": [
+   "obsessed-walla",
    "obsessed-mako",
    "obsessed-israel-hayom",
    "obsessed-maariv",
