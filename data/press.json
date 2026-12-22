@@ -108,6 +108,27 @@
       "figma_home_card_mobile": "XhGH289YTRcW811wrufRJz::3120:25"
     },
     {
+      "id": "obsessed-lametayel",
+      "type": "press",
+      "source_he": "למטייל",
+      "source_en": "Lametayel",
+      "tag_he": "תרבות",
+      "title_he": "קוקטייל עם טאץ׳ אמנותי",
+      "title_en": null,
+      "subtitle_he": "מותג הקוקטיילים amor משתף פעולה עם גלריית זילינסקי רוזן ומשיק מהדורה מוגבלת של קוסמו ליצ׳י, עם בקבוקים בעיצוב שתי אמניות שיוצגו בתערוכה obsessed בכיכר המדינה בתל אביב",
+      "url": "https://www.lametayel.co.il/articles/ydynmg",
+      "date": "2026-12-08",
+      "author_he": "סמדר שני",
+      "cover_image": "images/press/obsessed-lametayel/lips.webp",
+      "exhibition_id": "obsessed",
+      "homepage_visible": true,
+      "route": "press/obsessed-lametayel/",
+      "figma_article_desktop": "XhGH289YTRcW811wrufRJz::3246:92",
+      "figma_article_mobile": "XhGH289YTRcW811wrufRJz::3246:2",
+      "figma_home_card_desktop": "XhGH289YTRcW811wrufRJz::3246:209",
+      "figma_home_card_mobile": "XhGH289YTRcW811wrufRJz::3246:221"
+    },
+    {
       "id": "israelhayom-obsession",
       "type": "press",
       "source_he": "ישראל היום",
