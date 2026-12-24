@@ -58,6 +58,8 @@ for (const j of jobs) {
   await new Promise(r => setTimeout(r, 600));
   const siteRaw = path.join(OUT, j.name + '.site.png');
   if (j.selector) {
+    // the sticky header would be painted over a section taller than the viewport
+    await page.addStyleTag({ content: 'site-header{visibility:hidden!important}' });
     const el = await page.$(j.selector);
     if (!el) throw new Error(j.name + ': selector not found ' + j.selector);
     await el.screenshot({ path: siteRaw });

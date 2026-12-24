@@ -3,6 +3,20 @@
   "_note": "Press articles + gallery events. Article bodies live inline in press/<slug>/index.html (long-form Hebrew copy is too verbose to round-trip JSON). This file holds metadata + cover only.",
   "items": [
     {
+      "id": "event-obsessed-opening",
+      "type": "event",
+      "tag_en": "gallery event",
+      "title_he": "אירוע הפתיחה OBSESSED.",
+      "title_en": "obsessed.",
+      "date": "2026-12-09",
+      "cover_image": "images/events/obsessed/list-card.webp",
+      "exhibition_id": "obsessed",
+      "homepage_visible": true,
+      "route": "events/obsessed/",
+      "figma_home_card_desktop": "XhGH289YTRcW811wrufRJz::3264:90",
+      "figma_home_card_mobile": "XhGH289YTRcW811wrufRJz::3264:106"
+    },
+    {
       "id": "obsessed-walla",
       "type": "press",
       "source_he": "וואלה",

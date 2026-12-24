@@ -449,14 +449,13 @@ a.gallery-card{color:inherit;text-decoration:none}
 .gallery-card .sub-en-loc{font-family:var(--cop);font-weight:300;font-size:14px;direction:ltr;text-align:right;color:var(--ink);line-height:1.25;margin-top:11px}
 .gallery-card .addr{font-size:18px;font-weight:400;white-space:nowrap}
 .gallery-card .hours{display:flex;flex-direction:column;gap:4px;font-size:16px;font-weight:300;color:var(--ink)}
-/* zr-station (Figma 1856:419 / 1318:686→1318:690): photo under a 70% ink veil + "coming soon"; under the name
-   "תחנת השידור" + "the z&r station / by erez zielinski rozen" (mobile frame; shown on desktop too — user decision) */
-.gallery-card > .img.dim.dim--ink::after{background:rgba(27,27,27,.7)}
-.gallery-card .station{display:flex;flex-direction:column;gap:4px;margin-top:12px}
-.gallery-card .sub-he{font-family:var(--heb);font-weight:300;font-size:16px;color:var(--ink)}
-.gallery-card .station-en{display:flex;flex-direction:column;font-family:var(--cop);font-weight:300;direction:ltr;text-align:right;color:var(--ink);line-height:1.25}
-.gallery-card .station-en .l1{font-size:14px}
-.gallery-card .station-en .l2{font-size:12px}
+/* zr-station: links to /podcast/; under the name "תחנת השידור" + "the z&r station / by erez zielinski rozen".
+   Latin = optical sizes. The street ("ריינס 1") shows on desktop only, as in the two frames. */
+.gallery-card .station{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.gallery-card .sub-he{font-family:var(--heb);font-weight:300;font-size:20px;line-height:22px;color:var(--ink)}
+.gallery-card .station-en{display:flex;flex-direction:column;gap:4px;font-family:var(--cop);font-weight:300;font-size:14px;line-height:20px;letter-spacing:.08em;direction:ltr;text-align:right;color:var(--ink)}
+.gallery-card--station > .details{margin-top:4px}
+.gallery-card--station .hours{margin-top:8px}
 /* flea: the address under the image exists only in the mobile frame (1982:516) */
 .gallery-card--flea > .details{display:none}
 
@@ -815,18 +814,25 @@ a.collab-more:hover{opacity:.65}
 .press-title .b{font-weight:700}
 .press-title .l{font-weight:300}
 .press-title a:hover{opacity:.55}
-.press-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(10,auto);grid-auto-flow:column;gap:48px;direction:rtl}
+.press-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(11,auto);grid-auto-flow:column;gap:48px;direction:rtl}
 .press-card{display:flex;gap:16px;min-width:0;direction:rtl;color:inherit;text-decoration:none;transition:opacity .2s}
-/* Leading OBSESSED cards placed per Figma 2432:5452 (2026-12-16): walla · ih / mako · time out / maariv. */
+/* Leading OBSESSED cards placed per the desktop frame (2026-12-23), right / left:
+   opening event / israel hayom art · time out / walla · maariv / mako · israel hayom 7.12 / lametayel. */
 @media (min-width:769px){
-  .press-card--obsessed-walla{grid-area:1/1}
+  .press-card--obsessed-event{grid-area:1/1}
   .press-card--obsessed-israel-hayom{grid-area:1/2}
-  .press-card--obsessed-mako{grid-area:2/1}
-  .press-card--obsessed-time-out{grid-area:2/2}
+  .press-card--obsessed-time-out{grid-area:2/1}
+  .press-card--obsessed-walla{grid-area:2/2}
   .press-card--obsessed-maariv{grid-area:3/1}
+  .press-card--obsessed-mako{grid-area:3/2}
+  .press-card--ih{grid-area:4/1}
+  .press-card--obsessed-lametayel{grid-area:4/2}
   .press-card--obsessed-israel-hayom .img img{object-position:center 31%}
 }
 .press-card--obsessed-walla .img img{object-position:center 62%}
+/* opening-event card: Hebrew 18 / Latin 18 optical, one per line */
+.press-card.press-card--obsessed-event .ttl{font-size:18px;line-height:20px}
+.press-card.press-card--obsessed-event .ttl .lat{display:block;margin-top:4px;font-weight:400;font-size:12px;letter-spacing:.1em}
 @media (max-width:768px){
   .press-card.press-card--obsessed-mako .img{aspect-ratio:171/121}
   .press-card--obsessed-israel-hayom .img img{object-position:center 24%}
@@ -1047,7 +1053,7 @@ a.collab-more:hover{opacity:.65}
   .galleries-title{width:auto;line-height:1.05}
   .gallery-cards{flex-direction:column;gap:40px}
   /* Mobile: image on the LEFT (with details below), name on the RIGHT aligned to top */
-  .gallery-cards{display:flex}
+  .gallery-cards{display:flex;align-items:stretch}  /* full-width rows, so every name sits on the right margin */
   .gallery-card{flex:1 1 auto;max-width:none;display:grid;grid-template-columns:174px 1fr;grid-template-rows:auto auto;grid-template-areas:"img name" "details name";column-gap:16px;row-gap:8px;align-items:start}
   .gallery-card > .img{width:174px;height:210px;aspect-ratio:auto}
   .gallery-card > .img picture{position:static;height:100%}
@@ -1064,7 +1070,11 @@ a.collab-more:hover{opacity:.65}
   .gallery-card--flea > .details{display:flex}
   .gallery-card .hours{font-size:13px;font-family:var(--heb);font-weight:300;display:flex;flex-direction:column;gap:4px}
   .gallery-card .station{margin-top:8px}
-  .gallery-card .sub-he{font-size:15px}
+  .gallery-card .sub-he{font-size:16px;line-height:17px}
+  .gallery-card .station-en{font-size:12.5px;line-height:17px;letter-spacing:.075em}
+  .gallery-card .station-en .l2{font-size:min(11px,2.82vw);line-height:15px;letter-spacing:.065em;white-space:nowrap}
+  .gallery-card--station .addr-st{display:none}
+  .gallery-card--station > .details,.gallery-card--station .hours{margin-top:0}
 
   /* GALLERIES — BERLIN (Figma 1856:433): image+address column 174px on the left, name+handle on the right */
   .galleries--berlin{padding:32px 16px 48px}
@@ -1673,8 +1683,8 @@ porta</div></a>
         </div>
       </div>
     </a>
-    <!-- ZR STATION · כיכר דיזינגוף, coming soon (Figma 1856:418 desktop / 1318:683 mobile; designer: "above the flea market") — not clickable, no gallery page yet -->
-    <article class="gallery-card gallery-card--station" aria-label="כיכר דיזינגוף — תחנת השידור, בקרוב">
+    <!-- ZR STATION · כיכר דיזינגוף → /podcast/ (designer, 2026-12-23: clear photo, "open this page") -->
+    <a class="gallery-card gallery-card--station" href="podcast/" aria-label="כיכר דיזינגוף, תחנת השידור — לעמוד הפודקאסט">
       <div class="info">
         <div class="name">כיכר דיזינגוף</div>
         <div class="station">
@@ -1682,16 +1692,16 @@ porta</div></a>
           <div class="station-en"><span class="l1">the z&amp;r station</span><span class="l2">by erez zielinski rozen</span></div>
         </div>
       </div>
-      <div class="img dim dim--ink"><picture><source type="image/avif" srcset="images/galleries/zr-station/hero-480w.avif 480w, images/galleries/zr-station/hero.avif 520w" sizes="(max-width:768px) 174px, 50vw"><img src="images/galleries/zr-station/hero.webp" srcset="images/galleries/zr-station/hero-480w.webp 480w, images/galleries/zr-station/hero.webp 520w" sizes="(max-width:768px) 174px, 50vw" width="520" height="734" alt="חלון הראווה של תחנת השידור — the z&amp;r station, כיכר דיזינגוף" decoding="async" loading="lazy"></picture><span class="coming">coming soon</span></div>
+      <div class="img"><picture><source type="image/avif" srcset="images/galleries/zr-station/hero-480w.avif 480w, images/galleries/zr-station/hero.avif 520w" sizes="(max-width:768px) 174px, 50vw"><img src="images/galleries/zr-station/hero.webp" srcset="images/galleries/zr-station/hero-480w.webp 480w, images/galleries/zr-station/hero.webp 520w" sizes="(max-width:768px) 174px, 50vw" width="520" height="734" alt="חלון הראווה של תחנת השידור — the z&amp;r station, כיכר דיזינגוף" decoding="async" loading="lazy"></picture></div>
       <div class="details">
-        <div class="addr">כיכר דיזינגוף, תל אביב</div>
+        <div class="addr"><span class="addr-st">ריינס 1, </span>כיכר דיזינגוף, תל אביב</div>
         <div class="hours">
           <span>א'-ה' 18:00-11:00</span>
           <span>ו' 14:00-11:00</span>
           <span>שבת סגור</span>
         </div>
       </div>
-    </article>
+    </a>
     <article class="gallery-card gallery-card--flea">
       <div class="info">
         <div class="name">גלריית יפו, שוק הפשפשים</div>
@@ -1955,8 +1965,16 @@ porta</div></a>
     <a class="b" href="press/">press</a>
     <a class="l" href="press/">&amp; events</a>
   </div>
-  <!-- 18 cards in mobile reading order. The four new press cards share the first two desktop rows. -->
+  <!-- 21 cards in mobile reading order; the first 8 have explicit desktop cells (CSS above). -->
   <div class="press-rows">
+    <a class="press-card press-card--obsessed-event" href="events/obsessed/">
+      <div class="img"><img src="images/events/obsessed/list-card.webp" width="876" height="487" alt="" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <span class="tag en">gallery event</span>
+        <p class="ttl">אירוע הפתיחה <span class="lat">obsessed.</span></p>
+        <time class="date" datetime="2026-12-09">9.12.2026</time>
+      </div>
+    </a>
     <a class="press-card press-card--obsessed-walla" href="press/obsessed-walla/">
       <div class="img"><img src="images/press/israelhayom-obsession/lera.webp" srcset="images/press/israelhayom-obsession/lera-480w.webp 480w, images/press/israelhayom-obsession/lera.webp 1204w" sizes="(max-width:768px) 171px, 292px" width="1204" height="1600" alt="" loading="lazy" decoding="async"></div>
       <div class="info">

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opening: OBSESSED. — Zielinski &amp; Rozen</title>
+<link rel="preload" href="../../פונטים/Copperplate-Light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../פונטים/FbEzmel-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../פונטים/FbEzmel-Light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../components/site-boot.css">
+<meta name="description" content="אירוע הפתיחה של התערוכה OBSESSED. בגלריית כיכר המדינה, תל אביב, 9 בדצמבר 2026, 19:00. ההזמנה, האומנים המציגים, מכתב האוצרת קורין אברהם ורגעים מהערב.">
+<link rel="stylesheet" href="../../components/triptych-gallery.css">
+<link rel="stylesheet" href="../../components/artwork-lightbox.css?v=4">
+<style>
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate-Light.woff2") format("woff2"),url("../../פונטים/Copperplate-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/Copperplate.woff2") format("woff2"),url("../../פונטים/Copperplate.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Copperplate";src:url("../../פונטים/CopperplateCC-Bold.woff2") format("woff2"),url("../../פונטים/CopperplateCC-Bold.otf") format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Light.woff2") format("woff2"),url("../../פונטים/FbEzmel-Light.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"FbEzmel";src:url("../../פונטים/FbEzmel-Regular.woff2") format("woff2"),url("../../פונטים/FbEzmel-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("../../פונטים/NotoSansArabic-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF}
+
+:root{
+  --white:#FFFFFF;--bg-grey:#EEF0EF;--ink:#1B1B1B;--copy-grey:#6B7280;
+  --artist:#828282;--icon-grey:#707070;
+  --slide-active:#515151;--divider:#D8D8D8;
+  --max:1440px;
+  --cop:"Copperplate","Noto Sans Arabic","Times New Roman",serif;
+  --heb:"FbEzmel","Noto Sans Arabic","Arial Hebrew","David Libre",serif;
+  --pad-x:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+/* Horizontal clipping lives on <html> only — overflow-x on <body> breaks the sticky
+   header and clips Copperplate caps vertically (lessons 2026-06-15 / 2026-06-16). */
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--white);color:var(--ink);font-family:var(--cop);-webkit-font-smoothing:antialiased;overflow-x:visible;max-width:100vw;text-transform:uppercase}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+.heb,.heb *,[dir="rtl"],[dir="rtl"] *{text-transform:none;font-family:var(--heb)}
+.heb .lat{font-family:var(--cop);font-weight:300;font-size:.8em;text-transform:uppercase;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
+
+/* Desktop header — white strip on this page (the hero band stays grey) */
+@media (min-width:769px){
+  body.page-event-obsessed site-header .nav{background:var(--white)}
+  body.page-event-obsessed site-header .nav :focus-visible{outline-color:var(--ink)}
+}
+
+/* ===== EVENT PAGE — OBSESSED. OPENING (אירוע הפתיחה, 9.12.2026) — sibling of events/gala-night =====
+   Latin sizes are optical: our Copperplate sets ~28% wider than the design's; each was measured
+   against the drawn width (docs/conventions.md §5.2). */
+.event{display:flex;flex-direction:column;background:var(--white)}
+
+/* === HERO BAND (grey) — title + meta + curator letter left, sticker right, both top-aligned === */
+.event-hero{background:var(--bg-grey);padding:48px var(--pad-x);display:flex;justify-content:center}
+.event-hero .row{display:flex;gap:48px;align-items:flex-start;width:100%;max-width:1248px}
+.event-hero .text-col{flex:1;min-width:0;container-type:inline-size;display:flex;flex-direction:column;align-items:center;gap:32px;padding:0 16px}
+.event-hero .h-title{font-family:var(--heb);font-weight:400;font-size:min(80px,17cqw);line-height:72px;text-align:center;color:var(--ink);direction:rtl;white-space:nowrap}
+.event-hero .h-meta{display:flex;flex-direction:column;gap:8px;align-items:center;font-family:var(--heb);font-size:min(28px,10.8cqw);line-height:30px;color:var(--ink);white-space:nowrap}
+.event-hero .h-meta .gallery{font-weight:400;direction:rtl}
+.event-hero .h-meta .row-2{display:flex;align-items:center;gap:12px;font-weight:300}
+.event-hero .h-meta .dot{width:4px;height:4px;background:var(--icon-grey);border-radius:50%}
+.event-hero .h-body{width:100%;font-family:var(--heb);font-weight:300;font-size:18px;line-height:20px;text-align:center;color:var(--ink);direction:rtl;padding:16px 0}
+.event-hero .h-body p+p{margin-top:20px}
+.event-hero .h-body .lat{line-height:0}
+.event-hero .h-body .letter-title{font-family:var(--cop);font-weight:400;font-size:16px;letter-spacing:.105em;line-height:26px;text-transform:uppercase;direction:ltr}
+.event-hero .h-body .letter-title a{font-family:inherit;text-transform:inherit;transition:opacity .2s}
+.event-hero .h-body .letter-title a:hover{opacity:.6}
+.event-hero .h-body .strong{font-weight:400}
+.event-hero .img-col{flex:0 0 492px}
+.event-hero .card{width:492px;height:744px;overflow:hidden;background:#3a0509}
+.event-hero .card>picture{display:contents}
+.event-hero .card img{width:100%;height:100%;object-fit:cover}
+
+/* artist-link — every artist mention links to its page (docs/artist-linking.md) */
+a.artist-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(27,27,27,.25);text-underline-offset:3px;transition:text-decoration-color .2s,opacity .2s}
+a.artist-link:hover{text-decoration-color:currentColor;opacity:.75}
+
+/* === GALLERIES — triptych slideshows (the invitation: no dots in the design; the second one has bar dots) === */
+.event-gallery{padding:64px var(--pad-x);background:var(--white);display:flex;justify-content:center}
+.event-gallery .inner{display:flex;flex-direction:column;gap:16px;width:100%;max-width:1248px}
+.section-label{font-family:var(--cop);font-weight:300;font-size:22px;letter-spacing:.073em;line-height:29px;color:var(--ink);text-align:left}
+.event-gal-a .section-label{font-weight:400;font-size:20px;letter-spacing:.072em;line-height:32px}
+.event-tri{--tri-max-w:1248px;--tri-bg:transparent;--tri-dot-color:#EEF0EF;--tri-dot-active:#515151;width:100%;gap:16px}
+.event-tri .tri-frame{height:841px;aspect-ratio:auto;max-width:1248px}
+.event-tri .tri-slide.is-center{width:481px;height:841px}
+.event-tri .tri-slide.is-prev,.event-tri .tri-slide.is-next{width:302px;height:528px;opacity:.6}
+.event-gal-b .event-tri .tri-slide.is-prev,.event-gal-b .event-tri .tri-slide.is-next{opacity:.5}
+.event-tri .tri-slide.is-prev:hover,.event-tri .tri-slide.is-next:hover{opacity:.85}
+.event-tri .tri-slide.is-prev{left:calc(50% - 473px)}
+.event-tri .tri-slide.is-next{left:calc(50% + 472.5px)}
+.event-tri .tri-slide.is-hidden{width:481px;height:841px}
+.event-tri[data-tri-lightbox="true"] .tri-slide.is-center{cursor:zoom-in}
+.event-tri[data-tri-lightbox="true"] video.tri-slide.is-center{cursor:default}
+
+/* === OPENING NIGHT VIDEO + PRESENTING ARTISTS === */
+.event-atmosphere{padding:64px var(--pad-x);background:var(--white);display:flex;justify-content:center}
+.event-atmosphere .atm-row{display:flex;gap:48px;align-items:center;width:100%;max-width:1248px}
+.event-video{position:relative;flex:0 0 492px;width:492px;height:875px;overflow:hidden;background:#000}
+.event-video video{width:100%;height:100%;object-fit:cover}
+.event-video.is-playing video{object-fit:contain}
+.event-video .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0}
+.event-video .play svg{width:88px;height:88px;display:block;transition:transform .3s}
+.event-video .play:hover svg{transform:scale(1.05)}
+.event-video .play:focus-visible{outline:2px solid #fff;outline-offset:-6px}
+.event-video.is-playing .play{display:none}
+.event-atmosphere .atm-artists{flex:1;min-width:0;container-type:inline-size}
+.event-atmosphere .artists-text{font-family:var(--heb);font-weight:300;font-size:min(28px,4.5cqw);line-height:1.2143;color:var(--ink);text-align:center;direction:rtl}
+.event-atmosphere .artists-text .lead{font-weight:400;display:block}
+.event-atmosphere .artists-text .ln{display:block;white-space:nowrap}
+.event-atmosphere .artists-text .lat{line-height:0;font-size:.72em;letter-spacing:0}
+
+/* === MOMENTS FROM THE OPENING — uniform-crop thumbs, the row runs to the screen edge === */
+.event-moments{padding:32px var(--pad-x) 40px;background:var(--white);display:flex;justify-content:center}
+.event-moments .inner{display:flex;flex-direction:column;gap:16px;width:100%;max-width:1248px;min-width:0}
+.event-moments .head{display:flex;justify-content:space-between;align-items:center}
+.event-moments .head .more{display:flex;padding:6px 0 6px 6px;color:#1A1C1C;transition:opacity .2s}
+.event-moments .head .more:hover{opacity:.6}
+.event-moments .head .more svg{width:10.33px;height:10.33px;display:block}
+.event-moments .strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;margin-right:calc(-1 * var(--pad-x));padding:0 var(--pad-x) 8px 0;scrollbar-width:thin;scrollbar-color:var(--divider) transparent}
+.event-moments .strip .cell{flex:0 0 178px;width:178px;height:148px;overflow:hidden;background:#f3f1ee;scroll-snap-align:start}
+.event-moments .strip .cell>picture{display:contents}
+.event-moments .strip .cell img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease;cursor:zoom-in}
+.event-moments .strip .cell:hover img{transform:scale(1.05)}
+
+/* === RESPONSIVE === */
+@media (max-width:1100px){
+  :root{--pad-x:48px}
+  .event-hero .img-col{flex-basis:380px}
+  .event-hero .card{width:380px;height:575px}
+  .event-hero .h-title{line-height:1}
+  .event-hero .h-meta{line-height:1.1}
+  .event-tri .tri-frame{height:630px}
+  .event-tri .tri-slide.is-center,.event-tri .tri-slide.is-hidden{width:360px;height:630px}
+  .event-tri .tri-slide.is-prev,.event-tri .tri-slide.is-next{width:220px;height:385px}
+  .event-tri .tri-slide.is-prev{left:calc(50% - 326px)}
+  .event-tri .tri-slide.is-next{left:calc(50% + 326px)}
+  .event-video{flex-basis:380px;width:380px;height:676px}
+}
+
+@media (max-width:768px){
+  :root{--pad-x:16px}
+
+  /* Hero — sticker full-bleed first, then title + meta + letter on white */
+  .event-hero{background:var(--white);padding:0}
+  .event-hero .row{flex-direction:column;gap:0}
+  .event-hero .img-col{order:-1;flex:none;width:100%}
+  .event-hero .card{width:100%;height:auto;aspect-ratio:390/520}
+  .event-hero .text-col{flex:none;width:100%;gap:16px;padding:32px 16px 24px;container-type:normal}
+  .event-hero .h-title{font-size:32px;line-height:34px}
+  .event-hero .h-meta{font-size:18px;line-height:19px}
+  .event-hero .h-meta .row-2{gap:8px}
+  .event-hero .h-meta .dot{width:3px;height:3px}
+  .event-hero .h-body{font-size:16px;padding:24px 0 0}
+  .event-hero .h-body .letter-title+p{margin-top:16px}
+  .event-hero .h-body .strong{margin-top:16px}
+
+  /* Galleries: stage 443, center 216×378, peeks bleed off-screen; no dots in the mobile frame */
+  .event-gallery{padding:16px}
+  .section-label{font-weight:400;font-size:16px;letter-spacing:.11em;line-height:25px}
+  .event-gal-a .section-label{font-size:17px;letter-spacing:.078em;line-height:28px}
+  .event-tri{--tri-max-w:none}
+  .event-tri .tri-frame{height:443px;max-width:none;width:calc(100% + 32px);margin:0 -16px}
+  .event-tri .tri-slide.is-center,.event-tri .tri-slide.is-hidden{width:216px;height:378px}
+  .event-tri .tri-slide.is-prev,.event-tri .tri-slide.is-next{width:117px;height:204.5px}
+  .event-tri .tri-slide.is-prev{left:calc(50% - 194.5px)}
+  .event-tri .tri-slide.is-next{left:calc(50% + 194.5px)}
+  .event-tri .tri-dots{display:none}
+
+  .event-atmosphere{padding:16px 16px 32px}
+  .event-atmosphere .atm-row{flex-direction:column;gap:32px}
+  .event-video{flex:none;width:100%;height:auto;aspect-ratio:358/636}
+  .event-video .play svg{width:72px;height:72px}
+  .event-atmosphere .atm-artists{flex:none;width:100%}
+  .event-atmosphere .artists-text{font-size:min(16px,4.47cqw);line-height:1.375}
+
+  .event-moments{padding:16px 16px 24px}
+  .event-moments .head .more{display:none}
+  .event-moments .strip{gap:4px;scrollbar-width:none}
+  .event-moments .strip::-webkit-scrollbar{display:none}
+  .event-moments .strip .cell{flex:0 0 148px;width:148px;height:178px}
+}
+</style>
+<!-- SEO:auto:start -->
+<link rel="canonical" href="https://art.zrp.co.il/events/obsessed/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="ZIELINSKI &amp; ROZEN">
+<meta property="og:locale" content="he_IL">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Opening: OBSESSED. — Zielinski &amp; Rozen">
+<meta property="og:description" content="אירוע הפתיחה של התערוכה OBSESSED. בגלריית כיכר המדינה, תל אביב, 9 בדצמבר 2026, 19:00. ההזמנה, האומנים המציגים, מכתב האוצרת קורין אברהם ורגעים מהערב.">
+<meta property="og:url" content="https://art.zrp.co.il/events/obsessed/">
+<meta property="og:image" content="https://art.zrp.co.il/og/events-obsessed-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1815">
+<meta property="og:image:alt" content="Opening: OBSESSED. — Zielinski &amp; Rozen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opening: OBSESSED. — Zielinski &amp; Rozen">
+<meta name="twitter:description" content="אירוע הפתיחה של התערוכה OBSESSED. בגלריית כיכר המדינה, תל אביב, 9 בדצמבר 2026, 19:00. ההזמנה, האומנים המציגים, מכתב האוצרת קורין אברהם ורגעים מהערב.">
+<meta name="twitter:image" content="https://art.zrp.co.il/og/events-obsessed-hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Event","@id":"https://art.zrp.co.il/events/obsessed/#event","url":"https://art.zrp.co.il/events/obsessed/","name":"אירוע הפתיחה — OBSESSED.","image":"https://art.zrp.co.il/og/events-obsessed-hero.jpg","organizer":{"@id":"https://art.zrp.co.il/#org"},"location":{"@type":"ArtGallery","@id":"https://art.zrp.co.il/galleries/medina/#gallery","name":"Kikar Hamedina Gallery","url":"https://art.zrp.co.il/galleries/medina/","address":{"@type":"PostalAddress","streetAddress":"Jabotinsky 131","addressLocality":"Tel Aviv","addressCountry":"IL"}},"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","startDate":"2026-12-09T19:00:00+02:00","about":{"@id":"https://art.zrp.co.il/exhibitions/obsessed/#event"},"description":"אירוע הפתיחה של התערוכה OBSESSED. בגלריית כיכר המדינה, תל אביב, 9 בדצמבר 2026, 19:00. ההזמנה, האומנים המציגים, מכתב האוצרת קורין אברהם ורגעים מהערב."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"אירוע הפתיחה — OBSESSED.","item":"https://art.zrp.co.il/events/obsessed/"}]}]}</script>
+<!-- SEO:auto:end -->
+</head>
+<body class="page-event-obsessed">
+
+<site-header></site-header>
+
+<main class="event">
+
+  <!-- HERO BAND (grey) — title + meta + curator letter left, exhibition sticker right -->
+  <section class="event-hero">
+    <div class="row">
+      <div class="text-col">
+        <h1 class="h-title heb">אירוע הפתיחה</h1>
+        <div class="h-meta heb">
+          <span class="gallery">גלריית כיכר המדינה</span>
+          <div class="row-2">
+            <span class="date"><bdi>9 דצמבר 2026</bdi></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span class="time"><bdi>19:00</bdi></span>
+          </div>
+        </div>
+        <!-- Curator letter — verbatim (same text as data/exhibitions.json :: obsessed.description_he) -->
+        <div class="h-body heb">
+          <p class="letter-title"><a href="../../exhibitions/obsessed/">obsessed.</a></p>
+          <p>יש תקופות בחיים שאנחנו זוכרים לא לפי מה שקרה בהן, אלא לפי מה שחיכינו שיקרה. לפעמים דבר אחד שהעסיק אותנו באותה תקופה השפיע על החיים שלנו יותר מכל הדברים שקרו בפועל.<br>הוא השפיע על הבחירות שעשינו, על האנשים שפגשנו, על איך שהתעוררנו בבוקר, וכל זאת מבלי שהיה לו קיום מחוץ לעולם הפנימי שלנו, בהכרח.</p>
+          <p>באובססיה יש לנו יכולת יוצאת דופן להעניק משמעות. לקחת פרט קטן, להתעכב עליו, לחזור אליו שוב ושוב. השאלה אם אנחנו מגלים בו דברים שאחרים לא הבחינו בהם, או שאנחנו בעצמנו יוצרים אותם.</p>
+          <p>מקור המילה אובססיה במילה הלטינית <span class="lat">obsessio</span>, שפירושה מצור. אבל לצד החוויה של אדם הנתון במצור, קיימת גם החוויה של אדם שמצא משהו שמצליח לרכז אליו את כל תשומת הלב שלו. מי שחווה תקופות של קהות חושים יודע להעריך את הרגע שבו משהו בעולם מצליח שוב לעורר בו תשוקה. פתאום יש לו בשביל מה לקום בבוקר, יש לו סבלנות, יש לו דמיון, יש לו רצון.</p>
+          <p>ואולי משום כך קשה לנו כל כך לוותר על חלק מהאובססיות שלנו, כי בכך אנחנו מוותרים לא רק על הדבר שאנחנו רוצים, אלא גם על כל מה שהתעורר בנו בעקבותיו.</p>
+          <p>התערוכה נקראת <span class="lat">obsessed</span> ולא <span class="lat">obsession</span>. במסגרתה ביקשתי להתבונן באדם שחווה את האובססיה, ולא באובססיה&nbsp;כתופעה.<br>עניין אותי מה קורה לתפיסת המציאות שלו, מה הוא מצליח לראות באמצעותה, ומה הוא מסוגל ליצור&nbsp;מתוכה.</p>
+          <p>הזמנתי 25 אומנים ליצור עבודות חדשות מתוך האובססיות הפרטיות שלהם. כל אחד מהם מאפשר לנו לקבל הצצה לעולם שבו לדבר מסוים יש משמעות שאנחנו עדיין לא מכירים. המפגש בין העבודות יוצר בחלל ציר ספירלי שנע בין תשוקה לפחד, בין נחישות לקיבעון, בין הצורך בשליטה לבין העונג&nbsp;שבהתמסרות.</p>
+          <p>כשאנחנו עומדים מול יצירת אמנות, אנחנו מקבלים הזדמנות לראות משהו דרך עיניו של אדם אחר. בתערוכה הזאת יש לנו הזדמנות לראות דרך עיניו של אדם שהסתכל על משהו הרבה יותר זמן מאיתנו.<br>ואולי כשנצא ממנה, נסתכל קצת אחרת גם על הדברים שאנחנו בעצמנו לא מצליחים להפסיק לראות.</p>
+          <p class="strong">אוצרת התערוכה - <a class="artist-link" href="../../curators/korin-avraham/">קורין אברהם</a></p>
+        </div>
+      </div>
+      <div class="img-col">
+        <div class="card">
+          <img src="../../images/events/obsessed/hero.webp" srcset="../../images/events/obsessed/hero-480w.webp 480w, ../../images/events/obsessed/hero-768w.webp 768w, ../../images/events/obsessed/hero-1080w.webp 1080w, ../../images/events/obsessed/hero.webp 1440w" sizes="(max-width:768px) 100vw, (max-width:1100px) 380px, 492px" width="1440" height="2178" alt="OBSESSED. — exhibition vol.3, מדבקת התערוכה על קטיפה אדומה" draggable="false" decoding="async" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE INVITATION — 6 slides; 2 and 4 are clips that play (muted) only while centered -->
+  <section class="event-gallery event-gal-a" aria-label="ההזמנה לאירוע">
+    <div class="inner">
+      <h2 class="section-label">the invitation</h2>
+      <div class="tri event-tri" data-tri-loop="true" data-tri-start="0" data-tri-lightbox="true" data-artwork-gallery="event-invitation">
+        <div class="tri-frame">
+          <img class="tri-slide" src="../../images/events/obsessed/invite-01.webp" srcset="../../images/events/obsessed/invite-01-480w.webp 480w, ../../images/events/obsessed/invite-01-768w.webp 768w, ../../images/events/obsessed/invite-01.webp 1080w" sizes="(max-width:768px) 60vw, 481px" width="1080" height="1888" alt="הזמנה לערב הגאלה של תערוכת OBSESSED., 9.12.2026" data-artwork-src="../../images/events/obsessed/invite-01.webp" data-artwork-title="the invitation" draggable="false" decoding="async" loading="lazy">
+          <video class="tri-slide" data-src="../../images/events/obsessed/invitation-2.mp4" poster="../../images/events/obsessed/invite-02.webp" width="720" height="1280" muted loop playsinline preload="none" draggable="false" aria-label="הזמנה בווידאו: טלפון ויד שכותבת על פתק"></video>
+          <img class="tri-slide" src="../../images/events/obsessed/invite-03.webp" srcset="../../images/events/obsessed/invite-03-480w.webp 480w, ../../images/events/obsessed/invite-03-768w.webp 768w, ../../images/events/obsessed/invite-03.webp 1080w" sizes="(max-width:768px) 60vw, 481px" width="1080" height="1888" alt="הזמנה לאירוע הפתיחה: גרפיטי OBSESSED." data-artwork-src="../../images/events/obsessed/invite-03.webp" data-artwork-title="the invitation" draggable="false" decoding="async" loading="lazy">
+          <video class="tri-slide" data-src="../../images/events/obsessed/invitation-4.mp4" poster="../../images/events/obsessed/invite-04.webp" width="720" height="1280" muted loop playsinline preload="none" draggable="false" aria-label="הזמנה בווידאו: אותיות OBSESSED."></video>
+          <img class="tri-slide" src="../../images/events/obsessed/invite-05.webp" srcset="../../images/events/obsessed/invite-05-480w.webp 480w, ../../images/events/obsessed/invite-05-768w.webp 768w, ../../images/events/obsessed/invite-05.webp 1080w" sizes="(max-width:768px) 60vw, 481px" width="1080" height="1888" alt="הזמנה לאירוע הפתיחה: כרטיס" data-artwork-src="../../images/events/obsessed/invite-05.webp" data-artwork-title="the invitation" draggable="false" decoding="async" loading="lazy">
+          <img class="tri-slide" src="../../images/events/obsessed/invite-06.webp" srcset="../../images/events/obsessed/invite-06-480w.webp 480w, ../../images/events/obsessed/invite-06-768w.webp 768w, ../../images/events/obsessed/invite-06.webp 1080w" sizes="(max-width:768px) 60vw, 481px" width="1080" height="1888" alt="הזמנה לאירוע הפתיחה: מעטפה" data-artwork-src="../../images/events/obsessed/invite-06.webp" data-artwork-title="the invitation" draggable="false" decoding="async" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPENING NIGHT VIDEO (plays on click) + presenting artists -->
+  <section class="event-atmosphere" aria-label="סרטון מערב הפתיחה והאומנים המציגים">
+    <div class="atm-row">
+      <div class="event-video">
+        <video data-src="../../images/events/obsessed/opening.mp4" poster="../../images/events/obsessed/opening-poster.webp" width="720" height="1280" playsinline preload="none"></video>
+        <button class="play" type="button" aria-label="הפעלת הסרטון מערב הפתיחה">
+          <svg viewBox="0 0 88 88" fill="none" aria-hidden="true"><circle cx="44" cy="44" r="43.25" fill="#1B1B1B" fill-opacity=".45" stroke="#fff" stroke-width="1.5"/><path d="M33.44 28.688L59.84 44L33.44 59.312Z" fill="#fff"/></svg>
+        </button>
+      </div>
+      <div class="atm-artists">
+        <div class="artists-text heb">
+            <span class="lead">אומנים מציגים:</span>
+            <span class="ln"><a class="artist-link" href="../../artists/refael-salem/">רפאל סלם</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/eyal-dobinsky/">אייל דובינסקי</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/elad-amsalem/">אלעד אמסלם</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/lera-yestrel/">לרה יסטרל</a></span>
+            <span class="ln"><a class="artist-link" href="../../artists/max-wert/">מקס ורט</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/ksenia-wert/">קסניה ורט</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/edan-weiss/">עידן וייס</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/natasha-zeriker/">נטאשה זריקר</a></span>
+            <span class="ln"><a class="artist-link" href="../../artists/noemi-safir/">נעמי ספיר</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/edith-codegoni/">אדית קודגוני</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/neta-cohen/">נטע כהן</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/polina-beskrovnaya/">פולינה בסקרובניה</a></span>
+            <span class="ln"><a class="artist-link" href="../../artists/aino-katzir/">אינו קציר</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/gila-babich/">גילה בביץ׳</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/liri-keren/">לירי קרן</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/mai-gurewitz/">מאי גורביץ׳</a></span>
+            <span class="ln"><a class="artist-link" href="../../artists/anat-wegier/">ענת ויז׳ייה</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/michal-lubell-koren/">מיכל לובל-קורן</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/miss-geisha/">מיס גיישה</a></span>
+            <span class="ln"><a class="artist-link" href="../../artists/holy-kadosh/">טל הולי קדוש</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/yuval-fella/">יובל פלה</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/anaelle-levi-zemach/">אנאל לוי צמח</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/adam-leisner/">אדם לייזנר</a></span>
+            <span class="ln"><a class="artist-link" href="../../sponsors/michal-asraf-kurek/">מיכל אסרף קורק</a>&nbsp;|&nbsp;<a class="artist-link" href="../../sponsors/terratiles-studio/"><span class="lat">terratiles studio</span></a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/talya-magi-selinger/">טליה מגי זלינגר</a></span>
+            <span class="ln"><a class="artist-link" href="../../artists/zohar-ron/">זוהר רון</a>&nbsp;|&nbsp;<a class="artist-link" href="../../artists/lahat-cohen/">להט כהן</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECOND GALLERY — 5 photos, starts on slide 2 (neighbours as drawn) -->
+  <section class="event-gallery event-gal-b" aria-label="צילומים מערב הפתיחה">
+    <div class="inner">
+      <div class="tri event-tri" data-tri-loop="true" data-tri-start="1" data-tri-lightbox="true" data-artwork-gallery="event-gallery-2">
+        <div class="tri-frame">
+          <img class="tri-slide" src="../../images/events/obsessed/gallery-03.webp" srcset="../../images/events/obsessed/gallery-03-480w.webp 480w, ../../images/events/obsessed/gallery-03-768w.webp 768w, ../../images/events/obsessed/gallery-03.webp 962w" sizes="(max-width:768px) 60vw, 481px" width="962" height="1682" alt="קהל בגלריה בערב הפתיחה, מבעד לחלון" data-artwork-src="../../images/events/obsessed/gallery-03.webp" data-artwork-title="the opening" draggable="false" decoding="async" loading="lazy">
+          <img class="tri-slide" src="../../images/events/obsessed/gallery-01.webp" srcset="../../images/events/obsessed/gallery-01-480w.webp 480w, ../../images/events/obsessed/gallery-01-768w.webp 768w, ../../images/events/obsessed/gallery-01.webp 962w" sizes="(max-width:768px) 60vw, 481px" width="962" height="1682" alt="ארז זילינסקי רוזן בערב הפתיחה" data-artwork-src="../../images/events/obsessed/gallery-01.webp" data-artwork-title="the opening" draggable="false" decoding="async" loading="lazy">
+          <img class="tri-slide" src="../../images/events/obsessed/gallery-02.webp" srcset="../../images/events/obsessed/gallery-02-480w.webp 480w, ../../images/events/obsessed/gallery-02-768w.webp 768w, ../../images/events/obsessed/gallery-02.webp 962w" sizes="(max-width:768px) 60vw, 481px" width="962" height="1682" alt="קורין אברהם, אוצרת התערוכה, בערב הפתיחה" data-artwork-src="../../images/events/obsessed/gallery-02.webp" data-artwork-title="the opening" draggable="false" decoding="async" loading="lazy">
+          <img class="tri-slide" src="../../images/events/obsessed/gallery-04.webp" srcset="../../images/events/obsessed/gallery-04-480w.webp 480w, ../../images/events/obsessed/gallery-04-768w.webp 768w, ../../images/events/obsessed/gallery-04.webp 962w" sizes="(max-width:768px) 60vw, 481px" width="962" height="1682" alt="עוגיית מזל בערב הפתיחה" data-artwork-src="../../images/events/obsessed/gallery-04.webp" data-artwork-title="the opening" draggable="false" decoding="async" loading="lazy">
+          <img class="tri-slide" src="../../images/events/obsessed/gallery-05.webp" srcset="../../images/events/obsessed/gallery-05-480w.webp 480w, ../../images/events/obsessed/gallery-05-768w.webp 768w, ../../images/events/obsessed/gallery-05.webp 962w" sizes="(max-width:768px) 60vw, 481px" width="962" height="1682" alt="מדבקות OBSESSED. בערב הפתיחה" data-artwork-src="../../images/events/obsessed/gallery-05.webp" data-artwork-title="the opening" draggable="false" decoding="async" loading="lazy">
+        </div>
+        <div class="tri-dots" role="tablist" aria-label="gallery navigation">
+          <button type="button" class="tri-dot" aria-label="slide 1" role="tab" aria-selected="false"></button>
+          <button type="button" class="tri-dot is-on" aria-label="slide 2" role="tab" aria-selected="true"></button>
+          <button type="button" class="tri-dot" aria-label="slide 3" role="tab" aria-selected="false"></button>
+          <button type="button" class="tri-dot" aria-label="slide 4" role="tab" aria-selected="false"></button>
+          <button type="button" class="tri-dot" aria-label="slide 5" role="tab" aria-selected="false"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOMENTS FROM THE OPENING — 15 thumbs -->
+  <section class="event-moments" aria-label="רגעים מערב הפתיחה">
+    <div class="inner">
+      <div class="head">
+        <h2 class="section-label">moments from<br>the opening</h2>
+        <a class="more" href="../../exhibitions/obsessed/" aria-label="לדף התערוכה OBSESSED.">
+          <svg viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M0.926778 11.0004L0 10.0736L8.73379 1.33128H0.793662V0H11.0004V10.2067H9.6691V2.2666L0.926778 11.0004Z" fill="currentColor"/></svg>
+        </a>
+      </div>
+      <div class="strip" role="list" tabindex="0" aria-label="צילומים מערב הפתיחה" data-artwork-gallery="event-moments">
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-01.webp" srcset="../../images/events/obsessed/moment-01-480w.webp 480w, ../../images/events/obsessed/moment-01-768w.webp 768w, ../../images/events/obsessed/moment-01-1080w.webp 1080w, ../../images/events/obsessed/moment-01.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-01.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-02.webp" srcset="../../images/events/obsessed/moment-02-480w.webp 480w, ../../images/events/obsessed/moment-02-768w.webp 768w, ../../images/events/obsessed/moment-02-1080w.webp 1080w, ../../images/events/obsessed/moment-02.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-02.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-03.webp" srcset="../../images/events/obsessed/moment-03-480w.webp 480w, ../../images/events/obsessed/moment-03-768w.webp 768w, ../../images/events/obsessed/moment-03-1080w.webp 1080w, ../../images/events/obsessed/moment-03.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-03.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-04.webp" srcset="../../images/events/obsessed/moment-04-480w.webp 480w, ../../images/events/obsessed/moment-04.webp 760w" sizes="270px" width="760" height="1330" alt="" data-artwork-src="../../images/events/obsessed/moment-04.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-05.webp" srcset="../../images/events/obsessed/moment-05-480w.webp 480w, ../../images/events/obsessed/moment-05-768w.webp 768w, ../../images/events/obsessed/moment-05-1080w.webp 1080w, ../../images/events/obsessed/moment-05.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-05.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-06.webp" srcset="../../images/events/obsessed/moment-06-480w.webp 480w, ../../images/events/obsessed/moment-06.webp 800w" sizes="270px" width="800" height="1200" alt="" data-artwork-src="../../images/events/obsessed/moment-06.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-07.webp" srcset="../../images/events/obsessed/moment-07-480w.webp 480w, ../../images/events/obsessed/moment-07-768w.webp 768w, ../../images/events/obsessed/moment-07-1080w.webp 1080w, ../../images/events/obsessed/moment-07.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-07.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-08.webp" srcset="../../images/events/obsessed/moment-08-480w.webp 480w, ../../images/events/obsessed/moment-08.webp 800w" sizes="270px" width="800" height="1200" alt="" data-artwork-src="../../images/events/obsessed/moment-08.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-09.webp" srcset="../../images/events/obsessed/moment-09-480w.webp 480w, ../../images/events/obsessed/moment-09-768w.webp 768w, ../../images/events/obsessed/moment-09-1080w.webp 1080w, ../../images/events/obsessed/moment-09.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-09.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-10.webp" srcset="../../images/events/obsessed/moment-10-480w.webp 480w, ../../images/events/obsessed/moment-10-768w.webp 768w, ../../images/events/obsessed/moment-10-1080w.webp 1080w, ../../images/events/obsessed/moment-10.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-10.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-11.webp" srcset="../../images/events/obsessed/moment-11-480w.webp 480w, ../../images/events/obsessed/moment-11-768w.webp 768w, ../../images/events/obsessed/moment-11-1080w.webp 1080w, ../../images/events/obsessed/moment-11.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-11.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-12.webp" srcset="../../images/events/obsessed/moment-12-480w.webp 480w, ../../images/events/obsessed/moment-12.webp 800w" sizes="270px" width="800" height="1200" alt="" data-artwork-src="../../images/events/obsessed/moment-12.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-13.webp" srcset="../../images/events/obsessed/moment-13-480w.webp 480w, ../../images/events/obsessed/moment-13-768w.webp 768w, ../../images/events/obsessed/moment-13-1080w.webp 1080w, ../../images/events/obsessed/moment-13.webp 1200w" sizes="270px" width="1200" height="800" alt="" data-artwork-src="../../images/events/obsessed/moment-13.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-14.webp" srcset="../../images/events/obsessed/moment-14-480w.webp 480w, ../../images/events/obsessed/moment-14-768w.webp 768w, ../../images/events/obsessed/moment-14-1080w.webp 1080w, ../../images/events/obsessed/moment-14.webp 1200w" sizes="270px" width="1200" height="777" alt="" data-artwork-src="../../images/events/obsessed/moment-14.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+        <div class="cell" role="listitem"><img src="../../images/events/obsessed/moment-15.webp" srcset="../../images/events/obsessed/moment-15-480w.webp 480w, ../../images/events/obsessed/moment-15-768w.webp 768w, ../../images/events/obsessed/moment-15-1080w.webp 1080w, ../../images/events/obsessed/moment-15.webp 1200w" sizes="270px" width="1200" height="1190" alt="" data-artwork-src="../../images/events/obsessed/moment-15.webp" data-artwork-title="moments from the opening" draggable="false" decoding="async" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="../../components/site-chrome.js?v=8" defer></script>
+<script src="../../components/triptych-gallery.js" defer></script>
+<script src="../../components/artwork-lightbox.js?v=6" defer></script>
+
+<script>
+/* Invitation clips: the mp4 is fetched only when its slide is centered; only the centered clip plays (muted). */
+(function(){
+  var tri=document.querySelector('.event-gal-a .tri');
+  if(!tri) return;
+  var slides=tri.querySelectorAll('.tri-slide');
+  tri.addEventListener('tri:change',function(e){
+    slides.forEach(function(v,i){
+      if(v.tagName!=='VIDEO') return;
+      if(i===e.detail.index){
+        if(!v.src) v.src=v.dataset.src;
+        var p=v.play(); if(p&&p.catch) p.catch(function(){});
+      } else if(v.src){ v.pause(); }
+    });
+  });
+})();
+/* Opening-night video: loads and plays (with sound) on click, then native controls; back to the poster at the end. */
+(function(){
+  var box=document.querySelector('.event-video');
+  if(!box) return;
+  var v=box.querySelector('video'), b=box.querySelector('.play');
+  b.addEventListener('click',function(){
+    if(!v.src) v.src=v.dataset.src;
+    v.controls=true;
+    box.classList.add('is-playing');
+    var p=v.play(); if(p&&p.catch) p.catch(function(){});
+    v.focus();
+  });
+  v.addEventListener('ended',function(){
+    v.controls=false; box.classList.remove('is-playing'); v.load();
+  });
+})();
+</script>
+
+<script src="../../components/analytics.js" defer></script>
+<script src="../../components/picture-upgrade.js" defer></script>
+<script src="../../components/embed-iframe.js" defer></script>
+</body>
+</html>
