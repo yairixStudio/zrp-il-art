@@ -142,6 +142,8 @@ body{text-transform:uppercase}
    (.announce.announce--he outranks the 13px/12px/20px-padding .announce rules in the ≤768/≤400 blocks).
    Pair = 384 + 205px + 2 gaps; 4 pairs ⇒ half track ≈3124px desktop / 2740px mobile; 74s / 65s keep ~42px/s. */
 .announce.announce--he{font-family:var(--heb);font-size:20px;letter-spacing:0;line-height:22px;padding:32px 0;--announce-duration:74s}
+.announce a.announce-item{color:inherit;text-decoration:none}
+.announce a.announce-item:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 @media (prefers-reduced-motion:reduce){.announce.announce--he .announce-track{flex-wrap:wrap;gap:0 24px}.announce.announce--he .announce-item:nth-child(2){display:block}}
 
 /* ===== SECTION HEADERS ===== */
@@ -300,6 +302,31 @@ a.opencall-card:hover .img img{transform:scale(1.03)}
 .ex-now .artist[href$="/costa-magarakis/"] img{object-position:58% 35%}
 .ex-now .artist[href$="/maya-nachum-levy/"] img{object-position:50% 25%}
 .ex-now .artist[href$="/la-raz-porta/"] img{object-position:50% 50%}
+
+/* ===== PODCAST STATION — Figma landing::3371:854 (desktop) / 3371:900 (mobile), 2026-12-29 ===== */
+.pod{background:var(--white);padding:48px var(--pad-x);max-width:var(--max);margin:0 auto;box-sizing:border-box;display:flex;gap:48px;align-items:center}
+.pod-photo{flex:0 1 708px;min-width:0;display:block;aspect-ratio:708/732;overflow:hidden}
+.pod-photo picture{display:contents}
+.pod-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;display:block}
+.pod-text{flex:1 0 370px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;color:var(--ink);font-family:var(--heb)}
+.pod-logo{width:370px;max-width:100%;height:auto;display:block}
+.pod-title{font-family:var(--heb);font-weight:400;font-size:56px;line-height:61px;color:var(--ink)}
+.pod-sub{font-weight:300;font-size:28px;line-height:30px;margin-top:-2px}
+.pod-cta{margin-top:18px;display:inline-flex;align-items:center;justify-content:center;padding:16px 24px;border:1.4px solid var(--ink);font-family:var(--heb);font-weight:300;font-size:18px;line-height:19px;color:var(--ink);transition:background .2s,color .2s}
+.pod-cta:hover{background:var(--ink);color:var(--white)}
+.pod-cta:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+@media (max-width:1023px){
+  .pod{flex-direction:column;gap:20px}
+  .pod-photo{flex:0 0 auto;width:100%;max-width:708px}
+  .pod-text{flex:0 0 auto;width:100%}
+}
+@media (max-width:768px){
+  .pod{padding:32px 16px}
+  .pod-photo{aspect-ratio:358/353}
+  .pod-logo{width:318px}
+  .pod-title{font-size:min(44px,14vw);line-height:48px}
+  .pod-sub{font-size:min(22px,6.6vw);line-height:24px}
+}
 
 /* ===== EVENTS / UPCOMING — Figma landing::1318:476 (redesign 2026-08; mobile frame is the source,
    desktop = adaptation). Stacked title ("upcoming" Bold over "events" Light, slight overlap) above two
@@ -1257,24 +1284,24 @@ a.collab-more:hover{opacity:.65}
   </div>
 </section>
 
-<!-- ANNOUNCEMENT — Hebrew marquee (Figma landing::3357:272); two sentences alternating, 8 pairs, see .announce--he -->
+<!-- ANNOUNCEMENT — Hebrew marquee (Figma landing::3357:272); two sentences alternating, 8 pairs, see .announce--he. The podcast sentence links to /podcast/ (client, 2026-12-29); same link for keyboard / screen readers = #podcast-station below -->
 <div class="announce announce--he" role="marquee" aria-label="ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר. תערוכה חדשה ובושם חדש!">
   <div class="announce-track" aria-hidden="true">
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
-    <span class="announce-item heb">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</span>
+    <a class="announce-item heb" href="podcast/" tabindex="-1">ערוץ הפודקאסט החדש של ארז זילינסקי רוזן באוויר</a>
     <span class="announce-item heb">תערוכה חדשה ובושם חדש!</span>
   </div>
 </div>
@@ -1441,6 +1468,19 @@ porta</div></a>
   </div>
 </section>
 
+<!-- PODCAST STATION — Figma landing::3371:854 desktop / 3371:900 mobile (Lev 29.12 "new section", opens /podcast/) · data: homepage.json :: podcast_section -->
+<section class="pod" id="podcast-station" aria-labelledby="podcast-station-t">
+  <a class="pod-photo" href="podcast/" tabindex="-1" aria-hidden="true">
+    <img src="images/homepage/podcast/station-session.webp" srcset="images/homepage/podcast/station-session-480w.webp 480w, images/homepage/podcast/station-session-768w.webp 768w, images/homepage/podcast/station-session.webp 900w" sizes="(max-width:768px) calc(100vw - 32px), 708px" width="900" height="931" alt="" decoding="async" loading="lazy">
+  </a>
+  <div class="pod-text" dir="rtl">
+    <img class="pod-logo" src="images/podcast/station-logo.svg" width="398" height="181" alt="תחנת השידור — Zielinski &amp; Rozen, רוקחות בשמים" decoding="async" loading="lazy">
+    <h2 class="pod-title" id="podcast-station-t">ערוץ הפודקאסט</h2>
+    <p class="pod-sub">תחנת השידור של ארז זילינסקי רוזן</p>
+    <a class="pod-cta" href="podcast/">לכל הפרקים</a>
+  </div>
+</section>
+
 <!-- PERFUME PROMO — OBSESSED. (new perfume, 2026-11-30) · Figma 2889:1300 desktop / 2889:1352 mobile (was 2868:1140 / 2868:1188; +tagline +special-order note 2026-12-01) — replaces how-many + סבלנות (Lev: "new perfume (delete 2 old ones)").
      Image on the right on desktop (row-reverse), first on mobile. CTA → the OBSESSED. product page on zrp.co.il (live 2026-12-01). -->
 <section class="perfume-promo perfume-promo--obsessed" id="perfume-promo" aria-label="new perfume — obsessed.">
@@ -1472,16 +1512,16 @@ porta</div></a>
   </div>
 </section>
 
-<!-- EVENTS / UPCOMING — Figma landing::1318:476 (2026-11-30: only the dizengoff v5 poster remains — Figma 2432:4873, Lev "just one (this) image"; earlier: v5 dizengoff 1979:344 / v6→v7 hamedina 1979:345 on 2026-10-19 — in frames 1873:1074 desktop / 1738:347 mobile) (redesign 2026-08; mobile frame is the source, desktop = adaptation).
+<!-- EVENTS / UPCOMING — Figma landing::1318:476 (2026-11-30: only the dizengoff poster remains — Figma 2432:4873, Lev "just one (this) image"; december v6 = 3365:725, 2026-12-29; earlier: v5 dizengoff 1979:344 / v6→v7 hamedina 1979:345 on 2026-10-19 — in frames 1873:1074 desktop / 1738:347 mobile) (redesign 2026-08; mobile frame is the source, desktop = adaptation).
      Static section: the two posters ("הרשימות") are designer-maintained images — swapping the files in
      images/homepage/upcoming/ is how the schedule gets updated (content process, not code).
-     Title, posters and the view-all button all lead to events/ (designer's brief — not to a specific event). -->
+     Title and view-all lead to events/; the december poster leads to podcast/ (Lev 29.12). -->
 <section class="ev-up" id="events-upcoming" aria-label="upcoming events">
   <h2 class="ev-up-title"><a href="events/"><span class="tb">upcoming</span><span class="tl">events</span></a></h2>
   <div class="ev-up-posters ev-up-posters--single">
-    <a class="ev-up-poster" href="events/">
-      <img class="bg" src="images/homepage/upcoming/poster-dizengoff-v5.webp" srcset="images/homepage/upcoming/poster-dizengoff-v5-480w.webp 480w, images/homepage/upcoming/poster-dizengoff-v5.webp 760w" sizes="(max-width:768px) 76vw, 380px" width="760" height="1351" alt="" aria-hidden="true" decoding="async" loading="lazy">
-      <img src="images/homepage/upcoming/poster-dizengoff-v5.webp" srcset="images/homepage/upcoming/poster-dizengoff-v5-480w.webp 480w, images/homepage/upcoming/poster-dizengoff-v5.webp 760w" sizes="(max-width:768px) 76vw, 380px" width="760" height="1351" alt="לוח האירועים נובמבר בגלריית כיכר דיזינגוף" decoding="async" loading="lazy">
+    <a class="ev-up-poster" href="podcast/">
+      <img class="bg" src="images/homepage/upcoming/poster-dizengoff-v6.webp" srcset="images/homepage/upcoming/poster-dizengoff-v6-480w.webp 480w, images/homepage/upcoming/poster-dizengoff-v6.webp 760w" sizes="(max-width:768px) 76vw, 380px" width="760" height="1351" alt="" aria-hidden="true" decoding="async" loading="lazy">
+      <img src="images/homepage/upcoming/poster-dizengoff-v6.webp" srcset="images/homepage/upcoming/poster-dizengoff-v6-480w.webp 480w, images/homepage/upcoming/poster-dizengoff-v6.webp 760w" sizes="(max-width:768px) 76vw, 380px" width="760" height="1351" alt="לוח האירועים דצמבר בגלריית כיכר דיזינגוף, תחנת השידור" decoding="async" loading="lazy">
     </a>
   </div>
   <a class="ev-up-viewall" href="events/">view all</a>

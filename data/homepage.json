@@ -161,6 +161,17 @@
    "_note": "2026-12-07: 4 הסקשנים הוחלפו בסקשן אחד #obsessed-collaborations (5 כרטיסים, Figma 2997:4674/2997:4740) + ארכיון #collaborations-archive (2997:4706/2997:4772); הכרטיסים ב-HTML. 2026-12-01 — 4 סקשנים בהומפייג' לפני #designers-popup (Figma desktop 2911:2372/2389/2402/2414, mobile 2911:2495/2512/2525/2537). כל סקשן → sponsors/<slug>/; הטקסטים והתמונות ב-index.html (#partner-<slug>), הרשומות ב-sponsors.json.",
    "sponsor_ids": ["amor", "jewjew-crush", "michal-asraf-kurek", "terratiles-studio"]
  },
+ "podcast_section": {
+  "_note": "static HTML in index.html #podcast-station",
+  "title_he": "ערוץ הפודקאסט",
+  "subtitle_he": "תחנת השידור של ארז זילינסקי רוזן",
+  "cta_he": "לכל הפרקים",
+  "route": "podcast/",
+  "image": "images/homepage/podcast/station-session.webp",
+  "logo": "images/podcast/station-logo.svg",
+  "figma_node_desktop": "3371:854",
+  "figma_node_mobile": "3371:900"
+ },
  "perfume_promo": {
    "perfumes": [
     {
